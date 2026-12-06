@@ -326,8 +326,8 @@ object SupervisionLabAssetLoader {
     }
 
     /**
-     * Composes a complete formal Site Letter / Notice from modular blocks, fillable fields,
-     * and the selected Tone & Firmness level (Standard Reminder / Firm Notice / Final Warning).
+     * Composes a cleanly formatted, export-ready formal Site Letter / Notice from modular blocks,
+     * filled metadata fields, and the selected Tone & Firmness level.
      */
     fun renderSmartLetter(
         template: SmartLetterTemplate,
@@ -340,20 +340,27 @@ object SupervisionLabAssetLoader {
         closingIdx: Int
     ): String {
         val dateStr = SimpleDateFormat("dd MMM yyyy", Locale.US).format(Date())
+        fun resolvedField(key: String): String {
+            return fieldValues[key]?.trim()?.takeIf { it.isNotBlank() }
+                ?: template.fields.firstOrNull { it.key == key }?.defaultValue?.trim().orEmpty()
+        }
+
         fun fill(text: String): String {
             var out = text
             template.fields.forEach { f ->
-                val v = fieldValues[f.key]?.takeIf { it.isNotBlank() } ?: f.defaultValue
+                val v = resolvedField(f.key)
                 out = out.replace("{{${f.key}}}", v)
             }
-            return out
+            // Strip any accidental unresolved placeholder braces so exported letters are always clean
+            return out.replace(Regex("\\{\\{[^}]+\\}\\}"), "[TBC]").trim()
         }
 
         val variant = template.toneVariants[tone] ?: template.toneVariants.values.first()
-        val docRef = fieldValues["doc_ref"]?.takeIf { it.isNotBlank() }
-            ?: template.fields.firstOrNull { it.key == "doc_ref" }?.defaultValue.orEmpty()
-        val contractor = fieldValues["contractor"]?.takeIf { it.isNotBlank() }
-            ?: template.fields.firstOrNull { it.key == "contractor" }?.defaultValue.orEmpty()
+        val docRef = resolvedField("doc_ref").ifBlank { template.code }
+        val contractor = resolvedField("contractor").ifBlank { "Contractor's Representative" }
+        val location = resolvedField("location")
+        val clause = resolvedField("clause")
+        val deadline = resolvedField("deadline")
 
         val subject = fill(template.defaultSubject)
         val opening = fill(template.openingBlocks.getOrElse(openingIdx) { template.openingBlocks.first() })
@@ -372,12 +379,24 @@ object SupervisionLabAssetLoader {
         }
 
         return buildString {
-            appendLine("REF: ${template.code}/$docRef")
-            appendLine("DATE: $dateStr")
-            appendLine("TONE LEVEL: ${tone.labelEn.uppercase(Locale.US)}")
-            appendLine("TO: $contractor")
-            appendLine("FROM: Resident Engineer (The Engineer's Representative)")
-            appendLine("SUBJECT: $subject")
+            appendLine("==================================================")
+            appendLine("${template.title.uppercase(Locale.US)}")
+            appendLine("==================================================")
+            appendLine("REF NO.     : ${template.code}/$docRef")
+            appendLine("DATE        : $dateStr")
+            appendLine("TONE LEVEL  : ${tone.labelEn.uppercase(Locale.US)}")
+            appendLine("TO          : $contractor")
+            appendLine("FROM        : Resident Engineer (The Engineer's Representative)")
+            if (location.isNotBlank()) {
+                appendLine("LOCATION    : $location")
+            }
+            if (clause.isNotBlank()) {
+                appendLine("CONTRACT REF: $clause")
+            }
+            if (deadline.isNotBlank()) {
+                appendLine("DEADLINE    : $deadline")
+            }
+            appendLine("SUBJECT     : $subject")
             appendLine("--------------------------------------------------")
             appendLine()
             appendLine("Dear Sir,")
@@ -401,7 +420,7 @@ object SupervisionLabAssetLoader {
             appendLine("Yours faithfully,")
             appendLine("Resident Engineer")
             appendLine("On behalf of the Consultant / Engineer")
-        }
+        }.trim()
     }
 
     private fun JSONArray?.toStringList(): List<String> = buildList {

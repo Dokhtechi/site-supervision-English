@@ -340,6 +340,30 @@ fun ActiveNegotiationRunner(
         )
 
         if (session.isFinished || currentTurn == null) {
+            val allKeyPhrases = scenario.turns
+                .flatMap { it.keyContractualPhrases }
+                .distinct()
+            val avoidedRisks = scenario.turns.mapNotNull { turn ->
+                val weakRisk = turn.choices.firstOrNull { it.toneType == NegotiationToneType.WEAK_PASSIVE }?.consequenceAnalysis
+                val aggrRisk = turn.choices.firstOrNull { it.toneType == NegotiationToneType.TOO_AGGRESSIVE }?.consequenceAnalysis
+                val primaryRisk = weakRisk ?: aggrRisk
+                if (primaryRisk != null) "Turn ${turn.turnNumber}: $primaryRisk" else null
+            }
+            val debriefExportText = buildString {
+                appendLine("CONTRACTUAL & RISK TAKEAWAY — CASE #${scenario.number}: ${scenario.title}")
+                appendLine("Contractual Anchor: ${scenario.contractualClauseHint}")
+                appendLine("Score: ${session.idealCount}/${scenario.turns.size}")
+                appendLine()
+                appendLine("CONSULTANT DUTY PROTECTED:")
+                appendLine(scenario.consultantDuty)
+                appendLine()
+                appendLine("RISKS AVOIDED BY RECOMMENDED RESPONSE:")
+                avoidedRisks.forEach { appendLine("- $it") }
+                appendLine()
+                appendLine("KEY CONTRACTUAL PHRASES:")
+                allKeyPhrases.forEach { appendLine("• $it") }
+            }.trim()
+
             LazyColumn(
                 contentPadding = PaddingValues(16.dp),
                 verticalArrangement = Arrangement.spacedBy(14.dp),
@@ -380,23 +404,174 @@ fun ActiveNegotiationRunner(
                                     color = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
                             }
+                        }
+                    }
+                }
+
+                // Contractual & Risk Takeaway Summary Card
+                item {
+                    Surface(
+                        color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.35f),
+                        shape = RoundedCornerShape(18.dp),
+                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.4f)),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("neg_risk_takeaway_card")
+                    ) {
+                        Column(
+                            modifier = Modifier.padding(16.dp),
+                            verticalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
                             Row(
-                                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.SpaceBetween,
                                 modifier = Modifier.fillMaxWidth()
                             ) {
-                                OutlinedButton(
-                                    onClick = onRestart,
+                                Row(
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.spacedBy(6.dp),
                                     modifier = Modifier.weight(1f)
                                 ) {
-                                    Text("Practice Again")
+                                    Icon(
+                                        imageVector = Icons.Rounded.Shield,
+                                        contentDescription = null,
+                                        tint = MaterialTheme.colorScheme.primary,
+                                        modifier = Modifier.size(20.dp)
+                                    )
+                                    Text(
+                                        text = "CONTRACTUAL & RISK TAKEAWAY",
+                                        style = MaterialTheme.typography.labelMedium,
+                                        color = MaterialTheme.colorScheme.primary,
+                                        fontWeight = FontWeight.Bold
+                                    )
                                 }
-                                Button(
-                                    onClick = onBack,
-                                    modifier = Modifier.weight(1f)
-                                ) {
-                                    Text("All 8 Cases")
+                                Row {
+                                    IconButton(
+                                        onClick = {
+                                            val spokenSummary = scenario.turns.lastOrNull()?.modelIntermediateReply
+                                                ?: scenario.consultantDuty
+                                            onSpeakText(spokenSummary)
+                                        },
+                                        modifier = Modifier.size(34.dp)
+                                    ) {
+                                        Icon(
+                                            imageVector = Icons.Rounded.VolumeUp,
+                                            contentDescription = stringResource(R.string.cd_speak_phrase),
+                                            tint = MaterialTheme.colorScheme.primary,
+                                            modifier = Modifier.size(18.dp)
+                                        )
+                                    }
+                                    IconButton(
+                                        onClick = { onCopyText("Negotiation Risk Takeaway", debriefExportText) },
+                                        modifier = Modifier
+                                            .size(34.dp)
+                                            .testTag("neg_copy_takeaway_btn")
+                                    ) {
+                                        Icon(
+                                            imageVector = Icons.Rounded.ContentCopy,
+                                            contentDescription = stringResource(R.string.cd_copy_text),
+                                            tint = MaterialTheme.colorScheme.primary,
+                                            modifier = Modifier.size(18.dp)
+                                        )
+                                    }
                                 }
                             }
+
+                            SelectableBlock {
+                                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                                    Text(
+                                        text = "Consultant Position Protected:",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = MaterialTheme.colorScheme.secondary,
+                                        fontWeight = FontWeight.Bold
+                                    )
+                                    Text(
+                                        text = scenario.consultantDuty,
+                                        style = MaterialTheme.typography.bodySmall,
+                                        fontWeight = FontWeight.Medium,
+                                        color = MaterialTheme.colorScheme.onSurface
+                                    )
+
+                                    if (avoidedRisks.isNotEmpty()) {
+                                        HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                                        Text(
+                                            text = "Risks Avoided by Using the Recommended Response:",
+                                            style = MaterialTheme.typography.labelSmall,
+                                            color = MaterialTheme.colorScheme.error,
+                                            fontWeight = FontWeight.Bold
+                                        )
+                                        avoidedRisks.forEach { riskLine ->
+                                            Text(
+                                                text = "• $riskLine",
+                                                style = MaterialTheme.typography.bodySmall,
+                                                color = MaterialTheme.colorScheme.onSurface
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+
+                            if (allKeyPhrases.isNotEmpty()) {
+                                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                                Text(
+                                    text = "KEY CONTRACTUAL PHRASES (Tap to copy):",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = MaterialTheme.colorScheme.primary,
+                                    fontWeight = FontWeight.Bold
+                                )
+                                FlowRow(
+                                    horizontalArrangement = Arrangement.spacedBy(6.dp),
+                                    verticalArrangement = Arrangement.spacedBy(6.dp)
+                                ) {
+                                    allKeyPhrases.forEach { phrase ->
+                                        Surface(
+                                            color = MaterialTheme.colorScheme.surface,
+                                            shape = RoundedCornerShape(8.dp),
+                                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.35f)),
+                                            modifier = Modifier
+                                                .clip(RoundedCornerShape(8.dp))
+                                                .clickable { onCopyText("contractual phrase", phrase) }
+                                        ) {
+                                            Text(
+                                                text = phrase,
+                                                style = MaterialTheme.typography.labelSmall,
+                                                color = MaterialTheme.colorScheme.primary,
+                                                fontWeight = FontWeight.SemiBold,
+                                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 5.dp)
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+
+                            if (showPersianNotes) {
+                                val persianSummary = scenario.turns.lastOrNull()?.persianCoachingNote.orEmpty()
+                                if (persianSummary.isNotBlank()) {
+                                    SelectableBlock {
+                                        PersianNoteCard(text = persianSummary)
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                item {
+                    Row(
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        OutlinedButton(
+                            onClick = onRestart,
+                            modifier = Modifier.weight(1f)
+                        ) {
+                            Text("Practice Again")
+                        }
+                        Button(
+                            onClick = onBack,
+                            modifier = Modifier.weight(1f)
+                        ) {
+                            Text("All 8 Cases")
                         }
                     }
                 }

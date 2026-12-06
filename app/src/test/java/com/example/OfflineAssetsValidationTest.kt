@@ -1,5 +1,8 @@
 package com.example
 
+import com.example.model.LetterToneLevel
+import com.example.model.NegotiationToneType
+import com.example.model.RedPenCategory
 import java.io.File
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -113,31 +116,67 @@ class OfflineAssetsValidationTest {
     }
 
     @Test
-    fun negotiationSimulatorHas8CompleteScenarios() {
+    fun negotiationSimulatorHas8CompleteScenariosWithValidSchema() {
         val assetsDir = resolveAssetsDir()
         val scenarios = StrictJsonParser(
             File(assetsDir, "negotiation_scenarios.json").readText(Charsets.UTF_8)
         ).parseRoot() as List<*>
         assertEquals("Expected 8 contractor negotiation scenarios", 8, scenarios.size)
+
+        val validToneTypes = NegotiationToneType.entries.map { it.name }.toSet()
+        val seenScenarioIds = mutableSetOf<String>()
+        val requiredScenarioStrings = listOf(
+            "id", "title", "categoryTag", "contractorRole",
+            "contractorWants", "consultantDuty", "contractualClauseHint"
+        )
+
         for (raw in scenarios) {
             val s = raw as Map<*, *>
-            assertTrue((s["title"] as? String).orEmpty().isNotBlank())
+            val id = requireNonBlankString(s, "id", "negotiation_scenarios.json")
+            assertTrue("Duplicate negotiation scenario id: $id", seenScenarioIds.add(id))
+            assertTrue("Scenario $id missing positive number", ((s["number"] as? Number)?.toInt() ?: 0) > 0)
+            for (key in requiredScenarioStrings) {
+                requireNonBlankString(s, key, "scenario $id")
+            }
+
             val turns = s["turns"] as List<*>
-            assertTrue("Negotiation scenario ${s["id"]} must have >= 2 turns", turns.size >= 2)
-            for (tRaw in turns) {
+            assertTrue("Negotiation scenario $id must have >= 2 turns", turns.size >= 2)
+            for ((turnIdx, tRaw) in turns.withIndex()) {
                 val t = tRaw as Map<*, *>
+                val turnCtx = "scenario $id turn ${turnIdx + 1}"
+                assertTrue("$turnCtx missing positive turnNumber", ((t["turnNumber"] as? Number)?.toInt() ?: 0) > 0)
+                requireNonBlankString(t, "contractorStatement", turnCtx)
+                requireNonBlankString(t, "whyIdealWorks", turnCtx)
+                requireNonBlankString(t, "modelIntermediateReply", turnCtx)
+                requireNonBlankString(t, "persianCoachingNote", turnCtx)
+
+                val keyPhrases = t["keyContractualPhrases"] as? List<*>
+                assertTrue("$turnCtx must have non-empty keyContractualPhrases", !keyPhrases.isNullOrEmpty())
+                val rubric = t["selfCheckRubric"] as? List<*>
+                assertTrue("$turnCtx must have non-empty selfCheckRubric", !rubric.isNullOrEmpty())
+
                 val choices = t["choices"] as List<*>
-                assertEquals("Each negotiation turn should have 3 choices", 3, choices.size)
-                assertTrue(
-                    "Each negotiation turn must have contractorStatement",
-                    (t["contractorStatement"] as? String).orEmpty().isNotBlank()
-                )
+                assertEquals("$turnCtx should have 3 choices", 3, choices.size)
+                var idealCount = 0
+                val seenChoiceIds = mutableSetOf<String>()
+                for (cRaw in choices) {
+                    val c = cRaw as Map<*, *>
+                    val cid = requireNonBlankString(c, "id", "$turnCtx choice")
+                    assertTrue("Duplicate choice id $cid in $turnCtx", seenChoiceIds.add(cid))
+                    val tone = requireNonBlankString(c, "toneType", "$turnCtx choice $cid")
+                    assertTrue("Invalid NegotiationToneType '$tone' in $turnCtx", tone in validToneTypes)
+                    requireNonBlankString(c, "replyText", "$turnCtx choice $cid")
+                    requireNonBlankString(c, "consequenceAnalysis", "$turnCtx choice $cid")
+                    assertTrue("Missing boolean isIdeal in $turnCtx choice $cid", c["isIdeal"] is Boolean)
+                    if (c["isIdeal"] == true) idealCount++
+                }
+                assertEquals("$turnCtx must have exactly 1 ideal choice", 1, idealCount)
             }
         }
     }
 
     @Test
-    fun ipcAuditLabHasCasesAndRedPenPhrases() {
+    fun ipcAuditLabHasCasesAndRedPenPhrasesWithValidSchema() {
         val assetsDir = resolveAssetsDir()
         val root = StrictJsonParser(
             File(assetsDir, "ipc_audit_lab.json").readText(Charsets.UTF_8)
@@ -146,40 +185,148 @@ class OfflineAssetsValidationTest {
         val phrases = root["redPenPhrases"] as List<*>
         assertEquals("Expected 4 Mini-IPC audit cases", 4, cases.size)
         assertTrue("Expected >= 20 consultant red-pen phrases, got ${phrases.size}", phrases.size >= 20)
+
+        val seenCaseIds = mutableSetOf<String>()
+        val requiredCaseStrings = listOf(
+            "id", "title", "ipcRef", "contractorName", "summaryContext",
+            "discrepancyQuestion", "persianAuditNote", "recommendedRedPenComment"
+        )
         for (cRaw in cases) {
             val c = cRaw as Map<*, *>
+            val cid = requireNonBlankString(c, "id", "ipc_audit_lab.json case")
+            assertTrue("Duplicate IPC case id: $cid", seenCaseIds.add(cid))
+            assertTrue("IPC case $cid missing positive caseNumber", ((c["caseNumber"] as? Number)?.toInt() ?: 0) > 0)
+            for (key in requiredCaseStrings) {
+                requireNonBlankString(c, key, "IPC case $cid")
+            }
+
             val boqItems = c["boqItems"] as List<*>
+            assertTrue("IPC case $cid must contain >= 2 boqItems", boqItems.size >= 2)
+            var discrepancyCount = 0
+            for (bRaw in boqItems) {
+                val b = bRaw as Map<*, *>
+                val itemNo = requireNonBlankString(b, "itemNo", "IPC case $cid boqItem")
+                requireNonBlankString(b, "description", "IPC case $cid item $itemNo")
+                requireNonBlankString(b, "unit", "IPC case $cid item $itemNo")
+                requireNonBlankString(b, "siteStatusNote", "IPC case $cid item $itemNo")
+                requireNonBlankString(b, "discrepancyExplanation", "IPC case $cid item $itemNo")
+                assertTrue("contractQty must be numeric in $cid/$itemNo", b["contractQty"] is Number)
+                assertTrue("previousQty must be numeric in $cid/$itemNo", b["previousQty"] is Number)
+                assertTrue("claimedCurrentQty must be numeric in $cid/$itemNo", b["claimedCurrentQty"] is Number)
+                assertTrue("unitRateUsd must be numeric in $cid/$itemNo", b["unitRateUsd"] is Number)
+                assertTrue("hasDiscrepancy must be boolean in $cid/$itemNo", b["hasDiscrepancy"] is Boolean)
+                if (b["hasDiscrepancy"] == true) discrepancyCount++
+            }
+            assertTrue("IPC case $cid must flag at least 1 discrepancy item", discrepancyCount >= 1)
+
             val options = c["auditCommentOptions"] as List<*>
-            assertTrue("IPC case ${c["id"]} must contain boqItems", boqItems.isNotEmpty())
-            assertTrue("IPC case ${c["id"]} must contain auditCommentOptions", options.isNotEmpty())
+            assertTrue("IPC case $cid must contain >= 3 auditCommentOptions", options.size >= 3)
+            var correctCount = 0
+            for (oRaw in options) {
+                val o = oRaw as Map<*, *>
+                val oid = requireNonBlankString(o, "id", "IPC case $cid option")
+                requireNonBlankString(o, "qualityTag", "IPC case $cid option $oid")
+                requireNonBlankString(o, "commentText", "IPC case $cid option $oid")
+                requireNonBlankString(o, "feedback", "IPC case $cid option $oid")
+                assertTrue("isCorrect must be boolean in $cid option $oid", o["isCorrect"] is Boolean)
+                if (o["isCorrect"] == true) correctCount++
+            }
+            assertEquals("IPC case $cid must have exactly 1 correct audit option", 1, correctCount)
+        }
+
+        val validRedPenCategories = RedPenCategory.entries.map { it.name }.toSet()
+        val seenPhraseIds = mutableSetOf<String>()
+        for (pRaw in phrases) {
+            val p = pRaw as Map<*, *>
+            val pid = requireNonBlankString(p, "id", "redPenPhrases")
+            assertTrue("Duplicate redPenPhrase id: $pid", seenPhraseIds.add(pid))
+            val cat = requireNonBlankString(p, "category", "redPenPhrase $pid")
+            assertTrue("Invalid RedPenCategory '$cat' in redPenPhrase $pid", cat in validRedPenCategories)
+            requireNonBlankString(p, "title", "redPenPhrase $pid")
+            requireNonBlankString(p, "englishComment", "redPenPhrase $pid")
+            requireNonBlankString(p, "persianWeightNote", "redPenPhrase $pid")
+            requireNonBlankString(p, "whenToUse", "redPenPhrase $pid")
         }
     }
 
     @Test
-    fun smartLetterTemplatesHas6CompleteBuilders() {
+    fun smartLetterTemplatesHas6CompleteBuildersWithValidSchemaAndPlaceholders() {
         val assetsDir = resolveAssetsDir()
         val templates = StrictJsonParser(
             File(assetsDir, "letter_builder_templates.json").readText(Charsets.UTF_8)
         ).parseRoot() as List<*>
         assertEquals("Expected 6 smart letter templates", 6, templates.size)
+
+        val expectedTones = LetterToneLevel.entries.map { it.name }.toSet()
+        val placeholderRegex = Regex("\\{\\{([a-zA-Z0-9_]+)\\}\\}")
+        val seenTemplateIds = mutableSetOf<String>()
+        val requiredTemplateStrings = listOf("id", "code", "title", "badge", "subtitle", "defaultSubject")
+
         for (tRaw in templates) {
             val t = tRaw as Map<*, *>
-            assertTrue((t["title"] as? String).orEmpty().isNotBlank())
+            val tid = requireNonBlankString(t, "id", "letter_builder_templates.json")
+            assertTrue("Duplicate letter template id: $tid", seenTemplateIds.add(tid))
+            for (key in requiredTemplateStrings) {
+                requireNonBlankString(t, key, "letter template $tid")
+            }
+
             val fields = t["fields"] as List<*>
-            val openingBlocks = t["openingBlocks"] as List<*>
-            val contractualRefBlocks = t["contractualRefBlocks"] as List<*>
-            val observationBlocks = t["observationBlocks"] as List<*>
-            val actionDeadlineBlocks = t["actionDeadlineBlocks"] as List<*>
-            val closingBlocks = t["closingBlocks"] as List<*>
+            assertTrue("Letter template $tid must have fields", fields.isNotEmpty())
+            val definedFieldKeys = mutableSetOf<String>()
+            for (fRaw in fields) {
+                val f = fRaw as Map<*, *>
+                val fKey = requireNonBlankString(f, "key", "letter template $tid field")
+                assertTrue("Duplicate field key '$fKey' in template $tid", definedFieldKeys.add(fKey))
+                requireNonBlankString(f, "label", "letter template $tid field $fKey")
+                requireNonBlankString(f, "defaultValue", "letter template $tid field $fKey")
+            }
+
+            val blockKeys = listOf(
+                "openingBlocks",
+                "contractualRefBlocks",
+                "observationBlocks",
+                "actionDeadlineBlocks",
+                "closingBlocks"
+            )
+            val allTemplatedTexts = mutableListOf(t["defaultSubject"] as String)
+            for (bKey in blockKeys) {
+                val blocks = t[bKey] as? List<*>
+                assertTrue("Letter template $tid must have non-empty $bKey", !blocks.isNullOrEmpty())
+                blocks!!.forEach { entry ->
+                    val str = entry as? String
+                    assertTrue("Blank entry in $tid.$bKey", !str.isNullOrBlank())
+                    allTemplatedTexts.add(str!!)
+                }
+            }
+
             val toneVariants = t["toneVariants"] as Map<*, *>
-            assertTrue("Letter template ${t["id"]} must have fields", fields.isNotEmpty())
-            assertTrue("Letter template ${t["id"]} must have openingBlocks", openingBlocks.isNotEmpty())
-            assertTrue("Letter template ${t["id"]} must have contractualRefBlocks", contractualRefBlocks.isNotEmpty())
-            assertTrue("Letter template ${t["id"]} must have observationBlocks", observationBlocks.isNotEmpty())
-            assertTrue("Letter template ${t["id"]} must have actionDeadlineBlocks", actionDeadlineBlocks.isNotEmpty())
-            assertTrue("Letter template ${t["id"]} must have closingBlocks", closingBlocks.isNotEmpty())
-            assertEquals("Letter template ${t["id"]} must have 3 toneVariants", 3, toneVariants.size)
+            assertEquals("Letter template $tid must define all 3 LetterToneLevel keys", expectedTones, toneVariants.keys)
+            for (toneKey in expectedTones) {
+                val v = toneVariants[toneKey] as Map<*, *>
+                requireNonBlankString(v, "openingVerbPhrase", "$tid.$toneKey")
+                requireNonBlankString(v, "actionDirectivePhrase", "$tid.$toneKey")
+                val closingClause = requireNonBlankString(v, "closingClause", "$tid.$toneKey")
+                requireNonBlankString(v, "persianLegalWeightNote", "$tid.$toneKey")
+                allTemplatedTexts.add(closingClause)
+            }
+
+            // Ensure every {{placeholder}} in subject, blocks, or tone closings maps to a real defined field
+            for (text in allTemplatedTexts) {
+                for (match in placeholderRegex.findAll(text)) {
+                    val refKey = match.groupValues[1]
+                    assertTrue(
+                        "Template $tid references undefined placeholder '{{$refKey}}' (defined: $definedFieldKeys)",
+                        refKey in definedFieldKeys
+                    )
+                }
+            }
         }
+    }
+
+    private fun requireNonBlankString(obj: Map<*, *>, key: String, context: String): String {
+        val value = obj[key] as? String
+        assertTrue("Missing or blank required string '$key' in $context", !value.isNullOrBlank())
+        return value!!
     }
 
     /**

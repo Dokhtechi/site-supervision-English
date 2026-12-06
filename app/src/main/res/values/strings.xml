@@ -23,4 +23,5 @@
     <string name="cd_toggle_theme">Toggle dark theme</string>
     <string name="cd_toggle_offline_override">Toggle forced offline mode</string>
     <string name="cd_open_settings">Open settings and Persian study guide</string>
+    <string name="cd_open_field_pocket">Open Field Pocket quick-action mode</string>
 </resources>

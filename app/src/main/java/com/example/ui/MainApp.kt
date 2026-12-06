@@ -20,6 +20,7 @@ import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material.icons.outlined.MenuBook
 import androidx.compose.material.icons.outlined.RecordVoiceOver
 import androidx.compose.material.icons.outlined.School
+import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.DarkMode
 import androidx.compose.material.icons.rounded.Description
 import androidx.compose.material.icons.rounded.EventNote
@@ -66,6 +67,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.R
 import com.example.model.AppTab
 import com.example.ui.components.ConnectivityStatusPill
+import com.example.ui.components.FieldPocketBottomSheet
 import com.example.ui.components.FloatingSelectionActionBar
 import com.example.ui.components.SelectionTranslationSheet
 import com.example.ui.components.SelectionTranslationState
@@ -122,6 +124,7 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
     val smartLetterTemplates by viewModel.smartLetterTemplates.collectAsStateWithLifecycle()
     val selectionTranslation by viewModel.selectionTranslation.collectAsStateWithLifecycle()
     var showSettings by remember { mutableStateOf(false) }
+    var showFieldPocket by remember { mutableStateOf(false) }
 
     // Global custom TextToolbar + ClipboardManager enabling Copy, Share & instant Offline Persian Translation anywhere in the app
     val siteTextToolbar = remember { SiteTextToolbar() }
@@ -201,6 +204,16 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                         titleContentColor = MaterialTheme.colorScheme.onBackground
                     ),
                     actions = {
+                        IconButton(
+                            onClick = { showFieldPocket = true },
+                            modifier = Modifier.testTag("open_field_pocket_btn")
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.Bolt,
+                                contentDescription = stringResource(R.string.cd_open_field_pocket),
+                                tint = MaterialTheme.colorScheme.secondary
+                            )
+                        }
                         ConnectivityStatusPill(
                             isOnlineAiActive = appData.isOnlineAiActive,
                             isForcedOffline = appData.preferences.forceOfflineMode,
@@ -372,6 +385,11 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                                         AppTab.HOME -> HomeScreen(
                                             appData = appData,
                                             todayDrill = todayDrill,
+                                            allSitePhrases = viewModel.allPhrases,
+                                            redPenPhrases = redPenPhrases,
+                                            negotiationScenarios = negotiationScenarios,
+                                            roleplayScenarios = viewModel.allScenarios,
+                                            ipcAuditCases = ipcAuditCases,
                                             totalScenarios = viewModel.allScenarios.size + negotiationScenarios.size + ipcAuditCases.size,
                                             totalCourseVocab = courseVocab.size,
                                             totalCourseSentences = courseSentences.size,
@@ -379,6 +397,17 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                                             onSelectDrillOption = viewModel::selectQuickDrillOption,
                                             onNextDrill = viewModel::nextQuickDrill,
                                             onSpeakText = { speechPlayer.speak(it) },
+                                            onCopyText = ::copyWithToast,
+                                            onOpenFieldPocket = { showFieldPocket = true },
+                                            onReplayNegotiation = { scenario ->
+                                                viewModel.startNegotiationScenario(scenario)
+                                                viewModel.openNegotiationSimTab()
+                                            },
+                                            onReplayRoleplay = { scenario ->
+                                                viewModel.startScenario(scenario)
+                                                viewModel.setRoleplaySubMode(1)
+                                                viewModel.selectTab(AppTab.ROLEPLAY)
+                                            },
                                             onNavigateTab = viewModel::selectTab,
                                             onOpenCourseTab = viewModel::openCourseTab,
                                             onOpenDocsSubTab = viewModel::openDocsSubTab,
@@ -565,6 +594,27 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                 }
             }
         }
+    }
+
+    // Field Pocket Quick-Action Mode Bottom Sheet (1-tap offline scripts + TTS + Copy/Share/Save)
+    if (showFieldPocket) {
+        FieldPocketBottomSheet(
+            showPersianNotes = appData.preferences.showPersianNotes,
+            onSpeakText = { speechPlayer.speak(it) },
+            onCopyText = ::copyWithToast,
+            onShareText = { subject, text ->
+                DeviceActions.sharePlainText(context, subject, text)
+            },
+            onSaveNote = { title, type, content ->
+                viewModel.saveDocumentDraft(title, type, content)
+                scope.launch {
+                    snackbarHostState.showSnackbar("Saved \"$title\" to My Site Cheat-Sheet")
+                }
+            },
+            onOpenLetterBuilder = { viewModel.openDocsSubTab(1) },
+            onOpenIpcLab = { viewModel.openDocsSubTab(0) },
+            onDismiss = { showFieldPocket = false }
+        )
     }
 
     // Instant 100% Offline Persian Translation Bottom Sheet

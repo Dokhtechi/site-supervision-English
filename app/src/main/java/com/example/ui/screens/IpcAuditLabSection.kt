@@ -33,6 +33,7 @@ import androidx.compose.material.icons.rounded.Flag
 import androidx.compose.material.icons.rounded.RateReview
 import androidx.compose.material.icons.rounded.Save
 import androidx.compose.material.icons.rounded.Share
+import androidx.compose.material.icons.rounded.Shield
 import androidx.compose.material.icons.rounded.VolumeUp
 import androidx.compose.material3.Button
 import androidx.compose.material3.FilterChip
@@ -68,6 +69,8 @@ import com.example.model.RedPenPhrase
 import com.example.ui.components.PersianNoteCard
 import com.example.ui.components.SelectableBlock
 import com.example.ui.theme.MonoFontFamily
+import java.text.SimpleDateFormat
+import java.util.Date
 import java.util.Locale
 
 @Composable
@@ -503,80 +506,202 @@ private fun ActiveIpcAuditCaseView(
                 }
             }
 
-            // Audit Result Summary + Copyable Red-Pen Comment
+            // Audit Result Summary + Contractual & Risk Takeaway + Clean Exportable Audit Note
             if (isRevealed) {
                 item {
                     val flaggedCorrectly = flaggedItems == expectedFlagged
-                    Surface(
-                        color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.38f),
-                        shape = RoundedCornerShape(16.dp),
-                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.35f)),
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Column(
-                            modifier = Modifier.padding(14.dp),
-                            verticalArrangement = Arrangement.spacedBy(10.dp)
+                    val discrepancyRows = remember(auditCase) {
+                        auditCase.boqItems.filter { it.hasDiscrepancy }
+                    }
+                    val exposedAmountUsd = remember(discrepancyRows) {
+                        discrepancyRows.sumOf { it.claimedCurrentQty * it.unitRateUsd }
+                    }
+                    val chosenOpt = auditCase.auditCommentOptions.find { it.id == selectedOptionId }
+                    val avoidedPitfallFeedback = auditCase.auditCommentOptions
+                        .filter { !it.isCorrect }
+                        .map { it.feedback }
+                    val formattedAuditNote = remember(auditCase, discrepancyRows, exposedAmountUsd) {
+                        formatExportableIpcAuditNote(
+                            auditCase = auditCase,
+                            discrepancyRows = discrepancyRows,
+                            exposedAmountUsd = exposedAmountUsd
+                        )
+                    }
+
+                    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                        // 1. Contractual & Risk Takeaway Card
+                        Surface(
+                            color = MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.42f),
+                            shape = RoundedCornerShape(16.dp),
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.tertiary.copy(alpha = 0.45f)),
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("ipc_risk_takeaway_card")
                         ) {
-                            Text(
-                                text = if (flaggedCorrectly) {
-                                    "BOQ FLAG CHECK: EXACT MATCH (${expectedFlagged.joinToString(", ")})"
-                                } else {
-                                    "DISCREPANCY ITEMS TO FLAG: ${expectedFlagged.joinToString(", ")}"
-                                },
-                                style = MaterialTheme.typography.labelSmall,
-                                color = MaterialTheme.colorScheme.primary,
-                                fontWeight = FontWeight.Bold
-                            )
-                            Text(
-                                text = "READY-TO-USE RED-PEN COMMENT:",
-                                style = MaterialTheme.typography.labelSmall,
-                                color = MaterialTheme.colorScheme.secondary,
-                                fontWeight = FontWeight.Bold
-                            )
-                            SelectableBlock {
-                                Text(
-                                    text = auditCase.recommendedRedPenComment,
-                                    style = MaterialTheme.typography.bodyMedium,
-                                    fontWeight = FontWeight.SemiBold
-                                )
-                            }
-                            if (showPersianNotes) {
-                                SelectableBlock {
-                                    PersianNoteCard(text = auditCase.persianAuditNote)
-                                }
-                            }
-                            Row(
-                                horizontalArrangement = Arrangement.spacedBy(8.dp),
-                                modifier = Modifier.fillMaxWidth()
+                            Column(
+                                modifier = Modifier.padding(14.dp),
+                                verticalArrangement = Arrangement.spacedBy(8.dp)
                             ) {
-                                OutlinedButton(
-                                    onClick = { onSpeakText(auditCase.recommendedRedPenComment) },
-                                    modifier = Modifier.weight(1f)
+                                Row(
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.spacedBy(6.dp)
                                 ) {
-                                    Icon(Icons.Rounded.VolumeUp, contentDescription = null, modifier = Modifier.size(16.dp))
-                                    Spacer(modifier = Modifier.width(4.dp))
-                                    Text("Listen", maxLines = 1)
+                                    Icon(
+                                        imageVector = Icons.Rounded.Shield,
+                                        contentDescription = null,
+                                        tint = MaterialTheme.colorScheme.tertiary,
+                                        modifier = Modifier.size(18.dp)
+                                    )
+                                    Text(
+                                        text = "CONTRACTUAL & RISK TAKEAWAY",
+                                        style = MaterialTheme.typography.labelMedium,
+                                        color = MaterialTheme.colorScheme.tertiary,
+                                        fontWeight = FontWeight.Bold
+                                    )
                                 }
-                                OutlinedButton(
-                                    onClick = { onCopyText("IPC remark", auditCase.recommendedRedPenComment) },
-                                    modifier = Modifier.weight(1f)
+                                SelectableBlock {
+                                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                        Text(
+                                            text = if (exposedAmountUsd > 0.0) {
+                                                "Disputed / Protected Exposure: $${formatUsd(exposedAmountUsd)} across ${discrepancyRows.size} flagged BOQ item(s) (${expectedFlagged.joinToString(", ")})."
+                                            } else {
+                                                "Flagged Non-Payable Items: ${expectedFlagged.joinToString(", ")}."
+                                            },
+                                            style = MaterialTheme.typography.bodySmall,
+                                            fontWeight = FontWeight.Bold,
+                                            color = MaterialTheme.colorScheme.onSurface
+                                        )
+                                        Text(
+                                            text = "What Risk Is Avoided:",
+                                            style = MaterialTheme.typography.labelSmall,
+                                            color = MaterialTheme.colorScheme.primary,
+                                            fontWeight = FontWeight.Bold
+                                        )
+                                        discrepancyRows.forEach { dRow ->
+                                            Text(
+                                                text = "• Item ${dRow.itemNo}: ${dRow.discrepancyExplanation}",
+                                                style = MaterialTheme.typography.bodySmall,
+                                                color = MaterialTheme.colorScheme.onSurface
+                                            )
+                                        }
+                                        val topPitfall = avoidedPitfallFeedback.firstOrNull()
+                                        if (!topPitfall.isNullOrBlank()) {
+                                            Text(
+                                                text = "• Certification Risk Avoided: $topPitfall",
+                                                style = MaterialTheme.typography.bodySmall,
+                                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                                            )
+                                        }
+                                        if (chosenOpt != null && !chosenOpt.isCorrect) {
+                                            Text(
+                                                text = "Tip: Use the recommended red-pen remark below to preserve the Employer's right of set-off and keep certification audit-defensible.",
+                                                style = MaterialTheme.typography.labelSmall,
+                                                color = MaterialTheme.colorScheme.error,
+                                                fontWeight = FontWeight.SemiBold
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+                        }
+
+                        // 2. Clean Exportable Audit Note & One-Tap Actions (Listen / Copy / Share / Save)
+                        Surface(
+                            color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.35f),
+                            shape = RoundedCornerShape(16.dp),
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.35f)),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Column(
+                                modifier = Modifier.padding(14.dp),
+                                verticalArrangement = Arrangement.spacedBy(10.dp)
+                            ) {
+                                Text(
+                                    text = if (flaggedCorrectly) {
+                                        "BOQ FLAG CHECK: EXACT MATCH (${expectedFlagged.joinToString(", ")})"
+                                    } else {
+                                        "DISCREPANCY ITEMS TO FLAG: ${expectedFlagged.joinToString(", ")}"
+                                    },
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = MaterialTheme.colorScheme.primary,
+                                    fontWeight = FontWeight.Bold
+                                )
+                                Text(
+                                    text = "EXPORTABLE IPC AUDIT NOTE (METADATA + RED-PEN REMARK):",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = MaterialTheme.colorScheme.secondary,
+                                    fontWeight = FontWeight.Bold
+                                )
+                                Surface(
+                                    color = MaterialTheme.colorScheme.surface,
+                                    shape = RoundedCornerShape(12.dp),
+                                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                                    modifier = Modifier.fillMaxWidth()
                                 ) {
-                                    Icon(Icons.Rounded.ContentCopy, contentDescription = null, modifier = Modifier.size(16.dp))
-                                    Spacer(modifier = Modifier.width(4.dp))
-                                    Text("Copy", maxLines = 1)
+                                    SelectableBlock {
+                                        Text(
+                                            text = formattedAuditNote,
+                                            style = MaterialTheme.typography.bodySmall.copy(fontFamily = MonoFontFamily),
+                                            color = MaterialTheme.colorScheme.onSurface,
+                                            modifier = Modifier.padding(12.dp)
+                                        )
+                                    }
+                                }
+                                if (showPersianNotes) {
+                                    SelectableBlock {
+                                        PersianNoteCard(text = auditCase.persianAuditNote)
+                                    }
+                                }
+                                Row(
+                                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                    modifier = Modifier.fillMaxWidth()
+                                ) {
+                                    OutlinedButton(
+                                        onClick = { onSpeakText(auditCase.recommendedRedPenComment) },
+                                        modifier = Modifier
+                                            .weight(1f)
+                                            .testTag("ipc_audit_listen_btn")
+                                    ) {
+                                        Icon(Icons.Rounded.VolumeUp, contentDescription = null, modifier = Modifier.size(16.dp))
+                                        Spacer(modifier = Modifier.width(4.dp))
+                                        Text("Listen", maxLines = 1)
+                                    }
+                                    OutlinedButton(
+                                        onClick = { onCopyText("${auditCase.ipcRef} Audit Note", formattedAuditNote) },
+                                        modifier = Modifier
+                                            .weight(1f)
+                                            .testTag("ipc_audit_copy_btn")
+                                    ) {
+                                        Icon(Icons.Rounded.ContentCopy, contentDescription = null, modifier = Modifier.size(16.dp))
+                                        Spacer(modifier = Modifier.width(4.dp))
+                                        Text("Copy", maxLines = 1)
+                                    }
+                                    OutlinedButton(
+                                        onClick = { onShareText("${auditCase.ipcRef} — ${auditCase.title}", formattedAuditNote) },
+                                        modifier = Modifier
+                                            .weight(1f)
+                                            .testTag("ipc_audit_share_btn")
+                                    ) {
+                                        Icon(Icons.Rounded.Share, contentDescription = null, modifier = Modifier.size(16.dp))
+                                        Spacer(modifier = Modifier.width(4.dp))
+                                        Text("Share", maxLines = 1)
+                                    }
                                 }
                                 Button(
                                     onClick = {
                                         onSaveComment(
-                                            "${auditCase.ipcRef} Audit Remark",
-                                            auditCase.recommendedRedPenComment
+                                            "${auditCase.ipcRef} — ${auditCase.title}",
+                                            formattedAuditNote
                                         )
                                     },
-                                    modifier = Modifier.weight(1f)
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(48.dp)
+                                        .testTag("ipc_audit_save_btn")
                                 ) {
-                                    Icon(Icons.Rounded.Save, contentDescription = null, modifier = Modifier.size(16.dp))
-                                    Spacer(modifier = Modifier.width(4.dp))
-                                    Text("Save", maxLines = 1)
+                                    Icon(Icons.Rounded.Save, contentDescription = null, modifier = Modifier.size(18.dp))
+                                    Spacer(modifier = Modifier.width(6.dp))
+                                    Text("Save Audit Note to Local Notes", fontWeight = FontWeight.Bold)
                                 }
                             }
                         }
@@ -818,4 +943,40 @@ private fun formatQty(value: Double): String {
 
 private fun formatUsd(value: Double): String {
     return String.format(Locale.US, "%,.0f", value)
+}
+
+private fun formatExportableIpcAuditNote(
+    auditCase: IpcAuditCase,
+    discrepancyRows: List<BoqLineItem>,
+    exposedAmountUsd: Double
+): String {
+    val auditDate = SimpleDateFormat("dd MMM yyyy", Locale.US).format(Date())
+    return buildString {
+        appendLine("==================================================")
+        appendLine("IPC AUDIT & QUANTITY VERIFICATION NOTE")
+        appendLine("==================================================")
+        appendLine("IPC REF       : ${auditCase.ipcRef}")
+        appendLine("AUDIT CASE    : Case ${auditCase.caseNumber} — ${auditCase.title}")
+        appendLine("CONTRACTOR    : ${auditCase.contractorName}")
+        appendLine("AUDIT DATE    : $auditDate")
+        appendLine("FLAGGED ITEMS : ${discrepancyRows.joinToString(", ") { "Item ${it.itemNo}" }.ifBlank { "None" }}")
+        if (exposedAmountUsd > 0.0) {
+            appendLine("EXPOSURE (USD): $${formatUsd(exposedAmountUsd)} subject to holdback/deduction")
+        }
+        appendLine("--------------------------------------------------")
+        appendLine()
+        appendLine("OFFICIAL CONSULTANT RED-PEN REMARK:")
+        appendLine(auditCase.recommendedRedPenComment)
+        appendLine()
+        if (discrepancyRows.isNotEmpty()) {
+            appendLine("DISCREPANCY FINDINGS:")
+            discrepancyRows.forEach { row ->
+                val amt = row.claimedCurrentQty * row.unitRateUsd
+                appendLine("- Item ${row.itemNo} (${row.description}): Claimed ${formatQty(row.claimedCurrentQty)} ${row.unit} ($${formatUsd(amt)})")
+                appendLine("  Finding: ${row.discrepancyExplanation}")
+            }
+            appendLine()
+        }
+        appendLine("Prepared by: Resident Engineer / Quantity Audit Review")
+    }.trim()
 }

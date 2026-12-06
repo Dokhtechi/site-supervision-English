@@ -22,13 +22,17 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.rounded.AutoAwesome
+import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.Bookmark
 import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.Description
 import androidx.compose.material.icons.rounded.FactCheck
 import androidx.compose.material.icons.rounded.Gavel
+import androidx.compose.material.icons.rounded.History
 import androidx.compose.material.icons.rounded.LocalFireDepartment
 import androidx.compose.material.icons.rounded.MenuBook
+import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.RecordVoiceOver
 import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.School
@@ -36,6 +40,7 @@ import androidx.compose.material.icons.rounded.Style
 import androidx.compose.material.icons.rounded.VolumeUp
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -43,6 +48,7 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -57,7 +63,12 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.example.R
 import com.example.model.AppTab
+import com.example.model.IpcAuditCase
+import com.example.model.NegotiationSimScenario
 import com.example.model.QuickDrill
+import com.example.model.RedPenPhrase
+import com.example.model.RoleplayScenario
+import com.example.model.SitePhrase
 import com.example.ui.AppDataState
 import com.example.ui.components.PersianNoteCard
 import com.example.ui.components.SectionHeader
@@ -71,6 +82,11 @@ import com.example.ui.theme.SafetyAmberBright
 fun HomeScreen(
     appData: AppDataState,
     todayDrill: QuickDrill,
+    allSitePhrases: List<SitePhrase>,
+    redPenPhrases: List<RedPenPhrase>,
+    negotiationScenarios: List<NegotiationSimScenario>,
+    roleplayScenarios: List<RoleplayScenario>,
+    ipcAuditCases: List<IpcAuditCase>,
     totalScenarios: Int,
     totalCourseVocab: Int,
     totalCourseSentences: Int,
@@ -78,6 +94,10 @@ fun HomeScreen(
     onSelectDrillOption: (String, String) -> Unit,
     onNextDrill: () -> Unit,
     onSpeakText: (String) -> Unit,
+    onCopyText: (String, String) -> Unit,
+    onOpenFieldPocket: () -> Unit,
+    onReplayNegotiation: (NegotiationSimScenario) -> Unit,
+    onReplayRoleplay: (RoleplayScenario) -> Unit,
     onNavigateTab: (AppTab) -> Unit,
     onOpenCourseTab: (Int) -> Unit,
     onOpenDocsSubTab: (Int) -> Unit,
@@ -85,7 +105,68 @@ fun HomeScreen(
     onOpenLiveTutor: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val completedChecklistCount = appData.checklistStates.values.count { it }
+    val priorityBookmarks = remember(appData.bookmarkedPhraseIds, allSitePhrases, redPenPhrases) {
+        val siteById = allSitePhrases.associateBy { it.id }
+        val redPenById = redPenPhrases.associateBy { it.id }
+        appData.bookmarkedPhraseIds.mapNotNull { id ->
+            siteById[id]?.let { phrase ->
+                PriorityBookmarkPreview(
+                    id = phrase.id,
+                    badge = "Phrasebook",
+                    title = phrase.term,
+                    script = phrase.firmPhrasing
+                )
+            } ?: redPenById[id]?.let { rp ->
+                PriorityBookmarkPreview(
+                    id = rp.id,
+                    badge = "IPC Red-Pen",
+                    title = rp.title,
+                    script = rp.englishComment
+                )
+            }
+        }.take(4)
+    }
+
+    val recentPracticed = remember(
+        appData.completedScenarios,
+        negotiationScenarios,
+        roleplayScenarios,
+        ipcAuditCases
+    ) {
+        val negById = negotiationScenarios.associateBy { it.id }
+        val rpById = roleplayScenarios.associateBy { it.id }
+        val ipcById = ipcAuditCases.associateBy { it.id }
+        appData.completedScenarios.values
+            .sortedByDescending { it.completedAt }
+            .mapNotNull { record ->
+                negById[record.scenarioId]?.let { neg ->
+                    RecentPracticePreview(
+                        id = record.scenarioId,
+                        typeLabel = "Negotiation",
+                        title = neg.title,
+                        scoreBadge = "${record.bestScore}/${record.totalTurns}",
+                        action = { onReplayNegotiation(neg) }
+                    )
+                } ?: rpById[record.scenarioId]?.let { rp ->
+                    RecentPracticePreview(
+                        id = record.scenarioId,
+                        typeLabel = "Site Drill",
+                        title = rp.title,
+                        scoreBadge = "${record.bestScore}/${record.totalTurns}",
+                        action = { onReplayRoleplay(rp) }
+                    )
+                } ?: ipcById[record.scenarioId]?.let { ipc ->
+                    RecentPracticePreview(
+                        id = record.scenarioId,
+                        typeLabel = "IPC Audit",
+                        title = "${ipc.ipcRef} — ${ipc.title}",
+                        scoreBadge = if (record.bestScore > 0) "Audited" else "Reviewed",
+                        action = { onOpenDocsSubTab(0) }
+                    )
+                }
+            }
+            .take(4)
+    }
 
     LazyColumn(
         modifier = modifier.fillMaxSize(),
@@ -181,7 +262,7 @@ fun HomeScreen(
                             )
                         }
 
-                        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             Button(
                                 onClick = { onNavigateTab(AppTab.ROLEPLAY) },
                                 colors = ButtonDefaults.buttonColors(
@@ -200,6 +281,25 @@ fun HomeScreen(
                                     imageVector = Icons.AutoMirrored.Rounded.ArrowForward,
                                     contentDescription = null,
                                     modifier = Modifier.size(16.dp)
+                                )
+                            }
+                            OutlinedButton(
+                                onClick = onOpenFieldPocket,
+                                border = BorderStroke(1.dp, Color.White.copy(alpha = 0.65f)),
+                                colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.White),
+                                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                                modifier = Modifier.testTag("hero_field_pocket_btn")
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.Bolt,
+                                    contentDescription = null,
+                                    tint = SafetyAmberBright,
+                                    modifier = Modifier.size(16.dp)
+                                )
+                                Spacer(modifier = Modifier.width(4.dp))
+                                Text(
+                                    text = "Field Pocket",
+                                    style = MaterialTheme.typography.labelLarge
                                 )
                             }
                         }
@@ -238,7 +338,21 @@ fun HomeScreen(
             }
         }
 
-        // 3. Interactive Quick Offline Site Challenge
+        // 3. Priority / Bookmarked & Recently Practiced Review (local Room persistence)
+        item {
+            PriorityReviewSection(
+                priorityBookmarks = priorityBookmarks,
+                recentPracticed = recentPracticed,
+                savedDocsCount = appData.savedDocuments.size,
+                onSpeakText = onSpeakText,
+                onCopyText = onCopyText,
+                onOpenCheatSheet = { onOpenDocsSubTab(2) },
+                onOpenFieldPocket = onOpenFieldPocket,
+                onOpenPhrasebook = { onNavigateTab(AppTab.PHRASEBOOK) }
+            )
+        }
+
+        // 4. Interactive Quick Offline Site Challenge
         item {
             SectionHeader(
                 title = "Quick Offline Site Drill",
@@ -639,6 +753,253 @@ private fun ToolkitShortcutCard(
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
+        }
+    }
+}
+
+private data class PriorityBookmarkPreview(
+    val id: String,
+    val badge: String,
+    val title: String,
+    val script: String
+)
+
+private data class RecentPracticePreview(
+    val id: String,
+    val typeLabel: String,
+    val title: String,
+    val scoreBadge: String,
+    val action: () -> Unit
+)
+
+@Composable
+private fun PriorityReviewSection(
+    priorityBookmarks: List<PriorityBookmarkPreview>,
+    recentPracticed: List<RecentPracticePreview>,
+    savedDocsCount: Int,
+    onSpeakText: (String) -> Unit,
+    onCopyText: (String, String) -> Unit,
+    onOpenCheatSheet: () -> Unit,
+    onOpenFieldPocket: () -> Unit,
+    onOpenPhrasebook: () -> Unit
+) {
+    Column(
+        verticalArrangement = Arrangement.spacedBy(10.dp),
+        modifier = Modifier.testTag("home_priority_review_section")
+    ) {
+        SectionHeader(
+            title = "Priority & Recent Review",
+            subtitle = "Your bookmarked phrases & recently practiced cases saved offline",
+            actionLabel = if (priorityBookmarks.isNotEmpty() || savedDocsCount > 0) "Cheat-Sheet" else "Field Pocket",
+            onActionClick = if (priorityBookmarks.isNotEmpty() || savedDocsCount > 0) onOpenCheatSheet else onOpenFieldPocket
+        )
+
+        if (priorityBookmarks.isEmpty() && recentPracticed.isEmpty()) {
+            Surface(
+                color = MaterialTheme.colorScheme.surface,
+                shape = RoundedCornerShape(16.dp),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Column(
+                    modifier = Modifier.padding(14.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Text(
+                        text = "Pin high-priority phrases or complete a Negotiation / IPC case to keep them surfaced right here for rapid offline review.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    Row(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        OutlinedButton(
+                            onClick = onOpenFieldPocket,
+                            modifier = Modifier
+                                .weight(1f)
+                                .testTag("priority_empty_field_pocket_btn")
+                        ) {
+                            Icon(Icons.Rounded.Bolt, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Spacer(modifier = Modifier.width(4.dp))
+                            Text("Field Pocket", maxLines = 1)
+                        }
+                        OutlinedButton(
+                            onClick = onOpenPhrasebook,
+                            modifier = Modifier
+                                .weight(1f)
+                                .testTag("priority_empty_phrasebook_btn")
+                        ) {
+                            Icon(Icons.Rounded.Bookmark, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Spacer(modifier = Modifier.width(4.dp))
+                            Text("Pin Phrases", maxLines = 1)
+                        }
+                    }
+                }
+            }
+            return
+        }
+
+        if (priorityBookmarks.isNotEmpty()) {
+            Surface(
+                color = MaterialTheme.colorScheme.surface,
+                shape = RoundedCornerShape(16.dp),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.secondary.copy(alpha = 0.4f)),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Column(
+                    modifier = Modifier.padding(14.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.Bookmark,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.secondary,
+                            modifier = Modifier.size(16.dp)
+                        )
+                        Text(
+                            text = "BOOKMARKED PRIORITY PHRASES",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.secondary,
+                            fontWeight = FontWeight.Bold
+                        )
+                    }
+                    priorityBookmarks.forEachIndexed { idx, item ->
+                        if (idx > 0) {
+                            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                        }
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            SelectableBlock(modifier = Modifier.weight(1f)) {
+                                Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                                    Text(
+                                        text = "${item.badge} · ${item.title}",
+                                        style = MaterialTheme.typography.labelMedium,
+                                        fontWeight = FontWeight.Bold,
+                                        color = MaterialTheme.colorScheme.onSurface
+                                    )
+                                    Text(
+                                        text = "\"${item.script}\"",
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                        maxLines = 2
+                                    )
+                                }
+                            }
+                            IconButton(
+                                onClick = { onSpeakText(item.script) },
+                                modifier = Modifier.size(34.dp)
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.VolumeUp,
+                                    contentDescription = stringResource(R.string.cd_speak_phrase),
+                                    tint = MaterialTheme.colorScheme.primary,
+                                    modifier = Modifier.size(18.dp)
+                                )
+                            }
+                            IconButton(
+                                onClick = { onCopyText(item.title, item.script) },
+                                modifier = Modifier.size(34.dp)
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.ContentCopy,
+                                    contentDescription = stringResource(R.string.cd_copy_text),
+                                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    modifier = Modifier.size(17.dp)
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        if (recentPracticed.isNotEmpty()) {
+            Surface(
+                color = MaterialTheme.colorScheme.surface,
+                shape = RoundedCornerShape(16.dp),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.35f)),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Column(
+                    modifier = Modifier.padding(14.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.History,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.size(16.dp)
+                        )
+                        Text(
+                            text = "RECENTLY PRACTICED CASES",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.primary,
+                            fontWeight = FontWeight.Bold
+                        )
+                    }
+                    recentPracticed.forEachIndexed { idx, rec ->
+                        if (idx > 0) {
+                            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                        }
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clip(RoundedCornerShape(8.dp))
+                                .clickable(onClick = rec.action)
+                                .padding(vertical = 4.dp)
+                                .testTag("recent_practice_${rec.id}")
+                        ) {
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = rec.typeLabel.uppercase(),
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = MaterialTheme.colorScheme.primary,
+                                    fontWeight = FontWeight.Bold
+                                )
+                                Text(
+                                    text = rec.title,
+                                    style = MaterialTheme.typography.bodySmall,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = MaterialTheme.colorScheme.onSurface,
+                                    maxLines = 1
+                                )
+                            }
+                            Surface(
+                                color = MaterialTheme.colorScheme.tertiaryContainer,
+                                shape = RoundedCornerShape(6.dp)
+                            ) {
+                                Text(
+                                    text = rec.scoreBadge,
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = MaterialTheme.colorScheme.onTertiaryContainer,
+                                    fontWeight = FontWeight.Bold,
+                                    modifier = Modifier.padding(horizontal = 7.dp, vertical = 3.dp)
+                                )
+                            }
+                            Icon(
+                                imageVector = Icons.Rounded.PlayArrow,
+                                contentDescription = null,
+                                tint = MaterialTheme.colorScheme.primary,
+                                modifier = Modifier.size(18.dp)
+                            )
+                        }
+                    }
+                }
+            }
         }
     }
 }
