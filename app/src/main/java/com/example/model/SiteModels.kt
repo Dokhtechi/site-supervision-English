@@ -173,9 +173,7 @@ data class WeeklyMom(
 enum class AppTab(val label: String) {
     HOME("Home"),
     FIELD_QUICK("Field Quick"),
-    VOCAB("Vocab"),
-    MOMS("MoMs"),
     ROLEPLAY("Speak"),
     DOCS("Docs"),
-    PHRASEBOOK("Phrases")
+    LEARN("Learn")
 }

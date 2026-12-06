@@ -68,6 +68,7 @@ import com.example.model.NegotiationScript
 import com.example.model.RedPenPhrase
 import com.example.model.SitePhrase
 import com.example.model.SmartLetterTemplate
+import com.example.model.WeeklyMom
 import com.example.ui.components.PersianNoteCard
 import com.example.ui.components.SelectableBlock
 import com.example.ui.theme.MonoFontFamily
@@ -91,6 +92,10 @@ fun DocsScreen(
     templates: List<DocumentTemplate>,
     negotiationScripts: List<NegotiationScript>,
     savedDocuments: List<SavedDocumentEntity>,
+    weeklyMoms: List<WeeklyMom>,
+    momSearchQuery: String,
+    selectedMomPhase: String?,
+    activeMom: WeeklyMom?,
     showPersianNotes: Boolean,
     onCompleteIpcCase: (String, Boolean) -> Unit,
     onToggleBookmark: (String) -> Unit,
@@ -98,9 +103,14 @@ fun DocsScreen(
     onResetChecklist: (ChecklistGroup) -> Unit,
     onSaveDocument: (String, String, String) -> Unit,
     onDeleteDocument: (Long) -> Unit,
+    onMomSearchChange: (String) -> Unit,
+    onSelectMomPhase: (String?) -> Unit,
+    onOpenMom: (WeeklyMom) -> Unit,
+    onCloseMom: () -> Unit,
     onCopyText: (String, String) -> Unit,
     onShareText: (String, String) -> Unit,
     onSpeakText: (String) -> Unit,
+    onTranslateText: (String) -> Unit,
     modifier: Modifier = Modifier
 ) {
     var activeTemplate by remember { mutableStateOf<DocumentTemplate?>(null) }
@@ -135,7 +145,8 @@ fun DocsScreen(
     Column(modifier = modifier.fillMaxSize()) {
         val tabTitles = listOf(
             "IPC Lab",
-            "Letter Builder",
+            "Letters",
+            "54 MoMs",
             "Cheat-Sheet ($cheatSheetCount)",
             "Checklists",
             "Quick Forms",
@@ -183,7 +194,21 @@ fun DocsScreen(
                 onShareText = onShareText,
                 onSpeakText = onSpeakText
             )
-            2 -> SiteCheatSheetSection(
+            2 -> WeeklyMomsScreen(
+                allMoms = weeklyMoms,
+                searchQuery = momSearchQuery,
+                selectedPhase = selectedMomPhase,
+                activeMom = activeMom,
+                onSearchChange = onMomSearchChange,
+                onSelectPhase = onSelectMomPhase,
+                onOpenMom = onOpenMom,
+                onCloseMom = onCloseMom,
+                onSpeakText = onSpeakText,
+                onCopyText = onCopyText,
+                onShareText = onShareText,
+                onTranslateText = onTranslateText
+            )
+            3 -> SiteCheatSheetSection(
                 savedDocuments = savedDocuments,
                 bookmarkedFieldQuickItems = bookmarkedFieldQuickItems,
                 bookmarkedSitePhrases = bookmarkedSitePhrases,
@@ -196,13 +221,13 @@ fun DocsScreen(
                 onSpeakText = onSpeakText,
                 onDeleteDocument = onDeleteDocument
             )
-            3 -> ChecklistsSubView(
+            4 -> ChecklistsSubView(
                 checklists = checklists,
                 checklistStates = checklistStates,
                 onToggleChecklist = onToggleChecklist,
                 onResetChecklist = onResetChecklist
             )
-            4 -> TemplateCatalogSubView(
+            5 -> TemplateCatalogSubView(
                 templates = templates,
                 onOpenTemplate = { activeTemplate = it }
             )

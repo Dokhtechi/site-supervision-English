@@ -21,23 +21,25 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.automirrored.rounded.EventNote
+import androidx.compose.material.icons.automirrored.rounded.FactCheck
+import androidx.compose.material.icons.automirrored.rounded.HelpOutline
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
+import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.Bookmark
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.Description
-import androidx.compose.material.icons.rounded.FactCheck
 import androidx.compose.material.icons.rounded.Gavel
 import androidx.compose.material.icons.rounded.History
 import androidx.compose.material.icons.rounded.LocalFireDepartment
-import androidx.compose.material.icons.rounded.MenuBook
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.RecordVoiceOver
 import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.School
 import androidx.compose.material.icons.rounded.Style
-import androidx.compose.material.icons.rounded.VolumeUp
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.HorizontalDivider
@@ -73,6 +75,7 @@ import com.example.ui.AppDataState
 import com.example.ui.components.PersianNoteCard
 import com.example.ui.components.SectionHeader
 import com.example.ui.components.SelectableBlock
+import com.example.ui.components.StartHereWelcomeCard
 import com.example.ui.components.StatMetricCard
 import com.example.ui.components.ToneBadge
 import com.example.ui.theme.BlueprintNavy
@@ -90,17 +93,24 @@ fun HomeScreen(
     totalScenarios: Int,
     totalCourseVocab: Int,
     totalCourseSentences: Int,
+    totalWeeklyMoms: Int,
     selectedDrillOptionId: String?,
     onSelectDrillOption: (String, String) -> Unit,
     onNextDrill: () -> Unit,
     onSpeakText: (String) -> Unit,
     onCopyText: (String, String) -> Unit,
+    onStartBeginnerScenario: () -> Unit,
     onOpenFieldQuick: () -> Unit,
+    onOpenHowItWorks: () -> Unit,
+    onDismissWelcomeGuide: () -> Unit,
     onReplayNegotiation: (NegotiationSimScenario) -> Unit,
     onReplayRoleplay: (RoleplayScenario) -> Unit,
     onNavigateTab: (AppTab) -> Unit,
     onOpenCourseTab: (Int) -> Unit,
+    onOpenPhrasebook: () -> Unit,
     onOpenDocsSubTab: (Int) -> Unit,
+    onOpenWeeklyMoms: () -> Unit,
+    onOpenCheatSheet: () -> Unit,
     onOpenNegotiationSim: () -> Unit,
     onOpenLiveTutor: () -> Unit,
     modifier: Modifier = Modifier
@@ -181,7 +191,7 @@ fun HomeScreen(
         contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
         verticalArrangement = Arrangement.spacedBy(18.dp)
     ) {
-        // 1. Hero Banner Card with generated architectural art
+        // 1. Welcoming Hero Banner Card with generated architectural art
         item {
             Surface(
                 shape = RoundedCornerShape(22.dp),
@@ -189,7 +199,7 @@ fun HomeScreen(
                 shadowElevation = 2.dp,
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(206.dp)
+                    .height(220.dp)
             ) {
                 Box(modifier = Modifier.fillMaxSize()) {
                     Image(
@@ -204,9 +214,9 @@ fun HomeScreen(
                             .background(
                                 Brush.horizontalGradient(
                                     colors = listOf(
-                                        BlueprintNavy.copy(alpha = 0.94f),
-                                        BlueprintNavy.copy(alpha = 0.72f),
-                                        BlueprintNavy.copy(alpha = 0.25f)
+                                        BlueprintNavy.copy(alpha = 0.95f),
+                                        BlueprintNavy.copy(alpha = 0.78f),
+                                        BlueprintNavy.copy(alpha = 0.30f)
                                     )
                                 )
                             )
@@ -219,72 +229,106 @@ fun HomeScreen(
                     ) {
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            modifier = Modifier.fillMaxWidth()
                         ) {
-                            Surface(
-                                color = SafetyAmberBright.copy(alpha = 0.22f),
-                                shape = RoundedCornerShape(6.dp),
-                                border = BorderStroke(1.dp, SafetyAmberBright.copy(alpha = 0.6f))
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(8.dp)
                             ) {
-                                Text(
-                                    text = "TODAY'S FOCUS",
-                                    style = MaterialTheme.typography.labelSmall,
-                                    color = SafetyAmberBright,
-                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
-                                )
+                                Surface(
+                                    color = SafetyAmberBright.copy(alpha = 0.22f),
+                                    shape = RoundedCornerShape(6.dp),
+                                    border = BorderStroke(1.dp, SafetyAmberBright.copy(alpha = 0.6f))
+                                ) {
+                                    Text(
+                                        text = "100% OFFLINE",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = SafetyAmberBright,
+                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+                                    )
+                                }
+                                Surface(
+                                    color = Color.White.copy(alpha = 0.14f),
+                                    shape = RoundedCornerShape(6.dp)
+                                ) {
+                                    Row(
+                                        verticalAlignment = Alignment.CenterVertically,
+                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+                                    ) {
+                                        Icon(
+                                            imageVector = Icons.Rounded.LocalFireDepartment,
+                                            contentDescription = null,
+                                            tint = SafetyAmberBright,
+                                            modifier = Modifier.size(14.dp)
+                                        )
+                                        Spacer(modifier = Modifier.width(4.dp))
+                                        Text(
+                                            text = "${appData.preferences.studyStreakDays}d streak",
+                                            style = MaterialTheme.typography.labelSmall,
+                                            color = Color.White
+                                        )
+                                    }
+                                }
                             }
                             Surface(
-                                color = Color.White.copy(alpha = 0.14f),
-                                shape = RoundedCornerShape(6.dp)
+                                color = Color.White.copy(alpha = 0.18f),
+                                shape = RoundedCornerShape(999.dp),
+                                border = BorderStroke(1.dp, Color.White.copy(alpha = 0.45f)),
+                                modifier = Modifier
+                                    .clip(RoundedCornerShape(999.dp))
+                                    .clickable(onClick = onOpenHowItWorks)
+                                    .testTag("hero_how_it_works_btn")
                             ) {
                                 Row(
                                     verticalAlignment = Alignment.CenterVertically,
-                                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
                                 ) {
                                     Icon(
-                                        imageVector = Icons.Rounded.LocalFireDepartment,
-                                        contentDescription = null,
+                                        imageVector = Icons.AutoMirrored.Rounded.HelpOutline,
+                                        contentDescription = stringResource(R.string.cd_open_guide),
                                         tint = SafetyAmberBright,
                                         modifier = Modifier.size(14.dp)
                                     )
                                     Spacer(modifier = Modifier.width(4.dp))
                                     Text(
-                                        text = "${appData.preferences.studyStreakDays}d streak",
+                                        text = "How It Works",
                                         style = MaterialTheme.typography.labelSmall,
+                                        fontWeight = FontWeight.SemiBold,
                                         color = Color.White
                                     )
                                 }
                             }
                         }
 
-                        Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
                             Text(
-                                text = todayDrill.focusArea,
+                                text = "Site Supervision English",
                                 style = MaterialTheme.typography.headlineMedium,
                                 color = Color.White
                             )
                             Text(
-                                text = "Offline-ready field English for Resident & Site Supervision Engineers.",
-                                style = MaterialTheme.typography.bodyMedium,
-                                color = Color.White.copy(alpha = 0.85f)
+                                text = "Negotiate with contractors, audit IPCs & draft formal site letters — even with zero internet.",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = Color.White.copy(alpha = 0.88f)
                             )
                         }
 
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             Button(
-                                onClick = { onNavigateTab(AppTab.ROLEPLAY) },
+                                onClick = onStartBeginnerScenario,
                                 colors = ButtonDefaults.buttonColors(
                                     containerColor = SafetyAmberBright,
                                     contentColor = BlueprintNavy
                                 ),
-                                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
+                                contentPadding = PaddingValues(horizontal = 13.dp, vertical = 8.dp),
                                 modifier = Modifier.testTag("hero_start_roleplay_btn")
                             ) {
                                 Text(
-                                    text = "Start Roleplay",
+                                    text = "Beginner Scenario",
                                     style = MaterialTheme.typography.labelLarge
                                 )
-                                Spacer(modifier = Modifier.width(6.dp))
+                                Spacer(modifier = Modifier.width(5.dp))
                                 Icon(
                                     imageVector = Icons.AutoMirrored.Rounded.ArrowForward,
                                     contentDescription = null,
@@ -313,6 +357,19 @@ fun HomeScreen(
                         }
                     }
                 }
+            }
+        }
+
+        // 1a. Friendly First-Time "Start Here" Welcome & 3-Step Guide (Dismissible & Always Reopenable)
+        if (!appData.preferences.hasDismissedWelcomeGuide) {
+            item {
+                StartHereWelcomeCard(
+                    onStartBeginnerScenario = onStartBeginnerScenario,
+                    onOpenFieldQuick = onOpenFieldQuick,
+                    onOpenLearn = { onOpenCourseTab(0) },
+                    onOpenFullGuide = onOpenHowItWorks,
+                    onDismiss = onDismissWelcomeGuide
+                )
             }
         }
 
@@ -362,9 +419,9 @@ fun HomeScreen(
                 savedDocsCount = appData.savedDocuments.size,
                 onSpeakText = onSpeakText,
                 onCopyText = onCopyText,
-                onOpenCheatSheet = { onOpenDocsSubTab(2) },
+                onOpenCheatSheet = onOpenCheatSheet,
                 onOpenFieldQuick = onOpenFieldQuick,
-                onOpenPhrasebook = { onNavigateTab(AppTab.PHRASEBOOK) }
+                onOpenPhrasebook = onOpenPhrasebook
             )
         }
 
@@ -436,7 +493,7 @@ fun HomeScreen(
                             .testTag("shortcut_negotiation_sim")
                     )
                     ToolkitShortcutCard(
-                        icon = Icons.Rounded.FactCheck,
+                        icon = Icons.AutoMirrored.Rounded.FactCheck,
                         title = "IPC Audit Lab",
                         subtitle = "4 BOQ cases + 24 red-pen",
                         accent = MaterialTheme.colorScheme.primary,
@@ -461,14 +518,39 @@ fun HomeScreen(
                             .testTag("shortcut_builders")
                     )
                     ToolkitShortcutCard(
+                        icon = Icons.AutoMirrored.Rounded.EventNote,
+                        title = "54 Weekly MoMs",
+                        subtitle = "$totalWeeklyMoms real site minutes",
+                        accent = MaterialTheme.colorScheme.secondary,
+                        onClick = onOpenWeeklyMoms,
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("shortcut_weekly_moms")
+                    )
+                }
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    ToolkitShortcutCard(
                         icon = Icons.Rounded.Bookmark,
                         title = "Site Cheat-Sheet",
                         subtitle = "${appData.savedDocuments.size} letters · ${appData.bookmarkedPhraseIds.size} saved",
                         accent = MaterialTheme.colorScheme.tertiary,
-                        onClick = { onOpenDocsSubTab(2) },
+                        onClick = onOpenCheatSheet,
                         modifier = Modifier
                             .weight(1f)
                             .testTag("shortcut_cheatsheet")
+                    )
+                    ToolkitShortcutCard(
+                        icon = Icons.AutoMirrored.Rounded.MenuBook,
+                        title = "Site Phrasebook",
+                        subtitle = "7 civil categories",
+                        accent = MaterialTheme.colorScheme.primary,
+                        onClick = onOpenPhrasebook,
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("shortcut_phrasebook")
                     )
                 }
                 Row(
@@ -486,14 +568,14 @@ fun HomeScreen(
                             .testTag("shortcut_live_tutor")
                     )
                     ToolkitShortcutCard(
-                        icon = Icons.Rounded.MenuBook,
-                        title = "Site Phrasebook",
-                        subtitle = "7 civil categories",
-                        accent = MaterialTheme.colorScheme.primary,
-                        onClick = { onNavigateTab(AppTab.PHRASEBOOK) },
+                        icon = Icons.AutoMirrored.Rounded.HelpOutline,
+                        title = "How It Works",
+                        subtitle = "Bilingual quick-start guide",
+                        accent = MaterialTheme.colorScheme.secondary,
+                        onClick = onOpenHowItWorks,
                         modifier = Modifier
                             .weight(1f)
-                            .testTag("shortcut_phrasebook")
+                            .testTag("shortcut_how_it_works")
                     )
                 }
             }
@@ -596,7 +678,7 @@ private fun QuickDrillCard(
                         modifier = Modifier.testTag("drill_speak_contractor_btn")
                     ) {
                         Icon(
-                            imageVector = Icons.Rounded.VolumeUp,
+                            imageVector = Icons.AutoMirrored.Rounded.VolumeUp,
                             contentDescription = stringResource(R.string.cd_speak_phrase),
                             tint = MaterialTheme.colorScheme.primary
                         )
@@ -1001,7 +1083,7 @@ private fun PriorityReviewSection(
                                 modifier = Modifier.size(34.dp)
                             ) {
                                 Icon(
-                                    imageVector = Icons.Rounded.VolumeUp,
+                                    imageVector = Icons.AutoMirrored.Rounded.VolumeUp,
                                     contentDescription = stringResource(R.string.cd_speak_phrase),
                                     tint = MaterialTheme.colorScheme.primary,
                                     modifier = Modifier.size(18.dp)

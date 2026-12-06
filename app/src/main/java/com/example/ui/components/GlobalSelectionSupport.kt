@@ -7,6 +7,7 @@ import androidx.compose.animation.slideInVertically
 import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -21,6 +22,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.ContentCut
@@ -29,7 +31,7 @@ import androidx.compose.material.icons.rounded.OfflineBolt
 import androidx.compose.material.icons.rounded.SelectAll
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material.icons.rounded.Translate
-import androidx.compose.material.icons.rounded.VolumeUp
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.HorizontalDivider
@@ -50,7 +52,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.ClipboardManager
+import androidx.compose.ui.platform.LocalClipboardManager
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalTextToolbar
 import androidx.compose.ui.platform.TextToolbar
 import androidx.compose.ui.platform.TextToolbarStatus
@@ -60,6 +65,10 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.zIndex
+import com.example.ui.theme.VibrantEmerald
+import com.example.ui.theme.VibrantOrange
+import com.example.ui.theme.VibrantSky
+import com.example.util.DeviceActions
 import com.example.util.OfflineTranslationResult
 
 data class SelectionMenuState(
@@ -123,6 +132,70 @@ fun SelectableBlock(
         SelectionContainer(modifier = modifier) {
             content()
         }
+    }
+}
+
+/**
+ * Provides full Copy / Share / Offline Persian Translation selection support INSIDE ModalBottomSheets
+ * and Dialogs (which render in separate Android windows outside MainApp's root Scaffold overlay).
+ */
+@Composable
+fun SelectionAwareSheetContent(
+    onCopyText: (String, String) -> Unit,
+    onShareText: (String, String) -> Unit,
+    onTranslateText: (String) -> Unit,
+    modifier: Modifier = Modifier,
+    content: @Composable () -> Unit
+) {
+    val context = LocalContext.current
+    val sheetToolbar = remember { SiteTextToolbar() }
+    val systemClipboard = LocalClipboardManager.current
+    val sheetClipboard = remember(systemClipboard) { SiteClipboardManager(systemClipboard) }
+
+    fun extractSelection(): String {
+        sheetClipboard.clearCaptured()
+        sheetToolbar.menuState.onCopy?.invoke()
+        sheetToolbar.forceHide()
+        val captured = sheetClipboard.lastCopiedText.trim()
+        return captured.ifBlank { DeviceActions.readClipboardText(context).trim() }
+    }
+
+    Box(modifier = modifier.fillMaxWidth()) {
+        CompositionLocalProvider(
+            LocalTextToolbar provides sheetToolbar,
+            LocalClipboardManager provides sheetClipboard
+        ) {
+            content()
+        }
+
+        FloatingSelectionActionBar(
+            menuState = sheetToolbar.menuState,
+            onCopyClicked = {
+                val copied = extractSelection()
+                if (copied.isNotBlank()) onCopyText("selection", copied)
+            },
+            onShareClicked = {
+                val selected = extractSelection()
+                if (selected.isNotBlank()) onShareText("SiteEng Excerpt", selected)
+            },
+            onTranslateClicked = {
+                val selected = extractSelection()
+                if (selected.isNotBlank()) onTranslateText(selected)
+            },
+            onCutClicked = {
+                sheetToolbar.menuState.onCut?.invoke()
+                sheetToolbar.forceHide()
+            },
+            onPasteClicked = {
+                sheetToolbar.menuState.onPaste?.invoke()
+                sheetToolbar.forceHide()
+            },
+            onSelectAllClicked = {
+                sheetToolbar.menuState.onSelectAll?.invoke()
+            },
+            onDismiss = { sheetToolbar.forceHide() },
+            modifier = Modifier.align(Alignment.TopCenter)
+        )
     }
 }
 
@@ -284,6 +357,10 @@ fun FloatingSelectionActionBar(
                     if (menuState.onCopy != null) {
                         FilledTonalButton(
                             onClick = onCopyClicked,
+                            colors = ButtonDefaults.filledTonalButtonColors(
+                                containerColor = VibrantSky,
+                                contentColor = Color.White
+                            ),
                             contentPadding = PaddingValues(horizontal = 10.dp, vertical = 4.dp),
                             modifier = Modifier
                                 .weight(1f)
@@ -295,6 +372,10 @@ fun FloatingSelectionActionBar(
                         }
                         FilledTonalButton(
                             onClick = onShareClicked,
+                            colors = ButtonDefaults.filledTonalButtonColors(
+                                containerColor = VibrantOrange,
+                                contentColor = Color.White
+                            ),
                             contentPadding = PaddingValues(horizontal = 10.dp, vertical = 4.dp),
                             modifier = Modifier
                                 .weight(1f)
@@ -306,6 +387,10 @@ fun FloatingSelectionActionBar(
                         }
                         FilledTonalButton(
                             onClick = onTranslateClicked,
+                            colors = ButtonDefaults.filledTonalButtonColors(
+                                containerColor = VibrantEmerald,
+                                contentColor = Color.White
+                            ),
                             contentPadding = PaddingValues(horizontal = 10.dp, vertical = 4.dp),
                             modifier = Modifier
                                 .weight(1.15f)
@@ -358,6 +443,7 @@ fun SelectionTranslationSheet(
     onSpeakText: (String) -> Unit,
     onCopyText: (String, String) -> Unit,
     onShareText: (String, String) -> Unit,
+    onTranslateText: (String) -> Unit = {},
     onDismiss: () -> Unit
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
@@ -367,77 +453,83 @@ fun SelectionTranslationSheet(
         sheetState = sheetState,
         modifier = Modifier.testTag("selection_translation_sheet")
     ) {
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .verticalScroll(rememberScrollState())
-                .padding(horizontal = 18.dp)
-                .padding(bottom = 28.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
+        SelectionAwareSheetContent(
+            onCopyText = onCopyText,
+            onShareText = onShareText,
+            onTranslateText = onTranslateText
         ) {
-            // Header with 100% Offline Badge + TTS button
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.SpaceBetween,
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+            SelectableBlock {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .verticalScroll(rememberScrollState())
+                        .padding(horizontal = 18.dp)
+                        .padding(bottom = 28.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
-                    Icon(
-                        imageVector = Icons.Rounded.Translate,
-                        contentDescription = null,
-                        tint = MaterialTheme.colorScheme.primary
-                    )
-                    Column {
-                        Text(
-                            text = "ترجمه فوری فارسی",
-                            style = MaterialTheme.typography.titleMedium.copy(textDirection = TextDirection.Rtl),
-                            fontWeight = FontWeight.Bold
-                        )
+                    // Header with 100% Offline Badge + TTS button
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(4.dp)
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
                             Icon(
-                                imageVector = Icons.Rounded.OfflineBolt,
+                                imageVector = Icons.Rounded.Translate,
                                 contentDescription = null,
-                                tint = MaterialTheme.colorScheme.tertiary,
-                                modifier = Modifier.size(13.dp)
+                                tint = MaterialTheme.colorScheme.primary
                             )
-                            Text(
-                                text = "۱۰۰٪ آفلاین · بدون نیاز به اینترنت",
-                                style = MaterialTheme.typography.labelSmall.copy(textDirection = TextDirection.Rtl),
-                                color = MaterialTheme.colorScheme.tertiary,
-                                fontWeight = FontWeight.SemiBold
+                            Column {
+                                Text(
+                                    text = "ترجمه فوری فارسی",
+                                    style = MaterialTheme.typography.titleMedium.copy(textDirection = TextDirection.Rtl),
+                                    fontWeight = FontWeight.Bold
+                                )
+                                Row(
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.spacedBy(4.dp)
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Rounded.OfflineBolt,
+                                        contentDescription = null,
+                                        tint = MaterialTheme.colorScheme.tertiary,
+                                        modifier = Modifier.size(13.dp)
+                                    )
+                                    Text(
+                                        text = "۱۰۰٪ آفلاین · بدون نیاز به اینترنت",
+                                        style = MaterialTheme.typography.labelSmall.copy(textDirection = TextDirection.Rtl),
+                                        color = MaterialTheme.colorScheme.tertiary,
+                                        fontWeight = FontWeight.SemiBold
+                                    )
+                                }
+                            }
+                        }
+                        IconButton(onClick = { onSpeakText(state.selectedText) }) {
+                            Icon(
+                                imageVector = Icons.AutoMirrored.Rounded.VolumeUp,
+                                contentDescription = "Listen to selected text",
+                                tint = MaterialTheme.colorScheme.primary
                             )
                         }
                     }
-                }
-                IconButton(onClick = { onSpeakText(state.selectedText) }) {
-                    Icon(
-                        imageVector = Icons.Rounded.VolumeUp,
-                        contentDescription = "Listen to selected text",
-                        tint = MaterialTheme.colorScheme.primary
-                    )
-                }
-            }
 
-            // Original selected English text
-            Surface(
-                color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.7f),
-                shape = RoundedCornerShape(12.dp),
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                Text(
-                    text = state.selectedText,
-                    style = MaterialTheme.typography.bodyLarge,
-                    fontWeight = FontWeight.Medium,
-                    color = MaterialTheme.colorScheme.onSurface,
-                    modifier = Modifier.padding(12.dp)
-                )
-            }
+                    // Original selected English text
+                    Surface(
+                        color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.7f),
+                        shape = RoundedCornerShape(12.dp),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Text(
+                            text = state.selectedText,
+                            style = MaterialTheme.typography.bodyLarge,
+                            fontWeight = FontWeight.Medium,
+                            color = MaterialTheme.colorScheme.onSurface,
+                            modifier = Modifier.padding(12.dp)
+                        )
+                    }
 
             // 1. Offline Exact Match (Word, Term, Collocation, or Full Sentence)
             state.offlineResult.exactMatch?.let { match ->
@@ -607,6 +699,8 @@ fun SelectionTranslationSheet(
                     Spacer(modifier = Modifier.width(6.dp))
                     Text("اشتراک‌گذاری", maxLines = 1)
                 }
+            }
+        }
             }
         }
     }

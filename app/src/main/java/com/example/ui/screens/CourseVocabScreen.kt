@@ -86,6 +86,7 @@ fun CourseVocabScreen(
     onSpeakText: (String) -> Unit,
     onCopyText: (String, String) -> Unit,
     onShareText: (String, String) -> Unit,
+    showInternalModeSwitcher: Boolean = true,
     modifier: Modifier = Modifier
 ) {
     val listState = rememberLazyListState()
@@ -249,23 +250,25 @@ fun CourseVocabScreen(
         }
 
         // 2. Mode Switcher: Course Vocab vs Key Site Sentences
-        item {
-            SingleChoiceSegmentedButtonRow(modifier = Modifier.fillMaxWidth()) {
-                SegmentedButton(
-                    selected = subMode == 0,
-                    onClick = { onSelectSubMode(0) },
-                    shape = SegmentedButtonDefaults.itemShape(index = 0, count = 2),
-                    modifier = Modifier.testTag("course_mode_vocab_btn")
-                ) {
-                    Text("Vocab (${allVocab.size})", maxLines = 1)
-                }
-                SegmentedButton(
-                    selected = subMode == 1,
-                    onClick = { onSelectSubMode(1) },
-                    shape = SegmentedButtonDefaults.itemShape(index = 1, count = 2),
-                    modifier = Modifier.testTag("course_mode_sentences_btn")
-                ) {
-                    Text("Key Sentences (${allSentences.size})", maxLines = 1)
+        if (showInternalModeSwitcher) {
+            item {
+                SingleChoiceSegmentedButtonRow(modifier = Modifier.fillMaxWidth()) {
+                    SegmentedButton(
+                        selected = subMode == 0,
+                        onClick = { onSelectSubMode(0) },
+                        shape = SegmentedButtonDefaults.itemShape(index = 0, count = 2),
+                        modifier = Modifier.testTag("course_mode_vocab_btn")
+                    ) {
+                        Text("Vocab (${allVocab.size})", maxLines = 1)
+                    }
+                    SegmentedButton(
+                        selected = subMode == 1,
+                        onClick = { onSelectSubMode(1) },
+                        shape = SegmentedButtonDefaults.itemShape(index = 1, count = 2),
+                        modifier = Modifier.testTag("course_mode_sentences_btn")
+                    ) {
+                        Text("Key Sentences (${allSentences.size})", maxLines = 1)
+                    }
                 }
             }
         }

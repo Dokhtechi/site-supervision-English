@@ -10,6 +10,7 @@ import androidx.room.PrimaryKey
 import androidx.room.Query
 import androidx.room.Room
 import androidx.room.RoomDatabase
+import androidx.room.Transaction
 import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
 import kotlinx.coroutines.flow.Flow
@@ -127,6 +128,96 @@ interface SiteEngDao {
 
     @Query("DELETE FROM mastered_sentences WHERE sentenceId = :sentenceId")
     suspend fun unmarkSentenceMastered(sentenceId: String)
+
+    // Snapshot & Atomic Restore Support for Backup/Restore
+    @Query("SELECT * FROM saved_documents ORDER BY updatedAt DESC")
+    suspend fun getAllSavedDocumentsOnce(): List<SavedDocumentEntity>
+
+    @Query("SELECT * FROM completed_scenarios ORDER BY completedAt DESC")
+    suspend fun getAllCompletedScenariosOnce(): List<CompletedScenarioEntity>
+
+    @Query("SELECT * FROM checklist_progress")
+    suspend fun getAllChecklistProgressOnce(): List<ChecklistProgressEntity>
+
+    @Query("SELECT * FROM bookmarked_phrases ORDER BY savedAt DESC")
+    suspend fun getAllBookmarkedPhrasesOnce(): List<BookmarkedPhraseEntity>
+
+    @Query("SELECT * FROM completed_drills")
+    suspend fun getAllCompletedDrillsOnce(): List<CompletedDrillEntity>
+
+    @Query("SELECT * FROM mastered_vocab")
+    suspend fun getAllMasteredVocabOnce(): List<MasteredVocabEntity>
+
+    @Query("SELECT * FROM mastered_sentences")
+    suspend fun getAllMasteredSentencesOnce(): List<MasteredSentenceEntity>
+
+    @Query("DELETE FROM saved_documents")
+    suspend fun clearSavedDocuments()
+
+    @Query("DELETE FROM completed_scenarios")
+    suspend fun clearCompletedScenarios()
+
+    @Query("DELETE FROM checklist_progress")
+    suspend fun clearChecklistProgress()
+
+    @Query("DELETE FROM bookmarked_phrases")
+    suspend fun clearBookmarkedPhrases()
+
+    @Query("DELETE FROM completed_drills")
+    suspend fun clearCompletedDrills()
+
+    @Query("DELETE FROM mastered_vocab")
+    suspend fun clearMasteredVocab()
+
+    @Query("DELETE FROM mastered_sentences")
+    suspend fun clearMasteredSentences()
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertSavedDocuments(items: List<SavedDocumentEntity>)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertCompletedScenarios(items: List<CompletedScenarioEntity>)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertChecklistProgress(items: List<ChecklistProgressEntity>)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertBookmarkedPhrases(items: List<BookmarkedPhraseEntity>)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertCompletedDrills(items: List<CompletedDrillEntity>)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertMasteredVocab(items: List<MasteredVocabEntity>)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertMasteredSentences(items: List<MasteredSentenceEntity>)
+
+    @Transaction
+    suspend fun replaceAllUserData(
+        savedDocuments: List<SavedDocumentEntity>,
+        completedScenarios: List<CompletedScenarioEntity>,
+        checklistProgress: List<ChecklistProgressEntity>,
+        bookmarkedPhrases: List<BookmarkedPhraseEntity>,
+        completedDrills: List<CompletedDrillEntity>,
+        masteredVocab: List<MasteredVocabEntity>,
+        masteredSentences: List<MasteredSentenceEntity>
+    ) {
+        clearSavedDocuments()
+        clearCompletedScenarios()
+        clearChecklistProgress()
+        clearBookmarkedPhrases()
+        clearCompletedDrills()
+        clearMasteredVocab()
+        clearMasteredSentences()
+        if (savedDocuments.isNotEmpty()) insertSavedDocuments(savedDocuments)
+        if (completedScenarios.isNotEmpty()) insertCompletedScenarios(completedScenarios)
+        if (checklistProgress.isNotEmpty()) insertChecklistProgress(checklistProgress)
+        if (bookmarkedPhrases.isNotEmpty()) insertBookmarkedPhrases(bookmarkedPhrases)
+        if (completedDrills.isNotEmpty()) insertCompletedDrills(completedDrills)
+        if (masteredVocab.isNotEmpty()) insertMasteredVocab(masteredVocab)
+        if (masteredSentences.isNotEmpty()) insertMasteredSentences(masteredSentences)
+    }
 }
 
 @Database(

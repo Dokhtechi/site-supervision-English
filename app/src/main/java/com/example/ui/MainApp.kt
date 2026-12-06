@@ -16,18 +16,14 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Bolt
 import androidx.compose.material.icons.outlined.Description
-import androidx.compose.material.icons.outlined.EventNote
 import androidx.compose.material.icons.outlined.Home
-import androidx.compose.material.icons.outlined.MenuBook
 import androidx.compose.material.icons.outlined.RecordVoiceOver
 import androidx.compose.material.icons.outlined.School
 import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.DarkMode
 import androidx.compose.material.icons.rounded.Description
-import androidx.compose.material.icons.rounded.EventNote
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.LightMode
-import androidx.compose.material.icons.rounded.MenuBook
 import androidx.compose.material.icons.rounded.RecordVoiceOver
 import androidx.compose.material.icons.rounded.School
 import androidx.compose.material.icons.rounded.Settings
@@ -62,26 +58,24 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalTextToolbar
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.R
 import com.example.model.AppTab
 import com.example.ui.components.ConnectivityStatusPill
 import com.example.ui.components.FloatingSelectionActionBar
+import com.example.ui.components.HowItWorksGuideSheet
 import com.example.ui.components.SelectionTranslationSheet
 import com.example.ui.components.SelectionTranslationState
 import com.example.ui.components.SiteClipboardManager
 import com.example.ui.components.SiteTextToolbar
-import com.example.ui.screens.CourseVocabScreen
 import com.example.ui.screens.DocsScreen
 import com.example.ui.screens.FieldQuickScreen
 import com.example.ui.screens.HomeScreen
-import com.example.ui.screens.PhrasebookScreen
+import com.example.ui.screens.LearnHubScreen
 import com.example.ui.screens.RoleplayScreen
 import com.example.ui.screens.SettingsScreen
-import com.example.ui.screens.WeeklyMomsScreen
 import com.example.util.DeviceActions
 import com.example.util.MaleVoiceAccent
 import com.example.util.OfflineSpeechPlayer
@@ -125,7 +119,11 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
     val redPenPhrases by viewModel.redPenPhrases.collectAsStateWithLifecycle()
     val smartLetterTemplates by viewModel.smartLetterTemplates.collectAsStateWithLifecycle()
     val selectionTranslation by viewModel.selectionTranslation.collectAsStateWithLifecycle()
+    val backupUiState by viewModel.backupUiState.collectAsStateWithLifecycle()
+    val pendingRestorePayload by viewModel.pendingRestorePayload.collectAsStateWithLifecycle()
+
     var showSettings by remember { mutableStateOf(false) }
+    var showHowItWorksSheet by remember { mutableStateOf(false) }
 
     // Global custom TextToolbar + ClipboardManager enabling Copy, Share & instant Offline Persian Translation anywhere in the app
     val siteTextToolbar = remember { SiteTextToolbar() }
@@ -173,6 +171,16 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
         }
     }
 
+    fun openExternalUrl(url: String) {
+        val opened = DeviceActions.openUrl(context, url)
+        if (!opened) {
+            DeviceActions.copyToClipboard(context, "GitHub Link", url)
+            scope.launch {
+                snackbarHostState.showSnackbar("No browser found — link copied to clipboard.")
+            }
+        }
+    }
+
     fun extractSelectedTextViaCopy(): String {
         siteClipboard.clearCaptured()
         siteTextToolbar.menuState.onCopy?.invoke()
@@ -205,24 +213,6 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                         titleContentColor = MaterialTheme.colorScheme.onBackground
                     ),
                     actions = {
-                        IconButton(
-                            onClick = {
-                                siteTextToolbar.forceHide()
-                                showSettings = false
-                                viewModel.selectTab(AppTab.FIELD_QUICK)
-                            },
-                            modifier = Modifier.testTag("open_field_quick_top_btn")
-                        ) {
-                            Icon(
-                                imageVector = Icons.Rounded.Bolt,
-                                contentDescription = stringResource(R.string.cd_open_field_pocket),
-                                tint = if (!showSettings && selectedTab == AppTab.FIELD_QUICK) {
-                                    MaterialTheme.colorScheme.primary
-                                } else {
-                                    MaterialTheme.colorScheme.secondary
-                                }
-                            )
-                        }
                         ConnectivityStatusPill(
                             isOnlineAiActive = appData.isOnlineAiActive,
                             isForcedOffline = appData.preferences.forceOfflineMode,
@@ -313,11 +303,10 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                                 label = {
                                     Text(
                                         text = tab.label,
-                                        maxLines = 2,
-                                        softWrap = true,
-                                        textAlign = TextAlign.Center,
-                                        fontSize = 9.sp,
-                                        lineHeight = 10.sp
+                                        style = MaterialTheme.typography.labelSmall,
+                                        maxLines = 1,
+                                        softWrap = false,
+                                        overflow = TextOverflow.Ellipsis
                                     )
                                 },
                                 modifier = Modifier.testTag("nav_tab_${tab.name.lowercase()}")
@@ -349,7 +338,7 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                                         contentDescription = tab.label
                                     )
                                 },
-                                label = { Text(tab.label) },
+                                label = { Text(tab.label, maxLines = 1) },
                                 modifier = Modifier.testTag("rail_tab_${tab.name.lowercase()}")
                             )
                         }
@@ -374,8 +363,11 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                             key(selectedTab, showSettings) {
                                 if (showSettings) {
                                     SettingsScreen(
-                                        preferences = appData.preferences,
+                                        appData = appData,
                                         selectedVoiceAccent = voiceAccent,
+                                        backupUiState = backupUiState,
+                                        pendingRestorePayload = pendingRestorePayload,
+                                        suggestedBackupFilename = viewModel.buildSuggestedBackupFilename(),
                                         onSelectVoiceAccent = { accent ->
                                             voiceAccent = accent
                                             speechPlayer.setAccent(accent)
@@ -388,8 +380,18 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                                         onBack = { showSettings = false },
                                         onSetFontScale = viewModel::setFontScale,
                                         onTogglePersianNotes = viewModel::togglePersianNotes,
-                                        onToggleDarkTheme = viewModel::toggleDarkTheme,
-                                        onToggleForceOffline = viewModel::toggleForceOfflineMode
+                                        onToggleForceOffline = viewModel::toggleForceOfflineMode,
+                                        onOpenHowItWorks = {
+                                            showSettings = false
+                                            showHowItWorksSheet = true
+                                        },
+                                        onExportBackupUri = viewModel::exportBackupToUri,
+                                        onInspectBackupUri = viewModel::inspectBackupUri,
+                                        onConfirmRestore = viewModel::confirmPendingRestore,
+                                        onCancelRestore = viewModel::cancelPendingRestore,
+                                        onClearBackupStatus = viewModel::clearBackupStatus,
+                                        onOpenUrl = ::openExternalUrl,
+                                        onCopyText = ::copyWithToast
                                     )
                                 } else {
                                     when (selectedTab) {
@@ -404,12 +406,16 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                                             totalScenarios = viewModel.allScenarios.size + negotiationScenarios.size + ipcAuditCases.size,
                                             totalCourseVocab = courseVocab.size,
                                             totalCourseSentences = courseSentences.size,
+                                            totalWeeklyMoms = weeklyMoms.size,
                                             selectedDrillOptionId = selectedQuickDrillOptionId,
                                             onSelectDrillOption = viewModel::selectQuickDrillOption,
                                             onNextDrill = viewModel::nextQuickDrill,
                                             onSpeakText = { speechPlayer.speak(it) },
                                             onCopyText = ::copyWithToast,
+                                            onStartBeginnerScenario = viewModel::startGuidedBeginnerScenario,
                                             onOpenFieldQuick = { viewModel.selectTab(AppTab.FIELD_QUICK) },
+                                            onOpenHowItWorks = { showHowItWorksSheet = true },
+                                            onDismissWelcomeGuide = viewModel::dismissWelcomeGuide,
                                             onReplayNegotiation = { scenario ->
                                                 viewModel.startNegotiationScenario(scenario)
                                                 viewModel.openNegotiationSimTab()
@@ -421,7 +427,10 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                                             },
                                             onNavigateTab = viewModel::selectTab,
                                             onOpenCourseTab = viewModel::openCourseTab,
+                                            onOpenPhrasebook = viewModel::openPhrasebookTab,
                                             onOpenDocsSubTab = viewModel::openDocsSubTab,
+                                            onOpenWeeklyMoms = viewModel::openWeeklyMomsTab,
+                                            onOpenCheatSheet = viewModel::openCheatSheetTab,
                                             onOpenNegotiationSim = viewModel::openNegotiationSimTab,
                                             onOpenLiveTutor = viewModel::openLiveTutorTab
                                         )
@@ -441,45 +450,6 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                                             },
                                             onOpenLetterBuilder = { viewModel.openDocsSubTab(1) },
                                             onOpenIpcLab = { viewModel.openDocsSubTab(0) }
-                                        )
-                                        AppTab.VOCAB -> CourseVocabScreen(
-                                            subMode = courseSubMode,
-                                            onSelectSubMode = viewModel::setCourseSubMode,
-                                            allVocab = courseVocab,
-                                            allSentences = courseSentences,
-                                            masteredVocabIds = appData.masteredVocabIds,
-                                            masteredSentenceIds = appData.masteredSentenceIds,
-                                            selectedMonth = selectedCourseMonth,
-                                            selectedLesson = selectedCourseLesson,
-                                            searchQuery = courseSearchQuery,
-                                            hideMastered = hideMasteredCourse,
-                                            onSelectMonth = viewModel::selectCourseMonth,
-                                            onSelectLesson = viewModel::selectCourseLesson,
-                                            onSearchChange = viewModel::updateCourseSearch,
-                                            onToggleHideMastered = viewModel::toggleHideMasteredCourse,
-                                            onToggleVocabMastered = viewModel::toggleVocabMastered,
-                                            onToggleSentenceMastered = viewModel::toggleSentenceMastered,
-                                            onSpeakText = { speechPlayer.speak(it) },
-                                            onCopyText = ::copyWithToast,
-                                            onShareText = { subject, text ->
-                                                DeviceActions.sharePlainText(context, subject, text)
-                                            }
-                                        )
-                                        AppTab.MOMS -> WeeklyMomsScreen(
-                                            allMoms = weeklyMoms,
-                                            searchQuery = momSearchQuery,
-                                            selectedPhase = selectedMomPhase,
-                                            activeMom = selectedMomWeek,
-                                            onSearchChange = viewModel::updateMomSearch,
-                                            onSelectPhase = viewModel::selectMomPhase,
-                                            onOpenMom = viewModel::openWeeklyMom,
-                                            onCloseMom = viewModel::closeWeeklyMom,
-                                            onSpeakText = { speechPlayer.speak(it) },
-                                            onCopyText = ::copyWithToast,
-                                            onShareText = { subject, text ->
-                                                DeviceActions.sharePlainText(context, subject, text)
-                                            },
-                                            onTranslateText = viewModel::translateSelectedText
                                         )
                                         AppTab.ROLEPLAY -> RoleplayScreen(
                                             subMode = roleplaySubMode,
@@ -533,6 +503,10 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                                             templates = viewModel.allDocumentTemplates,
                                             negotiationScripts = viewModel.allNegotiationScripts,
                                             savedDocuments = appData.savedDocuments,
+                                            weeklyMoms = weeklyMoms,
+                                            momSearchQuery = momSearchQuery,
+                                            selectedMomPhase = selectedMomPhase,
+                                            activeMom = selectedMomWeek,
                                             showPersianNotes = appData.preferences.showPersianNotes,
                                             onCompleteIpcCase = viewModel::markIpcAuditCaseCompleted,
                                             onToggleBookmark = viewModel::togglePhraseBookmark,
@@ -550,22 +524,43 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                                                     snackbarHostState.showSnackbar("Draft deleted")
                                                 }
                                             },
+                                            onMomSearchChange = viewModel::updateMomSearch,
+                                            onSelectMomPhase = viewModel::selectMomPhase,
+                                            onOpenMom = viewModel::openWeeklyMom,
+                                            onCloseMom = viewModel::closeWeeklyMom,
                                             onCopyText = ::copyWithToast,
                                             onShareText = { subject, text ->
                                                 DeviceActions.sharePlainText(context, subject, text)
                                             },
-                                            onSpeakText = { speechPlayer.speak(it) }
+                                            onSpeakText = { speechPlayer.speak(it) },
+                                            onTranslateText = viewModel::translateSelectedText
                                         )
-                                        AppTab.PHRASEBOOK -> PhrasebookScreen(
+                                        AppTab.LEARN -> LearnHubScreen(
+                                            subMode = courseSubMode,
+                                            onSelectSubMode = viewModel::setCourseSubMode,
+                                            allVocab = courseVocab,
+                                            allSentences = courseSentences,
+                                            masteredVocabIds = appData.masteredVocabIds,
+                                            masteredSentenceIds = appData.masteredSentenceIds,
+                                            selectedMonth = selectedCourseMonth,
+                                            selectedLesson = selectedCourseLesson,
+                                            courseSearchQuery = courseSearchQuery,
+                                            hideMastered = hideMasteredCourse,
+                                            onSelectMonth = viewModel::selectCourseMonth,
+                                            onSelectLesson = viewModel::selectCourseLesson,
+                                            onCourseSearchChange = viewModel::updateCourseSearch,
+                                            onToggleHideMastered = viewModel::toggleHideMasteredCourse,
+                                            onToggleVocabMastered = viewModel::toggleVocabMastered,
+                                            onToggleSentenceMastered = viewModel::toggleSentenceMastered,
                                             allPhrases = viewModel.allPhrases,
-                                            searchQuery = phraseSearch,
-                                            selectedCategory = selectedPhraseCategory,
+                                            phraseSearchQuery = phraseSearch,
+                                            selectedPhraseCategory = selectedPhraseCategory,
                                             onlyBookmarks = onlyBookmarks,
                                             onlyLetters = onlyLetters,
                                             bookmarkedIds = appData.bookmarkedPhraseIds,
                                             showPersianNotes = appData.preferences.showPersianNotes,
-                                            onSearchChange = viewModel::updatePhraseSearch,
-                                            onSelectCategory = viewModel::selectPhraseCategory,
+                                            onPhraseSearchChange = viewModel::updatePhraseSearch,
+                                            onSelectPhraseCategory = viewModel::selectPhraseCategory,
                                             onToggleOnlyBookmarks = viewModel::toggleOnlyBookmarksFilter,
                                             onToggleOnlyLetters = viewModel::toggleOnlyLettersFilter,
                                             onToggleBookmark = viewModel::togglePhraseBookmark,
@@ -624,6 +619,19 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
         }
     }
 
+    // Reopenable Bilingual "How It Works & Service Guide" Bottom Sheet
+    if (showHowItWorksSheet) {
+        HowItWorksGuideSheet(
+            isWelcomeCardHidden = appData.preferences.hasDismissedWelcomeGuide,
+            onDismiss = { showHowItWorksSheet = false },
+            onRestoreWelcomeCard = viewModel::showWelcomeGuideCard,
+            onStartBeginnerScenario = viewModel::startGuidedBeginnerScenario,
+            onOpenFieldQuick = { viewModel.selectTab(AppTab.FIELD_QUICK) },
+            onOpenDocs = { viewModel.selectTab(AppTab.DOCS) },
+            onOpenLearn = { viewModel.openCourseTab(0) }
+        )
+    }
+
     // Instant 100% Offline Persian Translation Bottom Sheet
     val currentTranslation = selectionTranslation
     if (currentTranslation is SelectionTranslationState.Showing) {
@@ -642,9 +650,7 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
 private fun tabIcon(tab: AppTab, selected: Boolean) = when (tab) {
     AppTab.HOME -> if (selected) Icons.Rounded.Home else Icons.Outlined.Home
     AppTab.FIELD_QUICK -> if (selected) Icons.Rounded.Bolt else Icons.Outlined.Bolt
-    AppTab.VOCAB -> if (selected) Icons.Rounded.School else Icons.Outlined.School
-    AppTab.MOMS -> if (selected) Icons.Rounded.EventNote else Icons.Outlined.EventNote
     AppTab.ROLEPLAY -> if (selected) Icons.Rounded.RecordVoiceOver else Icons.Outlined.RecordVoiceOver
     AppTab.DOCS -> if (selected) Icons.Rounded.Description else Icons.Outlined.Description
-    AppTab.PHRASEBOOK -> if (selected) Icons.Rounded.MenuBook else Icons.Outlined.MenuBook
+    AppTab.LEARN -> if (selected) Icons.Rounded.School else Icons.Outlined.School
 }

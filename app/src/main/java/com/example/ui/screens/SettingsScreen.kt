@@ -1,6 +1,8 @@
 package com.example.ui.screens
 
 import androidx.activity.compose.BackHandler
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -20,29 +22,44 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.automirrored.rounded.HelpOutline
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
+import androidx.compose.material.icons.automirrored.rounded.OpenInNew
+import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.AutoAwesome
+import androidx.compose.material.icons.rounded.Backup
+import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.CloudOff
-import androidx.compose.material.icons.rounded.DarkMode
+import androidx.compose.material.icons.rounded.Code
+import androidx.compose.material.icons.rounded.ContentCopy
+import androidx.compose.material.icons.rounded.Download
+import androidx.compose.material.icons.rounded.ErrorOutline
 import androidx.compose.material.icons.rounded.FormatSize
 import androidx.compose.material.icons.rounded.Info
-import androidx.compose.material.icons.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.RecordVoiceOver
+import androidx.compose.material.icons.rounded.Restore
 import androidx.compose.material.icons.rounded.Schedule
+import androidx.compose.material.icons.rounded.SystemUpdate
 import androidx.compose.material.icons.rounded.TextDecrease
 import androidx.compose.material.icons.rounded.TextIncrease
 import androidx.compose.material.icons.rounded.Translate
-import androidx.compose.material.icons.rounded.VolumeUp
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Slider
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.Alignment
@@ -56,11 +73,21 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
+import com.example.BuildConfig
 import com.example.R
+import com.example.data.local.SiteEngBackupPayload
 import com.example.data.local.UserPreferences
+import com.example.ui.AppDataState
+import com.example.ui.BackupUiState
 import com.example.ui.components.SelectableBlock
 import com.example.util.MaleVoiceAccent
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 import kotlin.math.roundToInt
+
+private const val GITHUB_REPO_URL = "https://github.com/Dokhtechi/site-supervision-English"
+private const val GITHUB_RELEASES_URL = "https://github.com/Dokhtechi/site-supervision-English/releases"
 
 private data class FontPreset(val label: String, val scale: Float)
 
@@ -82,45 +109,73 @@ private val DAILY_STUDY_PLAN = listOf(
     StudyStep(
         stepNumber = "۱",
         duration = "۷ دقیقه",
-        title = "لغات تخصصی و فلش‌کارت دوره (تب Vocab ← بخش Vocab)",
+        title = "لغات تخصصی و فلش‌کارت دوره (تب Learn ← بخش Vocab)",
         description = "هر روز ۲ تا ۳ لغت جدید را به ترتیب درس و جلسه (Lesson / Session) بخوانید؛ تلفظ صوتی انگلیسی را گوش دهید، عبارات ترکیبی (Collocations) را لمس کنید و در پایان با فلش‌کارت‌های زیر لیست مرور کنید و تیک «بلد شدم» بزنید."
     ),
     StudyStep(
         stepNumber = "۲",
         duration = "۶ دقیقه",
-        title = "حفظ جملات کلیدی کارگاه (تب Vocab ← بخش Key Sentences)",
+        title = "حفظ جملات کلیدی کارگاه (تب Learn ← بخش Sentences)",
         description = "روزانه ۱ تا ۲ جمله کلیدی کارگاهی را با صدای طبیعی مردانه گوش دهید و با صدای بلند تکرار کنید. سپس با فلش‌کارت جمله‌ای (حالت فارسی به انگلیسی) خودتان را بسنجید تا جمله کامل ملکه ذهنتان شود."
     ),
     StudyStep(
         stepNumber = "۳",
         duration = "۷ دقیقه",
-        title = "چالش سریع و مکالمه واقعی (تب Home و Roleplay)",
-        description = "چالش کوتاه صفحه Home را بزنید و یک مرحله از سناریوهای شبیه‌ساز کارگاهی (Roleplay) را تمرین کنید. هر زمان اینترنت داشتید، در بخش «Live AI Tutor» موقعیت‌های واقعی پروژه را تمرین کنید تا نمره قاطعیت و اصلاح گرامر بگیرید."
+        title = "مکالمه واقعی و مذاکره با پیمانکار (تب Speak و Field Quick)",
+        description = "یک مرحله از سناریوهای مذاکره کارگاهی (Negotiation Sim) یا شبیه‌ساز مکالمه را تمرین کنید و در کارگاه برای پاسخ‌های فوری از تب Field Quick استفاده کنید. هر زمان اینترنت داشتید، با Live AI Tutor تمرین آزاد انجام دهید."
     ),
     StudyStep(
         stepNumber = "۴",
         duration = "۵ دقیقه",
-        title = "اسناد، چک‌لیست‌ها و عبارات دیپلماتیک (تب Docs و Phrases)",
-        description = "هفته‌ای دو بار چک‌لیست صورت‌وضعیت (IPC) یا گزارش روزانه را مرور کنید، با فرم‌ساز نامه‌ها یک مکاتبه رسمی (NCR، SI، MoM یا اخطار تاخیر) بسازید و لحن «دیپلماتیک» در برابر «قاطع قراردادی» را در بخش Phrases مقایسه کنید."
+        title = "صورت‌وضعیت، نامه‌ها و ۵۴ صورتجلسه (تب Docs و Phrases)",
+        description = "هفته‌ای دو بار پرونده‌های بررسی صورت‌وضعیت (IPC Lab)، چک‌لیست‌ها یا نمونه‌های ۵۴ صورتجلسه هفتگی (54 MoMs) را مرور کنید و با Letter Builder یک مکاتبه رسمی (NCR، SI، اخطار تاخیر) بسازید."
     )
 )
 
 @Composable
 fun SettingsScreen(
-    preferences: UserPreferences,
+    appData: AppDataState,
     selectedVoiceAccent: MaleVoiceAccent,
+    backupUiState: BackupUiState,
+    pendingRestorePayload: SiteEngBackupPayload?,
+    suggestedBackupFilename: String,
     onSelectVoiceAccent: (MaleVoiceAccent) -> Unit,
     onTestVoice: () -> Unit,
     onBack: () -> Unit,
     onSetFontScale: (Float) -> Unit,
     onTogglePersianNotes: () -> Unit,
-    onToggleDarkTheme: () -> Unit,
     onToggleForceOffline: () -> Unit,
+    onOpenHowItWorks: () -> Unit,
+    onExportBackupUri: (android.net.Uri) -> Unit,
+    onInspectBackupUri: (android.net.Uri) -> Unit,
+    onConfirmRestore: () -> Unit,
+    onCancelRestore: () -> Unit,
+    onClearBackupStatus: () -> Unit,
+    onOpenUrl: (String) -> Unit,
+    onCopyText: (String, String) -> Unit,
     modifier: Modifier = Modifier
 ) {
     BackHandler(onBack = onBack)
 
+    val preferences: UserPreferences = appData.preferences
     val percentText = "${(preferences.fontScale * 100).roundToInt()}%"
+
+    // Zero-permission Android Storage Access Framework launchers for Backup Export & Import
+    val exportBackupLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.CreateDocument("application/json")
+    ) { uri ->
+        if (uri != null) {
+            onExportBackupUri(uri)
+        }
+    }
+
+    val importBackupLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.OpenDocument()
+    ) { uri ->
+        if (uri != null) {
+            onInspectBackupUri(uri)
+        }
+    }
 
     Column(modifier = modifier.fillMaxSize()) {
         // Header bar
@@ -146,13 +201,13 @@ fun SettingsScreen(
                 }
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
-                        text = "تنظیمات و راهنمای یادگیری",
+                        text = "تنظیمات، پشتیبان‌گیری و راهنما",
                         style = MaterialTheme.typography.titleLarge.copy(
                             textDirection = TextDirection.Rtl
                         )
                     )
                     Text(
-                        text = "Settings, Font Size & Persian Study Guide",
+                        text = "Settings, Backup & Restore, GitHub Updates & Guide",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -166,7 +221,29 @@ fun SettingsScreen(
                 verticalArrangement = Arrangement.spacedBy(16.dp),
                 modifier = Modifier.fillMaxSize()
             ) {
-                // 1. Font Size Section
+                // 1. Backup & Restore Progress, Learning & Saved Items
+                item {
+                    BackupRestoreSectionCard(
+                        appData = appData,
+                        backupUiState = backupUiState,
+                        onExportClick = { exportBackupLauncher.launch(suggestedBackupFilename) },
+                        onImportClick = {
+                            importBackupLauncher.launch(arrayOf("application/json", "text/plain", "*/*"))
+                        },
+                        onDismissStatus = onClearBackupStatus
+                    )
+                }
+
+                // 2. GitHub Repository & Updates Section
+                item {
+                    GitHubUpdatesSectionCard(
+                        onOpenReleases = { onOpenUrl(GITHUB_RELEASES_URL) },
+                        onOpenRepository = { onOpenUrl(GITHUB_REPO_URL) },
+                        onCopyRepoUrl = { onCopyText("GitHub Repository", GITHUB_REPO_URL) }
+                    )
+                }
+
+                // 3. Font Size Section
                 item {
                     SettingsSectionCard(
                         icon = Icons.Rounded.FormatSize,
@@ -298,12 +375,12 @@ fun SettingsScreen(
                     }
                 }
 
-                // 2. Display & Mode Preferences
+                // 4. Display & Mode Preferences (Dark/Light Mode toggle intentionally lives in Home TopAppBar)
                 item {
                     SettingsSectionCard(
                         icon = Icons.Rounded.Translate,
-                        title = "تنظیمات نمایش و مطالعه",
-                        subtitle = "شخصی‌سازی محیط برنامه متناسب با شرایط کارگاه یا مطالعه روزانه"
+                        title = "تنظیمات مطالعه و حالت آفلاین",
+                        subtitle = "شخصی‌سازی محیط مطالعه روزانه (تغییر تم شب/روز از آیکون بالای صفحه اصلی انجام می‌شود)"
                     ) {
                         SettingsSwitchRow(
                             icon = Icons.Rounded.Translate,
@@ -312,15 +389,6 @@ fun SettingsScreen(
                             checked = preferences.showPersianNotes,
                             onCheckedChange = { onTogglePersianNotes() },
                             testTag = "settings_persian_switch"
-                        )
-                        HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-                        SettingsSwitchRow(
-                            icon = Icons.Rounded.DarkMode,
-                            title = "حالت شب (تیره)",
-                            subtitle = "مناسب مطالعه در نور کم و صرفه‌جویی در باتری",
-                            checked = preferences.darkThemeEnabled,
-                            onCheckedChange = { onToggleDarkTheme() },
-                            testTag = "settings_dark_switch"
                         )
                         HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                         SettingsSwitchRow(
@@ -334,7 +402,7 @@ fun SettingsScreen(
                     }
                 }
 
-                // 2.5 Natural Male Voice & Accent Settings
+                // 5. Natural Male Voice & Accent Settings
                 item {
                     SettingsSectionCard(
                         icon = Icons.Rounded.RecordVoiceOver,
@@ -363,7 +431,7 @@ fun SettingsScreen(
                                 .testTag("test_male_voice_btn")
                         ) {
                             Icon(
-                                imageVector = Icons.Rounded.VolumeUp,
+                                imageVector = Icons.AutoMirrored.Rounded.VolumeUp,
                                 contentDescription = null,
                                 modifier = Modifier.size(18.dp)
                             )
@@ -373,197 +441,211 @@ fun SettingsScreen(
                     }
                 }
 
-                // 3. Fluent Persian User Guide & Daily Study Plan
+                // 6. Fluent Persian User Guide & Daily Study Plan
                 item {
                     SelectableBlock {
                         SettingsSectionCard(
-                            icon = Icons.Rounded.MenuBook,
+                            icon = Icons.AutoMirrored.Rounded.MenuBook,
                             title = "راهنمای استفاده از برنامه و نقشه راه ۱ ساله",
                             subtitle = "چطور با SiteEng در یک دوره ۱ ساله منظم به زبان انگلیسی کارگاهی مسلط شویم؟"
                         ) {
-                        Text(
-                            text = "این برنامه ویژه مهندسان ناظر و مقیم (Resident / Site Supervision Engineer) با سطح زبان متوسط طراحی شده است و کل محتوای آموزشی آن به صورت ۱۰۰٪ آفلاین درون گوشی ذخیره شده تا در کارگاه، سفر یا بدون اینترنت همیشه همراه شما باشد.",
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onSurface
-                        )
+                            Text(
+                                text = "این برنامه ویژه مهندسان ناظر و مقیم (Resident / Site Supervision Engineer) با سطح زبان متوسط طراحی شده است و کل محتوای آموزشی آن به صورت ۱۰۰٪ آفلاین درون گوشی ذخیره شده تا در کارگاه، سفر یا بدون اینترنت همیشه همراه شما باشد.",
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = MaterialTheme.colorScheme.onSurface
+                            )
 
-                        Spacer(modifier = Modifier.height(8.dp))
-
-                        // Course Duration & 1-Year Roadmap Highlight Box
-                        Surface(
-                            color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.55f),
-                            shape = RoundedCornerShape(14.dp),
-                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.3f)),
-                            modifier = Modifier.fillMaxWidth()
-                        ) {
-                            Column(
-                                modifier = Modifier.padding(12.dp),
-                                verticalArrangement = Arrangement.spacedBy(6.dp)
+                            FilledTonalButton(
+                                onClick = onOpenHowItWorks,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .testTag("settings_open_quick_guide_btn")
                             ) {
+                                Icon(
+                                    imageVector = Icons.AutoMirrored.Rounded.HelpOutline,
+                                    contentDescription = null,
+                                    modifier = Modifier.size(18.dp)
+                                )
+                                Spacer(modifier = Modifier.width(6.dp))
+                                Text("نمایش راهنمای سریع شروع (How It Works)")
+                            }
+
+                            Spacer(modifier = Modifier.height(4.dp))
+
+                            // Course Duration & 1-Year Roadmap Highlight Box
+                            Surface(
+                                color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.55f),
+                                shape = RoundedCornerShape(14.dp),
+                                border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.3f)),
+                                modifier = Modifier.fillMaxWidth()
+                            ) {
+                                Column(
+                                    modifier = Modifier.padding(12.dp),
+                                    verticalArrangement = Arrangement.spacedBy(6.dp)
+                                ) {
+                                    Text(
+                                        text = "مدت زمان دوره: ۱ سال کامل (۱۲ ماه · ۴۸ درس هفتگی · ۱۴۴ جلسه)",
+                                        style = MaterialTheme.typography.titleSmall,
+                                        fontWeight = FontWeight.Bold,
+                                        color = MaterialTheme.colorScheme.primary
+                                    )
+                                    Text(
+                                        text = "این دوره شامل ۳۳۶ واژه تخصصی عمرانی (به‌همراه بیش از ۱۰۰۰ عبارت ترکیبی و مثال)، ۲۴۰ جمله کلیدی و کاربردی کارگاه با تلفظ صوتی، فلش‌کارت لغت و جمله، و سناریوهای مکالمه واقعی است:",
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = MaterialTheme.colorScheme.onSurface
+                                    )
+                                    Text(
+                                        text = "• ماه ۱ تا ۳ (درس ۱ تا ۱۲): تجهیز کارگاه، نقشه‌برداری، عملیات خاکی و فونداسیون\n" +
+                                            "• ماه ۴ تا ۶ (درس ۱۳ تا ۲۴): بتن‌ریزی، آرماتوربندی، قالب‌بندی، اسکلت فلزی، پل و آسفالت\n" +
+                                            "• ماه ۷ تا ۹ (درس ۲۵ تا ۳۶): تأسیسات زیرزمینی، کنترل کیفیت (QA/QC و NCR) و ایمنی (HSE)\n" +
+                                            "• ماه ۱۰ تا ۱۲ (درس ۳۷ تا ۴۸): گزارش پیشرفت، جلسات کارگاهی، صورت‌وضعیت (IPC)، ادعاها، مکاتبات و تحویل پروژه",
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                                    )
+                                }
+                            }
+
+                            Spacer(modifier = Modifier.height(8.dp))
+
+                            // 5 clean bottom tabs overview
+                            GuideBulletBox(
+                                title = "آشنایی سریع با ۵ تب اصلی برنامه:",
+                                lines = listOf(
+                                    "• خانه (Home): راهنمای شروع سریع، دسترسی فوری به Field Quick، مرور موارد نشان‌شده، آمار پیشرفت و چالش ۲ دقیقه‌ای.",
+                                    "• پاسخ فوری کارگاه (Field Quick): ۲۰ عبارت آماده و قاطع برای توقف کار (Hold Point)، کسورات IPC، مصوبات جلسه و پاسخ به پیمانکار با کپی، پخش صوت و نشان‌گذاری تک‌لمسی.",
+                                    "• مکالمه و مذاکره (Speak): شبیه‌ساز ۸ مذاکره حساس با پیمانکار، تمرین‌های چندمرحله‌ای آفلاین و معلم هوشمند آنلاین (Live AI Tutor).",
+                                    "• اسناد و صورتجلسات (Docs): آزمایشگاه بررسی صورت‌وضعیت (IPC Lab)، فرم‌ساز نامه‌های هوشمند (Letters)، آرشیو ۵۴ صورتجلسه هفتگی کارگاه (54 MoMs)، برگه تقلب شخصی (Cheat-Sheet) و چک‌لیست‌ها.",
+                                    "• آموزش و لغات (Learn): شامل دوره ۱ ساله لغات (۳۳۶ واژه)، جملات کلیدی کارگاه (۲۴۰ جمله) به‌همراه فلش‌کارت، و بانک عبارات کارگاهی (Phrases) در ۷ دسته عمرانی.",
+                                    "• قابلیت انتخاب متن در کل برنامه: روی هر کلمه یا جمله انگشت خود را نگه دارید تا منوی «کپی، اشتراک‌گذاری و ترجمه فوری آفلاین به فارسی» باز شود."
+                                )
+                            )
+
+                            Spacer(modifier = Modifier.height(10.dp))
+
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(6.dp)
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.Schedule,
+                                    contentDescription = null,
+                                    tint = MaterialTheme.colorScheme.secondary,
+                                    modifier = Modifier.size(18.dp)
+                                )
                                 Text(
-                                    text = "مدت زمان دوره: ۱ سال کامل (۱۲ ماه · ۴۸ درس هفتگی · ۱۴۴ جلسه)",
+                                    text = "برنامه یادگیری پیشنهادی روزانه (۲۵ دقیقه در روز برای تسلط کامل در ۱ سال)",
                                     style = MaterialTheme.typography.titleSmall,
                                     fontWeight = FontWeight.Bold,
                                     color = MaterialTheme.colorScheme.primary
                                 )
-                                Text(
-                                    text = "این دوره شامل ۳۳۶ واژه تخصصی عمرانی (به‌همراه بیش از ۱۰۰۰ عبارت ترکیبی و مثال)، ۲۴۰ جمله کلیدی و کاربردی کارگاه با تلفظ صوتی عادی و آهسته، فلش‌کارت لغت و جمله، و سناریوهای مکالمه واقعی است:",
-                                    style = MaterialTheme.typography.bodySmall,
-                                    color = MaterialTheme.colorScheme.onSurface
-                                )
-                                Text(
-                                    text = "• ماه ۱ تا ۳ (درس ۱ تا ۱۲): تجهیز کارگاه، نقشه‌برداری، عملیات خاکی و فونداسیون\n" +
-                                        "• ماه ۴ تا ۶ (درس ۱۳ تا ۲۴): بتن‌ریزی، آرماتوربندی، قالب‌بندی، اسکلت فلزی، پل و آسفالت\n" +
-                                        "• ماه ۷ تا ۹ (درس ۲۵ تا ۳۶): تأسیسات زیرزمینی، کنترل کیفیت (QA/QC و NCR) و ایمنی (HSE)\n" +
-                                        "• ماه ۱۰ تا ۱۲ (درس ۳۷ تا ۴۸): گزارش پیشرفت، جلسات کارگاهی، صورت‌وضعیت (IPC)، ادعاها، مکاتبات و تحویل پروژه",
-                                    style = MaterialTheme.typography.bodySmall,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                                )
                             }
-                        }
 
-                        Spacer(modifier = Modifier.height(8.dp))
+                            Spacer(modifier = Modifier.height(6.dp))
 
-                        // 6 tabs overview
-                        GuideBulletBox(
-                            title = "آشنایی سریع با ۶ بخش اصلی برنامه:",
-                            lines = listOf(
-                                "• خانه (Home): نمایش تمرکز روزانه، آمار پیشرفت ذخیره شده روی گوشی، دسترسی سریع به دوره ۱ ساله و یک تمرین ۲ دقیقه‌ای.",
-                                "• دوره لغات و جملات (Vocab): شامل دو بخش «لغات دوره (۳۳۶ واژه)» با معنی فارسی زیر هر عبارت ترکیبی و «جملات کلیدی کارگاه (۲۴۰ جمله)» مرتب‌شده به ترتیب ماه، درس و جلسه، به‌همراه فلش‌کارت تمرینی در زیر هر بخش.",
-                                "• صورتجلسات هفتگی (MoMs): آرشیو کامل ۵۴ صورتجلسه واقعی و تخصصی کارگاهی (از هفته ۱ تجهیز کارگاه تا هفته ۵۴ تحویل قطعی) به زبان اصلی انگلیسی برای ایده‌گرفتن در نگارش صورتجلسات واقعی.",
-                                "• مکالمه و شبیه‌ساز (Speak): سناریوهای چندمرحله‌ای آفلاین (بتن‌ریزی، اختلاف IPC، تاخیر برنامه، تراکم خاک، ایمنی گودبرداری) + بخش معلم هوشمند آنلاین (Live AI Tutor).",
-                                "• اسناد و مکاتبات (Docs): چک‌لیست‌های تیک‌زدنی صورت‌وضعیت (IPC) و گزارش روزانه، فرم‌ساز نامه‌های رسمی (NCR، SI، MoM، اخطار تاخیر) و جملات مذاکره.",
-                                "• عبارات کارگاهی (Phrases): بانک عبارات و اصطلاحات سریع در ۷ دسته عمرانی با مقایسه لحن «محترمانه» در برابر «قاطع قراردادی».",
-                                "• قابلیت انتخاب متن در کل برنامه: در هر جای برنامه روی هر کلمه یا جمله انگشت خود را نگه دارید تا بلافاصله منوی «کپی، اشتراک‌گذاری و ترجمه فوری به فارسی» باز شود."
-                            )
-                        )
-
-                        Spacer(modifier = Modifier.height(10.dp))
-
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(6.dp)
-                        ) {
-                            Icon(
-                                imageVector = Icons.Rounded.Schedule,
-                                contentDescription = null,
-                                tint = MaterialTheme.colorScheme.secondary,
-                                modifier = Modifier.size(18.dp)
-                            )
-                            Text(
-                                text = "برنامه یادگیری پیشنهادی روزانه (۲۵ دقیقه در روز برای تسلط کامل در ۱ سال)",
-                                style = MaterialTheme.typography.titleSmall,
-                                fontWeight = FontWeight.Bold,
-                                color = MaterialTheme.colorScheme.primary
-                            )
-                        }
-
-                        Spacer(modifier = Modifier.height(6.dp))
-
-                        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                            DAILY_STUDY_PLAN.forEach { step ->
-                                Surface(
-                                    color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.55f),
-                                    shape = RoundedCornerShape(12.dp),
-                                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
-                                    modifier = Modifier.fillMaxWidth()
-                                ) {
-                                    Row(
-                                        modifier = Modifier.padding(12.dp),
-                                        horizontalArrangement = Arrangement.spacedBy(10.dp),
-                                        verticalAlignment = Alignment.Top
+                            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                                DAILY_STUDY_PLAN.forEach { step ->
+                                    Surface(
+                                        color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.55f),
+                                        shape = RoundedCornerShape(12.dp),
+                                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                                        modifier = Modifier.fillMaxWidth()
                                     ) {
-                                        Box(
-                                            modifier = Modifier
-                                                .size(28.dp)
-                                                .clip(CircleShape)
-                                                .background(MaterialTheme.colorScheme.primary),
-                                            contentAlignment = Alignment.Center
+                                        Row(
+                                            modifier = Modifier.padding(12.dp),
+                                            horizontalArrangement = Arrangement.spacedBy(10.dp),
+                                            verticalAlignment = Alignment.Top
                                         ) {
-                                            Text(
-                                                text = step.stepNumber,
-                                                style = MaterialTheme.typography.labelMedium,
-                                                color = MaterialTheme.colorScheme.onPrimary,
-                                                fontWeight = FontWeight.Bold
-                                            )
-                                        }
-                                        Column(
-                                            modifier = Modifier.weight(1f),
-                                            verticalArrangement = Arrangement.spacedBy(4.dp)
-                                        ) {
-                                            Row(
-                                                verticalAlignment = Alignment.CenterVertically,
-                                                horizontalArrangement = Arrangement.SpaceBetween,
-                                                modifier = Modifier.fillMaxWidth()
+                                            Box(
+                                                modifier = Modifier
+                                                    .size(28.dp)
+                                                    .clip(CircleShape)
+                                                    .background(MaterialTheme.colorScheme.primary),
+                                                contentAlignment = Alignment.Center
                                             ) {
                                                 Text(
-                                                    text = step.title,
-                                                    style = MaterialTheme.typography.titleSmall,
-                                                    color = MaterialTheme.colorScheme.onSurface,
-                                                    modifier = Modifier.weight(1f)
+                                                    text = step.stepNumber,
+                                                    style = MaterialTheme.typography.labelMedium,
+                                                    color = MaterialTheme.colorScheme.onPrimary,
+                                                    fontWeight = FontWeight.Bold
                                                 )
-                                                Surface(
-                                                    color = MaterialTheme.colorScheme.secondaryContainer,
-                                                    shape = RoundedCornerShape(6.dp)
+                                            }
+                                            Column(
+                                                modifier = Modifier.weight(1f),
+                                                verticalArrangement = Arrangement.spacedBy(4.dp)
+                                            ) {
+                                                Row(
+                                                    verticalAlignment = Alignment.CenterVertically,
+                                                    horizontalArrangement = Arrangement.SpaceBetween,
+                                                    modifier = Modifier.fillMaxWidth()
                                                 ) {
                                                     Text(
-                                                        text = step.duration,
-                                                        style = MaterialTheme.typography.labelSmall,
-                                                        color = MaterialTheme.colorScheme.onSecondaryContainer,
-                                                        modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                                        text = step.title,
+                                                        style = MaterialTheme.typography.titleSmall,
+                                                        color = MaterialTheme.colorScheme.onSurface,
+                                                        modifier = Modifier.weight(1f)
                                                     )
+                                                    Surface(
+                                                        color = MaterialTheme.colorScheme.secondaryContainer,
+                                                        shape = RoundedCornerShape(6.dp)
+                                                    ) {
+                                                        Text(
+                                                            text = step.duration,
+                                                            style = MaterialTheme.typography.labelSmall,
+                                                            color = MaterialTheme.colorScheme.onSecondaryContainer,
+                                                            modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                                        )
+                                                    }
                                                 }
+                                                Text(
+                                                    text = step.description,
+                                                    style = MaterialTheme.typography.bodySmall,
+                                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                                )
                                             }
-                                            Text(
-                                                text = step.description,
-                                                style = MaterialTheme.typography.bodySmall,
-                                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                                            )
                                         }
                                     }
                                 }
                             }
-                        }
 
-                        Spacer(modifier = Modifier.height(10.dp))
+                            Spacer(modifier = Modifier.height(10.dp))
 
-                        // Offline vs Online tip
-                        Surface(
-                            color = MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.55f),
-                            shape = RoundedCornerShape(12.dp),
-                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.tertiary.copy(alpha = 0.35f)),
-                            modifier = Modifier.fillMaxWidth()
-                        ) {
-                            Row(
-                                modifier = Modifier.padding(12.dp),
-                                horizontalArrangement = Arrangement.spacedBy(8.dp),
-                                verticalAlignment = Alignment.Top
+                            // Offline vs Online tip
+                            Surface(
+                                color = MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.55f),
+                                shape = RoundedCornerShape(12.dp),
+                                border = BorderStroke(1.dp, MaterialTheme.colorScheme.tertiary.copy(alpha = 0.35f)),
+                                modifier = Modifier.fillMaxWidth()
                             ) {
-                                Icon(
-                                    imageVector = Icons.Rounded.AutoAwesome,
-                                    contentDescription = null,
-                                    tint = MaterialTheme.colorScheme.tertiary,
-                                    modifier = Modifier.size(18.dp)
-                                )
-                                Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                                    Text(
-                                        text = "نکته طلایی برای پیشرفت سریع:",
-                                        style = MaterialTheme.typography.titleSmall,
-                                        color = MaterialTheme.colorScheme.onTertiaryContainer
+                                Row(
+                                    modifier = Modifier.padding(12.dp),
+                                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                    verticalAlignment = Alignment.Top
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Rounded.AutoAwesome,
+                                        contentDescription = null,
+                                        tint = MaterialTheme.colorScheme.tertiary,
+                                        modifier = Modifier.size(18.dp)
                                     )
-                                    Text(
-                                        text = "همه تمرین‌های اصلی، فرهنگ لغت، چک‌لیست‌ها، قالب نامه‌ها و تلفظ صوتی کاملاً آفلاین کار می‌کنند؛ بنابراین در مسیر رفت‌وآمد یا داخل کارگاه هم بدون اینترنت تمرین کنید. سعی کنید هر جمله مدل را حداقل ۲ بار با صدای بلند تکرار کنید تا در جلسات واقعی بدون مکث صحبت کنید.",
-                                        style = MaterialTheme.typography.bodySmall,
-                                        color = MaterialTheme.colorScheme.onTertiaryContainer
-                                    )
+                                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                                        Text(
+                                            text = "نکته طلایی برای پیشرفت سریع:",
+                                            style = MaterialTheme.typography.titleSmall,
+                                            color = MaterialTheme.colorScheme.onTertiaryContainer
+                                        )
+                                        Text(
+                                            text = "همه تمرین‌های اصلی، فرهنگ لغت، چک‌لیست‌ها، قالب نامه‌ها و تلفظ صوتی کاملاً آفلاین کار می‌کنند؛ بنابراین در مسیر رفت‌وآمد یا داخل کارگاه هم بدون اینترنت تمرین کنید. هر هفته یک نسخه پشتیبان بگیرید تا پیشرفتتان همیشه امن بماند.",
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = MaterialTheme.colorScheme.onTertiaryContainer
+                                        )
+                                    }
                                 }
                             }
                         }
                     }
-                    }
                 }
 
-                // 4. About & Creator Info Card
+                // 7. About & Creator Info Card
                 item {
                     SettingsSectionCard(
                         icon = Icons.Rounded.Info,
@@ -628,7 +710,7 @@ fun SettingsScreen(
                                         shape = RoundedCornerShape(8.dp)
                                     ) {
                                         Text(
-                                            text = "V.1.0",
+                                            text = "V.${BuildConfig.VERSION_NAME} (Build ${BuildConfig.VERSION_CODE})",
                                             style = MaterialTheme.typography.labelMedium,
                                             fontWeight = FontWeight.Bold,
                                             color = MaterialTheme.colorScheme.onPrimary,
@@ -642,6 +724,408 @@ fun SettingsScreen(
                 }
             }
         }
+    }
+
+    // Restore confirmation preview dialog so user reviews backup contents before replacing local data
+    if (pendingRestorePayload != null) {
+        RestoreBackupConfirmDialog(
+            payload = pendingRestorePayload,
+            onConfirm = onConfirmRestore,
+            onDismiss = onCancelRestore
+        )
+    }
+}
+
+@Composable
+private fun BackupRestoreSectionCard(
+    appData: AppDataState,
+    backupUiState: BackupUiState,
+    onExportClick: () -> Unit,
+    onImportClick: () -> Unit,
+    onDismissStatus: () -> Unit
+) {
+    val isBusy = backupUiState is BackupUiState.Busy
+    val masteredTotal = appData.masteredVocabIds.size + appData.masteredSentenceIds.size
+
+    SettingsSectionCard(
+        icon = Icons.Rounded.Backup,
+        title = "پشتیبان‌گیری و بازیابی پیشرفت (Backup & Restore)",
+        subtitle = "ذخیره فایل JSON از پیشرفت یادگیری، سناریوهای تکمیل‌شده، لغات، نشان‌شده‌ها و نامه‌های ذخیره‌شده برای انتقال به گوشی جدید یا پس از نصب مجدد"
+    ) {
+        // Current stored data summary box
+        Surface(
+            color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.55f),
+            shape = RoundedCornerShape(12.dp),
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Column(
+                modifier = Modifier.padding(12.dp),
+                verticalArrangement = Arrangement.spacedBy(4.dp)
+            ) {
+                Text(
+                    text = "اطلاعات فعلی ذخیره شده روی گوشی شما:",
+                    style = MaterialTheme.typography.labelMedium,
+                    fontWeight = FontWeight.Bold,
+                    color = MaterialTheme.colorScheme.primary
+                )
+                Text(
+                    text = "• ${appData.completedScenarios.size} سناریو و پرونده IPC تکمیل‌شده · ${appData.completedDrillIds.size} تمرین سریع\n" +
+                        "• $masteredTotal لغت و جمله مسلط‌شده · ${appData.bookmarkedPhraseIds.size} عبارت نشان‌شده\n" +
+                        "• ${appData.savedDocuments.size} نامه و یادداشت شخصی · استریک ${appData.preferences.studyStreakDays} روزه",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurface
+                )
+            }
+        }
+
+        // Action Buttons (Export & Restore via zero-permission Android SAF)
+        Row(
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Button(
+                onClick = onExportClick,
+                enabled = !isBusy,
+                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                modifier = Modifier
+                    .weight(1f)
+                    .testTag("settings_export_backup_btn")
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.Download,
+                    contentDescription = null,
+                    modifier = Modifier.size(18.dp)
+                )
+                Spacer(modifier = Modifier.width(6.dp))
+                Text("ذخیره پشتیبان", maxLines = 1)
+            }
+            OutlinedButton(
+                onClick = onImportClick,
+                enabled = !isBusy,
+                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                modifier = Modifier
+                    .weight(1f)
+                    .testTag("settings_import_backup_btn")
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.Restore,
+                    contentDescription = null,
+                    modifier = Modifier.size(18.dp)
+                )
+                Spacer(modifier = Modifier.width(6.dp))
+                Text("بازیابی فایل", maxLines = 1)
+            }
+        }
+
+        // Clear inline feedback for Busy / Success / Error
+        when (backupUiState) {
+            BackupUiState.Idle -> Unit
+            is BackupUiState.Busy -> {
+                Surface(
+                    color = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.6f),
+                    shape = RoundedCornerShape(12.dp),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        modifier = Modifier.padding(12.dp)
+                    ) {
+                        CircularProgressIndicator(
+                            strokeWidth = 2.dp,
+                            modifier = Modifier.size(18.dp)
+                        )
+                        Text(
+                            text = backupUiState.message,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onPrimaryContainer
+                        )
+                    }
+                }
+            }
+            is BackupUiState.Success -> {
+                Surface(
+                    color = MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.7f),
+                    shape = RoundedCornerShape(12.dp),
+                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.tertiary.copy(alpha = 0.4f)),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("backup_status_success")
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.Top,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        modifier = Modifier.padding(12.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.CheckCircle,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.tertiary,
+                            modifier = Modifier.size(20.dp)
+                        )
+                        Text(
+                            text = backupUiState.message,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onTertiaryContainer,
+                            modifier = Modifier.weight(1f)
+                        )
+                        IconButton(
+                            onClick = onDismissStatus,
+                            modifier = Modifier.size(24.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.Close,
+                                contentDescription = "Close notice",
+                                modifier = Modifier.size(16.dp)
+                            )
+                        }
+                    }
+                }
+            }
+            is BackupUiState.Error -> {
+                Surface(
+                    color = MaterialTheme.colorScheme.errorContainer.copy(alpha = 0.75f),
+                    shape = RoundedCornerShape(12.dp),
+                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.error.copy(alpha = 0.45f)),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("backup_status_error")
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.Top,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        modifier = Modifier.padding(12.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.ErrorOutline,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.error,
+                            modifier = Modifier.size(20.dp)
+                        )
+                        Text(
+                            text = backupUiState.message,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onErrorContainer,
+                            modifier = Modifier.weight(1f)
+                        )
+                        IconButton(
+                            onClick = onDismissStatus,
+                            modifier = Modifier.size(24.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.Close,
+                                contentDescription = "Close error",
+                                modifier = Modifier.size(16.dp)
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun GitHubUpdatesSectionCard(
+    onOpenReleases: () -> Unit,
+    onOpenRepository: () -> Unit,
+    onCopyRepoUrl: () -> Unit
+) {
+    SettingsSectionCard(
+        icon = Icons.Rounded.SystemUpdate,
+        title = "گیت‌هاب و بروزرسانی برنامه (GitHub & Updates)",
+        subtitle = "بررسی و دانلود نسخه‌های جدید APK از صفحه رسمی مخزن در GitHub"
+    ) {
+        // Installed Version Row
+        Surface(
+            color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.55f),
+            shape = RoundedCornerShape(12.dp),
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Column(
+                modifier = Modifier.padding(12.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text(
+                        text = "نسخه نصب‌شده فعلی:",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    Surface(
+                        color = MaterialTheme.colorScheme.primaryContainer,
+                        shape = RoundedCornerShape(8.dp)
+                    ) {
+                        Text(
+                            text = "v${BuildConfig.VERSION_NAME} (Code ${BuildConfig.VERSION_CODE})",
+                            style = MaterialTheme.typography.labelMedium,
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.onPrimaryContainer,
+                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                        )
+                    }
+                }
+
+                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(6.dp),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text(
+                        text = GITHUB_REPO_URL,
+                        style = MaterialTheme.typography.bodySmall.copy(textDirection = TextDirection.Ltr),
+                        color = MaterialTheme.colorScheme.primary,
+                        modifier = Modifier.weight(1f)
+                    )
+                    IconButton(
+                        onClick = onCopyRepoUrl,
+                        modifier = Modifier
+                            .size(34.dp)
+                            .testTag("settings_copy_github_url_btn")
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.ContentCopy,
+                            contentDescription = "Copy GitHub URL",
+                            tint = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.size(18.dp)
+                        )
+                    }
+                }
+            }
+        }
+
+        // Open Releases & Repository Buttons
+        Button(
+            onClick = onOpenReleases,
+            modifier = Modifier
+                .fillMaxWidth()
+                .testTag("settings_github_releases_btn")
+        ) {
+            Icon(
+                imageVector = Icons.Rounded.Download,
+                contentDescription = null,
+                modifier = Modifier.size(18.dp)
+            )
+            Spacer(modifier = Modifier.width(6.dp))
+            Text("بررسی و دانلود نسخه جدید (GitHub Releases)")
+        }
+
+        OutlinedButton(
+            onClick = onOpenRepository,
+            modifier = Modifier
+                .fillMaxWidth()
+                .testTag("settings_github_repo_btn")
+        ) {
+            Icon(
+                imageVector = Icons.Rounded.Code,
+                contentDescription = null,
+                modifier = Modifier.size(18.dp)
+            )
+            Spacer(modifier = Modifier.width(6.dp))
+            Text("باز کردن صفحه مخزن در GitHub")
+            Spacer(modifier = Modifier.width(4.dp))
+            Icon(
+                imageVector = Icons.AutoMirrored.Rounded.OpenInNew,
+                contentDescription = null,
+                modifier = Modifier.size(15.dp)
+            )
+        }
+    }
+}
+
+@Composable
+private fun RestoreBackupConfirmDialog(
+    payload: SiteEngBackupPayload,
+    onConfirm: () -> Unit,
+    onDismiss: () -> Unit
+) {
+    val dateLabel = SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.US).format(Date(payload.exportedAt))
+
+    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
+        AlertDialog(
+            onDismissRequest = onDismiss,
+            icon = {
+                Icon(
+                    imageVector = Icons.Rounded.Restore,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.primary
+                )
+            },
+            title = {
+                Text(
+                    text = "تایید بازیابی فایل پشتیبان",
+                    style = MaterialTheme.typography.titleLarge
+                )
+            },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text(
+                        text = "فایل پشتیبان معتبر است و شامل اطلاعات زیر می‌باشد. با تایید، پیشرفت فعلی با این نسخه جایگزین می‌شود:",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    Surface(
+                        color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.65f),
+                        shape = RoundedCornerShape(12.dp),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Column(
+                            modifier = Modifier.padding(12.dp),
+                            verticalArrangement = Arrangement.spacedBy(4.dp)
+                        ) {
+                            Text(
+                                text = "• تاریخ پشتیبان: $dateLabel (نسخه ${payload.appVersion})",
+                                style = MaterialTheme.typography.bodySmall
+                            )
+                            Text(
+                                text = "• سناریوها و پرونده‌های IPC: ${payload.completedScenarios.size} مورد",
+                                style = MaterialTheme.typography.bodySmall
+                            )
+                            Text(
+                                text = "• لغات و جملات مسلط‌شده: ${payload.totalMasteredCount} مورد",
+                                style = MaterialTheme.typography.bodySmall
+                            )
+                            Text(
+                                text = "• عبارات نشان‌شده (Bookmarks): ${payload.bookmarkedPhrases.size} مورد",
+                                style = MaterialTheme.typography.bodySmall
+                            )
+                            Text(
+                                text = "• نامه‌ها و یادداشت‌های شخصی: ${payload.savedDocuments.size} سند",
+                                style = MaterialTheme.typography.bodySmall
+                            )
+                            Text(
+                                text = "• استریک مطالعه: ${payload.preferences.studyStreakDays} روز",
+                                style = MaterialTheme.typography.bodySmall
+                            )
+                        }
+                    }
+                }
+            },
+            confirmButton = {
+                Button(
+                    onClick = onConfirm,
+                    modifier = Modifier.testTag("confirm_restore_backup_btn")
+                ) {
+                    Text("بازیابی و جایگزینی")
+                }
+            },
+            dismissButton = {
+                TextButton(
+                    onClick = onDismiss,
+                    modifier = Modifier.testTag("cancel_restore_backup_btn")
+                ) {
+                    Text("انصراف")
+                }
+            }
+        )
     }
 }
 

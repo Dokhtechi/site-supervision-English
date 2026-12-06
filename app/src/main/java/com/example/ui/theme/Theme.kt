@@ -11,22 +11,22 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 
 private val SiteEngLightColorScheme = lightColorScheme(
-    primary = BlueprintNavy,
+    primary = Color(0xFF384CF0),
     onPrimary = Color.White,
-    primaryContainer = Color(0xFFD6E4F2),
-    onPrimaryContainer = BlueprintNavy,
+    primaryContainer = VibrantIndigoSoft,
+    onPrimaryContainer = Color(0xFF1E298A),
     secondary = SafetyAmber,
     onSecondary = Color.White,
     secondaryContainer = SafetyAmberSoft,
-    onSecondaryContainer = Color(0xFF451A03),
+    onSecondaryContainer = Color(0xFF7C2D12),
     tertiary = ComplianceTeal,
     onTertiary = Color.White,
     tertiaryContainer = ComplianceTealSoft,
-    onTertiaryContainer = Color(0xFF042F2E),
+    onTertiaryContainer = Color(0xFF064E3B),
     error = AlertCrimson,
     onError = Color.White,
     errorContainer = AlertCrimsonSoft,
-    onErrorContainer = Color(0xFF7F1D1D),
+    onErrorContainer = Color(0xFF881337),
     background = ConcreteWhite,
     onBackground = InkPrimary,
     surface = PaperWhite,
@@ -34,26 +34,28 @@ private val SiteEngLightColorScheme = lightColorScheme(
     surfaceVariant = SteelSurface,
     onSurfaceVariant = InkSecondary,
     outline = SteelOutline,
-    outlineVariant = Color(0xFFDCE3EC)
+    outlineVariant = Color(0xFFD9E1FF),
+    inverseSurface = Color(0xFF1E2656),
+    inverseOnSurface = Color(0xFFF4F6FF)
 )
 
 private val SiteEngDarkColorScheme = darkColorScheme(
-    primary = Color(0xFF93C5FD),
-    onPrimary = BlueprintNavy,
-    primaryContainer = BlueprintNavyLight,
-    onPrimaryContainer = Color(0xFFE0F2FE),
-    secondary = SafetyAmberBright,
-    onSecondary = Color(0xFF291400),
+    primary = Color(0xFF8FA2FF),
+    onPrimary = Color(0xFF0E1866),
+    primaryContainer = Color(0xFF28358A),
+    onPrimaryContainer = Color(0xFFE5EAFF),
+    secondary = Color(0xFFFFB067),
+    onSecondary = Color(0xFF471B00),
     secondaryContainer = DarkAmberContainer,
-    onSecondaryContainer = Color(0xFFFDE68A),
-    tertiary = Color(0xFF5EEAD4),
-    onTertiary = Color(0xFF022C22),
+    onSecondaryContainer = Color(0xFFFFE4C4),
+    tertiary = Color(0xFF34D399),
+    onTertiary = Color(0xFF023324),
     tertiaryContainer = DarkTealContainer,
-    onTertiaryContainer = Color(0xFFCCFBF1),
-    error = Color(0xFFFCA5A5),
-    onError = Color(0xFF450A0A),
+    onTertiaryContainer = Color(0xFFD1FAE5),
+    error = Color(0xFFFDA4AF),
+    onError = Color(0xFF4C0519),
     errorContainer = DarkCrimsonContainer,
-    onErrorContainer = Color(0xFFFEE2E2),
+    onErrorContainer = Color(0xFFFFE4E6),
     background = DarkBlueprintBg,
     onBackground = DarkInkPrimary,
     surface = DarkBlueprintSurface,
@@ -61,14 +63,16 @@ private val SiteEngDarkColorScheme = darkColorScheme(
     surfaceVariant = DarkBlueprintSurfaceHigh,
     onSurfaceVariant = DarkInkSecondary,
     outline = DarkBlueprintOutline,
-    outlineVariant = Color(0xFF233952)
+    outlineVariant = Color(0xFF2B386B),
+    inverseSurface = Color(0xFFEAEFFF),
+    inverseOnSurface = Color(0xFF141B38)
 )
 
 val SiteEngShapes = Shapes(
-    extraSmall = RoundedCornerShape(6.dp),
-    small = RoundedCornerShape(10.dp),
-    medium = RoundedCornerShape(14.dp),
-    large = RoundedCornerShape(20.dp),
+    extraSmall = RoundedCornerShape(8.dp),
+    small = RoundedCornerShape(12.dp),
+    medium = RoundedCornerShape(16.dp),
+    large = RoundedCornerShape(22.dp),
     extraLarge = RoundedCornerShape(28.dp)
 )
 

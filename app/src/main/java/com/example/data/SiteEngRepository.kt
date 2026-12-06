@@ -1,6 +1,7 @@
 package com.example.data
 
 import android.content.Context
+import com.example.BuildConfig
 import com.example.data.local.BookmarkedPhraseEntity
 import com.example.data.local.ChecklistProgressEntity
 import com.example.data.local.CompletedDrillEntity
@@ -9,6 +10,7 @@ import com.example.data.local.MasteredSentenceEntity
 import com.example.data.local.MasteredVocabEntity
 import com.example.data.local.PreferencesRepository
 import com.example.data.local.SavedDocumentEntity
+import com.example.data.local.SiteEngBackupPayload
 import com.example.data.local.SiteEngDao
 import com.example.data.local.UserPreferences
 import com.example.data.offline.CourseAssetLoader
@@ -152,5 +154,34 @@ class SiteEngRepository(
     suspend fun toggleForceOfflineMode() = prefsRepo.toggleForceOfflineMode()
     suspend fun toggleDarkTheme() = prefsRepo.toggleDarkTheme()
     suspend fun setFontScale(scale: Float) = prefsRepo.setFontScale(scale)
+    suspend fun setWelcomeGuideDismissed(dismissed: Boolean) = prefsRepo.setWelcomeGuideDismissed(dismissed)
     suspend fun advanceDailyDrill() = prefsRepo.advanceDailyDrill(quickDrills.size)
+
+    suspend fun createBackupPayload(): SiteEngBackupPayload {
+        return SiteEngBackupPayload(
+            appVersion = BuildConfig.VERSION_NAME,
+            exportedAt = System.currentTimeMillis(),
+            preferences = prefsRepo.getPreferencesOnce(),
+            savedDocuments = dao.getAllSavedDocumentsOnce(),
+            completedScenarios = dao.getAllCompletedScenariosOnce(),
+            checklistProgress = dao.getAllChecklistProgressOnce(),
+            bookmarkedPhrases = dao.getAllBookmarkedPhrasesOnce(),
+            completedDrills = dao.getAllCompletedDrillsOnce(),
+            masteredVocab = dao.getAllMasteredVocabOnce(),
+            masteredSentences = dao.getAllMasteredSentencesOnce()
+        )
+    }
+
+    suspend fun restoreBackupPayload(payload: SiteEngBackupPayload) {
+        dao.replaceAllUserData(
+            savedDocuments = payload.savedDocuments,
+            completedScenarios = payload.completedScenarios,
+            checklistProgress = payload.checklistProgress,
+            bookmarkedPhrases = payload.bookmarkedPhrases,
+            completedDrills = payload.completedDrills,
+            masteredVocab = payload.masteredVocab,
+            masteredSentences = payload.masteredSentences
+        )
+        prefsRepo.restorePreferences(payload.preferences)
+    }
 }

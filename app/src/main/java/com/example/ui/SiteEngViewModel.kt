@@ -1,16 +1,22 @@
 package com.example.ui
 
 import android.app.Application
+import android.net.Uri
 import android.util.Log
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.ai.LiveTutorService
 import com.example.data.SiteEngRepository
+import com.example.data.local.BackupSerializer
 import com.example.data.local.CompletedScenarioEntity
 import com.example.data.local.PreferencesRepository
 import com.example.data.local.SavedDocumentEntity
+import com.example.data.local.SiteEngBackupPayload
 import com.example.data.local.SiteEngDatabase
 import com.example.data.local.UserPreferences
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 import com.example.model.AiTutorEvaluation
 import com.example.model.AppTab
 import com.example.model.ChecklistGroup
@@ -52,6 +58,13 @@ sealed interface LiveTutorUiState {
     data object Loading : LiveTutorUiState
     data class Success(val evaluation: AiTutorEvaluation) : LiveTutorUiState
     data class Error(val message: String) : LiveTutorUiState
+}
+
+sealed interface BackupUiState {
+    data object Idle : BackupUiState
+    data class Busy(val message: String) : BackupUiState
+    data class Success(val message: String) : BackupUiState
+    data class Error(val message: String) : BackupUiState
 }
 
 data class ActiveRoleplaySession(
@@ -301,12 +314,29 @@ class SiteEngViewModel(application: Application) : AndroidViewModel(application)
     private val _selectionTranslation = MutableStateFlow<SelectionTranslationState>(SelectionTranslationState.Idle)
     val selectionTranslation: StateFlow<SelectionTranslationState> = _selectionTranslation.asStateFlow()
 
+    // Offline Progress Backup & Restore State
+    private val _backupUiState = MutableStateFlow<BackupUiState>(BackupUiState.Idle)
+    val backupUiState: StateFlow<BackupUiState> = _backupUiState.asStateFlow()
+
+    private val _pendingRestorePayload = MutableStateFlow<SiteEngBackupPayload?>(null)
+    val pendingRestorePayload: StateFlow<SiteEngBackupPayload?> = _pendingRestorePayload.asStateFlow()
+
     fun selectTab(tab: AppTab) {
         _selectedTab.value = tab
     }
 
     fun openDocsSubTab(index: Int) {
         _docsSubTab.value = index
+        _selectedTab.value = AppTab.DOCS
+    }
+
+    fun openWeeklyMomsTab() {
+        _docsSubTab.value = 2
+        _selectedTab.value = AppTab.DOCS
+    }
+
+    fun openCheatSheetTab() {
+        _docsSubTab.value = 3
         _selectedTab.value = AppTab.DOCS
     }
 
@@ -318,6 +348,24 @@ class SiteEngViewModel(application: Application) : AndroidViewModel(application)
     fun openNegotiationSimTab() {
         _roleplaySubMode.value = 0
         _selectedTab.value = AppTab.ROLEPLAY
+    }
+
+    fun startGuidedBeginnerScenario() {
+        val firstNegotiation = _negotiationScenarios.value.firstOrNull()
+        if (firstNegotiation != null) {
+            _activeNegotiationSession.value = ActiveNegotiationSession(scenario = firstNegotiation)
+            _roleplaySubMode.value = 0
+            _selectedTab.value = AppTab.ROLEPLAY
+        } else {
+            val firstRoleplay = allScenarios.firstOrNull()
+            if (firstRoleplay != null) {
+                _activeSession.value = ActiveRoleplaySession(scenario = firstRoleplay)
+                _roleplaySubMode.value = 1
+                _selectedTab.value = AppTab.ROLEPLAY
+            } else {
+                _selectedTab.value = AppTab.ROLEPLAY
+            }
+        }
     }
 
     fun setRoleplaySubMode(mode: Int) {
@@ -333,6 +381,101 @@ class SiteEngViewModel(application: Application) : AndroidViewModel(application)
     fun toggleForceOfflineMode() = viewModelScope.launch { repository.toggleForceOfflineMode() }
     fun toggleDarkTheme() = viewModelScope.launch { repository.toggleDarkTheme() }
     fun setFontScale(scale: Float) = viewModelScope.launch { repository.setFontScale(scale) }
+    fun dismissWelcomeGuide() = viewModelScope.launch { repository.setWelcomeGuideDismissed(true) }
+    fun showWelcomeGuideCard() = viewModelScope.launch { repository.setWelcomeGuideDismissed(false) }
+
+    // Offline JSON Backup & Restore Actions (Zero-Permission Android SAF)
+    fun buildSuggestedBackupFilename(): String {
+        val stamp = SimpleDateFormat("yyyy-MM-dd", Locale.US).format(Date())
+        return "siteeng-backup-$stamp.json"
+    }
+
+    fun exportBackupToUri(uri: Uri) {
+        viewModelScope.launch {
+            _backupUiState.value = BackupUiState.Busy("Preparing offline backup file...")
+            val result = withContext(Dispatchers.IO) {
+                runCatching {
+                    val payload = repository.createBackupPayload()
+                    val json = BackupSerializer.toJson(payload)
+                    val resolver = getApplication<Application>().contentResolver
+                    val stream = resolver.openOutputStream(uri, "wt")
+                        ?: resolver.openOutputStream(uri)
+                        ?: throw IllegalStateException("Could not open selected location for writing.")
+                    stream.bufferedWriter(Charsets.UTF_8).use { writer ->
+                        writer.write(json)
+                        writer.flush()
+                    }
+                    payload
+                }
+            }
+            result.onSuccess { payload ->
+                _backupUiState.value = BackupUiState.Success(
+                    "پشتیبان با موفقیت ذخیره شد (${payload.completedScenarios.size} سناریو، ${payload.totalMasteredCount} لغت و جمله، ${payload.bookmarkedPhrases.size} نشان‌شده، ${payload.savedDocuments.size} سند)."
+                )
+            }.onFailure { err ->
+                Log.e(TAG, "Backup export failed", err)
+                _backupUiState.value = BackupUiState.Error(
+                    "خطا در ذخیره فایل پشتیبان: ${err.localizedMessage ?: "مسیر انتخاب‌شده در دسترس نیست."}"
+                )
+            }
+        }
+    }
+
+    fun inspectBackupUri(uri: Uri) {
+        viewModelScope.launch {
+            _backupUiState.value = BackupUiState.Busy("Reading & validating backup file...")
+            val result = withContext(Dispatchers.IO) {
+                runCatching {
+                    val resolver = getApplication<Application>().contentResolver
+                    val stream = resolver.openInputStream(uri)
+                        ?: throw IllegalStateException("Could not open selected backup file.")
+                    val rawJson = stream.bufferedReader(Charsets.UTF_8).use { it.readText() }
+                    BackupSerializer.fromJson(rawJson).getOrThrow()
+                }
+            }
+            result.onSuccess { payload ->
+                _backupUiState.value = BackupUiState.Idle
+                _pendingRestorePayload.value = payload
+            }.onFailure { err ->
+                Log.e(TAG, "Backup file validation failed", err)
+                _pendingRestorePayload.value = null
+                _backupUiState.value = BackupUiState.Error(
+                    "فایل پشتیبان معتبر نیست: ${err.localizedMessage ?: "فرمت JSON نادرست است."}"
+                )
+            }
+        }
+    }
+
+    fun confirmPendingRestore() {
+        val payload = _pendingRestorePayload.value ?: return
+        viewModelScope.launch {
+            _pendingRestorePayload.value = null
+            _backupUiState.value = BackupUiState.Busy("Restoring your learning progress...")
+            val result = withContext(Dispatchers.IO) {
+                runCatching {
+                    repository.restoreBackupPayload(payload)
+                }
+            }
+            result.onSuccess {
+                _backupUiState.value = BackupUiState.Success(
+                    "بازیابی با موفقیت انجام شد! ${payload.completedScenarios.size} سناریو، ${payload.totalMasteredCount} لغت/جمله، ${payload.bookmarkedPhrases.size} نشان‌شده و ${payload.savedDocuments.size} سند بازگردانی شدند."
+                )
+            }.onFailure { err ->
+                Log.e(TAG, "Backup restore failed", err)
+                _backupUiState.value = BackupUiState.Error(
+                    "خطا هنگام بازیابی اطلاعات: ${err.localizedMessage ?: "لطفاً دوباره تلاش کنید."}"
+                )
+            }
+        }
+    }
+
+    fun cancelPendingRestore() {
+        _pendingRestorePayload.value = null
+    }
+
+    fun clearBackupStatus() {
+        _backupUiState.value = BackupUiState.Idle
+    }
 
     // Home Quick Drill Actions
     fun selectQuickDrillOption(drillId: String, optionId: String) {
@@ -647,14 +790,19 @@ class SiteEngViewModel(application: Application) : AndroidViewModel(application)
         }
     }
 
-    // 1-Year Course Vocab & Key Sentences Actions
+    // 1-Year Course Vocab, Key Sentences & Site Phrasebook (Learn Tab) Actions
     fun setCourseSubMode(mode: Int) {
-        _courseSubMode.value = mode
+        _courseSubMode.value = mode.coerceIn(0, 2)
     }
 
     fun openCourseTab(mode: Int = 0) {
-        _courseSubMode.value = mode
-        _selectedTab.value = AppTab.VOCAB
+        _courseSubMode.value = mode.coerceIn(0, 2)
+        _selectedTab.value = AppTab.LEARN
+    }
+
+    fun openPhrasebookTab() {
+        _courseSubMode.value = 2
+        _selectedTab.value = AppTab.LEARN
     }
 
     fun selectCourseMonth(month: Int?) {
