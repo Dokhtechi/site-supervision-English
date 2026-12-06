@@ -1,6 +1,7 @@
 <resources>
     <string name="app_name">SiteEng</string>
     <string name="nav_home">Home</string>
+    <string name="nav_field_quick">Field Quick</string>
     <string name="nav_vocab">Vocab</string>
     <string name="nav_moms">MoMs</string>
     <string name="nav_roleplay">Speak</string>

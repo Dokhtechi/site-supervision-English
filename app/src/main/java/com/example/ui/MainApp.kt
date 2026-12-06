@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Bolt
 import androidx.compose.material.icons.outlined.Description
 import androidx.compose.material.icons.outlined.EventNote
 import androidx.compose.material.icons.outlined.Home
@@ -61,13 +62,13 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalTextToolbar
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.R
 import com.example.model.AppTab
 import com.example.ui.components.ConnectivityStatusPill
-import com.example.ui.components.FieldPocketBottomSheet
 import com.example.ui.components.FloatingSelectionActionBar
 import com.example.ui.components.SelectionTranslationSheet
 import com.example.ui.components.SelectionTranslationState
@@ -75,6 +76,7 @@ import com.example.ui.components.SiteClipboardManager
 import com.example.ui.components.SiteTextToolbar
 import com.example.ui.screens.CourseVocabScreen
 import com.example.ui.screens.DocsScreen
+import com.example.ui.screens.FieldQuickScreen
 import com.example.ui.screens.HomeScreen
 import com.example.ui.screens.PhrasebookScreen
 import com.example.ui.screens.RoleplayScreen
@@ -124,7 +126,6 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
     val smartLetterTemplates by viewModel.smartLetterTemplates.collectAsStateWithLifecycle()
     val selectionTranslation by viewModel.selectionTranslation.collectAsStateWithLifecycle()
     var showSettings by remember { mutableStateOf(false) }
-    var showFieldPocket by remember { mutableStateOf(false) }
 
     // Global custom TextToolbar + ClipboardManager enabling Copy, Share & instant Offline Persian Translation anywhere in the app
     val siteTextToolbar = remember { SiteTextToolbar() }
@@ -205,13 +206,21 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                     ),
                     actions = {
                         IconButton(
-                            onClick = { showFieldPocket = true },
-                            modifier = Modifier.testTag("open_field_pocket_btn")
+                            onClick = {
+                                siteTextToolbar.forceHide()
+                                showSettings = false
+                                viewModel.selectTab(AppTab.FIELD_QUICK)
+                            },
+                            modifier = Modifier.testTag("open_field_quick_top_btn")
                         ) {
                             Icon(
                                 imageVector = Icons.Rounded.Bolt,
                                 contentDescription = stringResource(R.string.cd_open_field_pocket),
-                                tint = MaterialTheme.colorScheme.secondary
+                                tint = if (!showSettings && selectedTab == AppTab.FIELD_QUICK) {
+                                    MaterialTheme.colorScheme.primary
+                                } else {
+                                    MaterialTheme.colorScheme.secondary
+                                }
                             )
                         }
                         ConnectivityStatusPill(
@@ -304,9 +313,11 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                                 label = {
                                     Text(
                                         text = tab.label,
-                                        maxLines = 1,
-                                        softWrap = false,
-                                        fontSize = 10.sp
+                                        maxLines = 2,
+                                        softWrap = true,
+                                        textAlign = TextAlign.Center,
+                                        fontSize = 9.sp,
+                                        lineHeight = 10.sp
                                     )
                                 },
                                 modifier = Modifier.testTag("nav_tab_${tab.name.lowercase()}")
@@ -398,7 +409,7 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                                             onNextDrill = viewModel::nextQuickDrill,
                                             onSpeakText = { speechPlayer.speak(it) },
                                             onCopyText = ::copyWithToast,
-                                            onOpenFieldPocket = { showFieldPocket = true },
+                                            onOpenFieldQuick = { viewModel.selectTab(AppTab.FIELD_QUICK) },
                                             onReplayNegotiation = { scenario ->
                                                 viewModel.startNegotiationScenario(scenario)
                                                 viewModel.openNegotiationSimTab()
@@ -413,6 +424,23 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
                                             onOpenDocsSubTab = viewModel::openDocsSubTab,
                                             onOpenNegotiationSim = viewModel::openNegotiationSimTab,
                                             onOpenLiveTutor = viewModel::openLiveTutorTab
+                                        )
+                                        AppTab.FIELD_QUICK -> FieldQuickScreen(
+                                            bookmarkedIds = appData.bookmarkedPhraseIds,
+                                            onToggleBookmark = viewModel::togglePhraseBookmark,
+                                            onSpeakText = { speechPlayer.speak(it) },
+                                            onCopyText = ::copyWithToast,
+                                            onShareText = { subject, text ->
+                                                DeviceActions.sharePlainText(context, subject, text)
+                                            },
+                                            onSaveNote = { title, type, content ->
+                                                viewModel.saveDocumentDraft(title, type, content)
+                                                scope.launch {
+                                                    snackbarHostState.showSnackbar("Saved \"$title\" to My Site Cheat-Sheet")
+                                                }
+                                            },
+                                            onOpenLetterBuilder = { viewModel.openDocsSubTab(1) },
+                                            onOpenIpcLab = { viewModel.openDocsSubTab(0) }
                                         )
                                         AppTab.VOCAB -> CourseVocabScreen(
                                             subMode = courseSubMode,
@@ -596,27 +624,6 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
         }
     }
 
-    // Field Pocket Quick-Action Mode Bottom Sheet (1-tap offline scripts + TTS + Copy/Share/Save)
-    if (showFieldPocket) {
-        FieldPocketBottomSheet(
-            showPersianNotes = appData.preferences.showPersianNotes,
-            onSpeakText = { speechPlayer.speak(it) },
-            onCopyText = ::copyWithToast,
-            onShareText = { subject, text ->
-                DeviceActions.sharePlainText(context, subject, text)
-            },
-            onSaveNote = { title, type, content ->
-                viewModel.saveDocumentDraft(title, type, content)
-                scope.launch {
-                    snackbarHostState.showSnackbar("Saved \"$title\" to My Site Cheat-Sheet")
-                }
-            },
-            onOpenLetterBuilder = { viewModel.openDocsSubTab(1) },
-            onOpenIpcLab = { viewModel.openDocsSubTab(0) },
-            onDismiss = { showFieldPocket = false }
-        )
-    }
-
     // Instant 100% Offline Persian Translation Bottom Sheet
     val currentTranslation = selectionTranslation
     if (currentTranslation is SelectionTranslationState.Showing) {
@@ -634,6 +641,7 @@ fun SiteEngApp(viewModel: SiteEngViewModel) {
 
 private fun tabIcon(tab: AppTab, selected: Boolean) = when (tab) {
     AppTab.HOME -> if (selected) Icons.Rounded.Home else Icons.Outlined.Home
+    AppTab.FIELD_QUICK -> if (selected) Icons.Rounded.Bolt else Icons.Outlined.Bolt
     AppTab.VOCAB -> if (selected) Icons.Rounded.School else Icons.Outlined.School
     AppTab.MOMS -> if (selected) Icons.Rounded.EventNote else Icons.Outlined.EventNote
     AppTab.ROLEPLAY -> if (selected) Icons.Rounded.RecordVoiceOver else Icons.Outlined.RecordVoiceOver

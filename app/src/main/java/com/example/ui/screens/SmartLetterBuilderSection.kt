@@ -575,6 +575,7 @@ private fun ModularBlockCycleRow(
 @Composable
 fun SiteCheatSheetSection(
     savedDocuments: List<SavedDocumentEntity>,
+    bookmarkedFieldQuickItems: List<FieldQuickItem> = emptyList(),
     bookmarkedSitePhrases: List<SitePhrase>,
     bookmarkedRedPenPhrases: List<RedPenPhrase>,
     showPersianNotes: Boolean,
@@ -588,7 +589,7 @@ fun SiteCheatSheetSection(
 ) {
     var sheetMode by remember { mutableIntStateOf(0) } // 0 = Saved Letters & Notes, 1 = Bookmarked Phrases
     val dateFmt = remember { SimpleDateFormat("dd MMM, HH:mm", Locale.US) }
-    val totalBookmarks = bookmarkedSitePhrases.size + bookmarkedRedPenPhrases.size
+    val totalBookmarks = bookmarkedFieldQuickItems.size + bookmarkedSitePhrases.size + bookmarkedRedPenPhrases.size
 
     Column(modifier = modifier.fillMaxSize()) {
         SingleChoiceSegmentedButtonRow(
@@ -749,6 +750,65 @@ fun SiteCheatSheetSection(
                                     style = MaterialTheme.typography.bodySmall,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
+                            }
+                        }
+                    }
+                }
+
+                if (bookmarkedFieldQuickItems.isNotEmpty()) {
+                    item {
+                        Text(
+                            text = "PINNED FIELD QUICK SCRIPTS (${bookmarkedFieldQuickItems.size})",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.secondary,
+                            fontWeight = FontWeight.Bold
+                        )
+                    }
+                    items(bookmarkedFieldQuickItems, key = { it.id }) { fq ->
+                        Surface(
+                            color = MaterialTheme.colorScheme.surface,
+                            shape = RoundedCornerShape(14.dp),
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.secondary.copy(alpha = 0.5f)),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Column(
+                                modifier = Modifier.padding(12.dp),
+                                verticalArrangement = Arrangement.spacedBy(6.dp)
+                            ) {
+                                Row(
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.SpaceBetween,
+                                    modifier = Modifier.fillMaxWidth()
+                                ) {
+                                    Text(
+                                        text = "${fq.clauseTag} · ${fq.situation}",
+                                        style = MaterialTheme.typography.titleSmall,
+                                        fontWeight = FontWeight.Bold,
+                                        modifier = Modifier.weight(1f)
+                                    )
+                                    Row {
+                                        IconButton(onClick = { onSpeakText(fq.englishScript) }, modifier = Modifier.size(32.dp)) {
+                                            Icon(Icons.Rounded.VolumeUp, contentDescription = stringResource(R.string.cd_speak_phrase), tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(18.dp))
+                                        }
+                                        IconButton(onClick = { onCopyText(fq.situation, fq.englishScript) }, modifier = Modifier.size(32.dp)) {
+                                            Icon(Icons.Rounded.ContentCopy, contentDescription = stringResource(R.string.cd_copy_text), modifier = Modifier.size(17.dp))
+                                        }
+                                        IconButton(onClick = { onRemoveBookmark(fq.id) }, modifier = Modifier.size(32.dp)) {
+                                            Icon(Icons.Rounded.BookmarkRemove, contentDescription = "Remove bookmark", tint = MaterialTheme.colorScheme.error, modifier = Modifier.size(18.dp))
+                                        }
+                                    }
+                                }
+                                SelectableBlock {
+                                    Text(
+                                        text = "\"${fq.englishScript}\"",
+                                        style = MaterialTheme.typography.bodyMedium
+                                    )
+                                }
+                                if (showPersianNotes) {
+                                    SelectableBlock {
+                                        PersianNoteCard(text = fq.persianContext)
+                                    }
+                                }
                             }
                         }
                     }

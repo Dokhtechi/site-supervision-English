@@ -95,7 +95,7 @@ fun HomeScreen(
     onNextDrill: () -> Unit,
     onSpeakText: (String) -> Unit,
     onCopyText: (String, String) -> Unit,
-    onOpenFieldPocket: () -> Unit,
+    onOpenFieldQuick: () -> Unit,
     onReplayNegotiation: (NegotiationSimScenario) -> Unit,
     onReplayRoleplay: (RoleplayScenario) -> Unit,
     onNavigateTab: (AppTab) -> Unit,
@@ -106,10 +106,18 @@ fun HomeScreen(
     modifier: Modifier = Modifier
 ) {
     val priorityBookmarks = remember(appData.bookmarkedPhraseIds, allSitePhrases, redPenPhrases) {
+        val fieldQuickById = FieldQuickCatalog.items.associateBy { it.id }
         val siteById = allSitePhrases.associateBy { it.id }
         val redPenById = redPenPhrases.associateBy { it.id }
         appData.bookmarkedPhraseIds.mapNotNull { id ->
-            siteById[id]?.let { phrase ->
+            fieldQuickById[id]?.let { fq ->
+                PriorityBookmarkPreview(
+                    id = fq.id,
+                    badge = "Field Quick",
+                    title = fq.situation,
+                    script = fq.englishScript
+                )
+            } ?: siteById[id]?.let { phrase ->
                 PriorityBookmarkPreview(
                     id = phrase.id,
                     badge = "Phrasebook",
@@ -284,11 +292,11 @@ fun HomeScreen(
                                 )
                             }
                             OutlinedButton(
-                                onClick = onOpenFieldPocket,
+                                onClick = onOpenFieldQuick,
                                 border = BorderStroke(1.dp, Color.White.copy(alpha = 0.65f)),
                                 colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.White),
                                 contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
-                                modifier = Modifier.testTag("hero_field_pocket_btn")
+                                modifier = Modifier.testTag("hero_field_quick_btn")
                             ) {
                                 Icon(
                                     imageVector = Icons.Rounded.Bolt,
@@ -298,7 +306,7 @@ fun HomeScreen(
                                 )
                                 Spacer(modifier = Modifier.width(4.dp))
                                 Text(
-                                    text = "Field Pocket",
+                                    text = "Field Quick",
                                     style = MaterialTheme.typography.labelLarge
                                 )
                             }
@@ -306,6 +314,14 @@ fun HomeScreen(
                     }
                 }
             }
+        }
+
+        // 1b. Prominent Field Quick / Pocket Mode Launch Card
+        item {
+            FieldQuickLaunchCard(
+                totalScripts = FieldQuickCatalog.items.size,
+                onClick = onOpenFieldQuick
+            )
         }
 
         // 2. Local Progress Dashboard (persisted on-device)
@@ -347,7 +363,7 @@ fun HomeScreen(
                 onSpeakText = onSpeakText,
                 onCopyText = onCopyText,
                 onOpenCheatSheet = { onOpenDocsSubTab(2) },
-                onOpenFieldPocket = onOpenFieldPocket,
+                onOpenFieldQuick = onOpenFieldQuick,
                 onOpenPhrasebook = { onNavigateTab(AppTab.PHRASEBOOK) }
             )
         }
@@ -773,6 +789,93 @@ private data class RecentPracticePreview(
 )
 
 @Composable
+private fun FieldQuickLaunchCard(
+    totalScripts: Int,
+    onClick: () -> Unit
+) {
+    Surface(
+        color = MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.55f),
+        shape = RoundedCornerShape(18.dp),
+        border = BorderStroke(1.5.dp, MaterialTheme.colorScheme.secondary.copy(alpha = 0.65f)),
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(18.dp))
+            .clickable(onClick = onClick)
+            .testTag("home_field_quick_launch_card")
+    ) {
+        Column(
+            modifier = Modifier.padding(14.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Surface(
+                    color = MaterialTheme.colorScheme.secondary,
+                    shape = RoundedCornerShape(12.dp),
+                    modifier = Modifier.size(44.dp)
+                ) {
+                    Box(contentAlignment = Alignment.Center) {
+                        Icon(
+                            imageVector = Icons.Rounded.Bolt,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.onSecondary,
+                            modifier = Modifier.size(24.dp)
+                        )
+                    }
+                }
+                Column(
+                    modifier = Modifier.weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(2.dp)
+                ) {
+                    Text(
+                        text = "Field Quick · Pocket Mode",
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.Bold,
+                        color = MaterialTheme.colorScheme.onSurface
+                    )
+                    Text(
+                        text = "$totalScripts instant offline replies · 1-tap Speak, Copy & Pin",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+                Icon(
+                    imageVector = Icons.AutoMirrored.Rounded.ArrowForward,
+                    contentDescription = "Open Field Quick",
+                    tint = MaterialTheme.colorScheme.secondary,
+                    modifier = Modifier.size(22.dp)
+                )
+            }
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                FieldQuickCategory.entries.forEach { cat ->
+                    Surface(
+                        color = MaterialTheme.colorScheme.surface.copy(alpha = 0.9f),
+                        shape = RoundedCornerShape(8.dp),
+                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                        modifier = Modifier.weight(1f)
+                    ) {
+                        Text(
+                            text = cat.shortLabel,
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.primary,
+                            fontWeight = FontWeight.SemiBold,
+                            maxLines = 1,
+                            modifier = Modifier.padding(horizontal = 6.dp, vertical = 5.dp)
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
 private fun PriorityReviewSection(
     priorityBookmarks: List<PriorityBookmarkPreview>,
     recentPracticed: List<RecentPracticePreview>,
@@ -780,7 +883,7 @@ private fun PriorityReviewSection(
     onSpeakText: (String) -> Unit,
     onCopyText: (String, String) -> Unit,
     onOpenCheatSheet: () -> Unit,
-    onOpenFieldPocket: () -> Unit,
+    onOpenFieldQuick: () -> Unit,
     onOpenPhrasebook: () -> Unit
 ) {
     Column(
@@ -790,8 +893,8 @@ private fun PriorityReviewSection(
         SectionHeader(
             title = "Priority & Recent Review",
             subtitle = "Your bookmarked phrases & recently practiced cases saved offline",
-            actionLabel = if (priorityBookmarks.isNotEmpty() || savedDocsCount > 0) "Cheat-Sheet" else "Field Pocket",
-            onActionClick = if (priorityBookmarks.isNotEmpty() || savedDocsCount > 0) onOpenCheatSheet else onOpenFieldPocket
+            actionLabel = if (priorityBookmarks.isNotEmpty() || savedDocsCount > 0) "Cheat-Sheet" else "Field Quick",
+            onActionClick = if (priorityBookmarks.isNotEmpty() || savedDocsCount > 0) onOpenCheatSheet else onOpenFieldQuick
         )
 
         if (priorityBookmarks.isEmpty() && recentPracticed.isEmpty()) {
@@ -806,7 +909,7 @@ private fun PriorityReviewSection(
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     Text(
-                        text = "Pin high-priority phrases or complete a Negotiation / IPC case to keep them surfaced right here for rapid offline review.",
+                        text = "Pin high-priority Field Quick scripts or complete a Negotiation / IPC case to keep them surfaced right here for rapid offline review.",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -815,14 +918,14 @@ private fun PriorityReviewSection(
                         modifier = Modifier.fillMaxWidth()
                     ) {
                         OutlinedButton(
-                            onClick = onOpenFieldPocket,
+                            onClick = onOpenFieldQuick,
                             modifier = Modifier
                                 .weight(1f)
-                                .testTag("priority_empty_field_pocket_btn")
+                                .testTag("priority_empty_field_quick_btn")
                         ) {
                             Icon(Icons.Rounded.Bolt, contentDescription = null, modifier = Modifier.size(16.dp))
                             Spacer(modifier = Modifier.width(4.dp))
-                            Text("Field Pocket", maxLines = 1)
+                            Text("Field Quick", maxLines = 1)
                         }
                         OutlinedButton(
                             onClick = onOpenPhrasebook,

@@ -106,13 +106,16 @@ fun DocsScreen(
     var activeTemplate by remember { mutableStateOf<DocumentTemplate?>(null) }
     var showNewNoteDialog by remember { mutableStateOf(false) }
 
+    val bookmarkedFieldQuickItems = remember(bookmarkedIds) {
+        FieldQuickCatalog.items.filter { bookmarkedIds.contains(it.id) }
+    }
     val bookmarkedSitePhrases = remember(allSitePhrases, bookmarkedIds) {
         allSitePhrases.filter { bookmarkedIds.contains(it.id) }
     }
     val bookmarkedRedPenPhrases = remember(redPenPhrases, bookmarkedIds) {
         redPenPhrases.filter { bookmarkedIds.contains(it.id) }
     }
-    val cheatSheetCount = savedDocuments.size + bookmarkedSitePhrases.size + bookmarkedRedPenPhrases.size
+    val cheatSheetCount = savedDocuments.size + bookmarkedFieldQuickItems.size + bookmarkedSitePhrases.size + bookmarkedRedPenPhrases.size
 
     if (activeTemplate != null) {
         BackHandler { activeTemplate = null }
@@ -182,6 +185,7 @@ fun DocsScreen(
             )
             2 -> SiteCheatSheetSection(
                 savedDocuments = savedDocuments,
+                bookmarkedFieldQuickItems = bookmarkedFieldQuickItems,
                 bookmarkedSitePhrases = bookmarkedSitePhrases,
                 bookmarkedRedPenPhrases = bookmarkedRedPenPhrases,
                 showPersianNotes = showPersianNotes,
