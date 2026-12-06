@@ -1,0 +1,339 @@
+[
+  {
+    "id": "smart_ncr_cover",
+    "code": "LTR-NCR",
+    "title": "Non-Conformance Report (NCR) Cover Letter",
+    "badge": "NCR",
+    "subtitle": "Formally transmit an NCR, document structural/QA defects, and require a corrective Repair Method Statement.",
+    "defaultSubject": "Issuance of Non-Conformance Report NCR-{{doc_ref}} – {{location}}",
+    "fields": [
+      { "key": "doc_ref", "label": "NCR / Letter Ref No.", "defaultValue": "NCR-2025-024", "multiline": false },
+      { "key": "contractor", "label": "Contractor Name / PM", "defaultValue": "Project Manager, Meridian Civil Contracting", "multiline": false },
+      { "key": "location", "label": "Work Element & Location", "defaultValue": "Tower B, Level 4 Columns C-08 & C-11", "multiline": false },
+      { "key": "clause", "label": "Contract / Spec Clause", "defaultValue": "Sub-Clause 7.5 (Rejection) & Concrete Spec Section 03300", "multiline": false },
+      { "key": "observation", "label": "Factual Site Observation", "defaultValue": "Severe concrete honeycombing with exposed stirrups was observed after formwork stripping, together with unauthorized surface mortar patching prior to Consultant inspection.", "multiline": true },
+      { "key": "deadline", "label": "Compliance Deadline", "defaultValue": "48 hours from receipt of this letter (by 14:00 on 18 May)", "multiline": false }
+    ],
+    "openingBlocks": [
+      "Further to our joint site inspection conducted today at {{location}}, we attach herewith Non-Conformance Report {{doc_ref}}.",
+      "With reference to the ongoing structural works at {{location}}, we hereby transmit formal Non-Conformance Report {{doc_ref}} for your urgent action.",
+      "Following repeated verbal cautions on site regarding concrete quality at {{location}}, we enclose Non-Conformance Report {{doc_ref}}."
+    ],
+    "contractualRefBlocks": [
+      "Pursuant to {{clause}}, all permanent works must strictly comply with the Approved Drawings, Technical Specifications, and ITP.",
+      "In accordance with {{clause}}, the Contractor is solely responsible for achieving specified workmanship and rectifying any non-conforming works at zero cost to the Employer."
+    ],
+    "observationBlocks": [
+      "Specifically, our site supervision team recorded the following factual non-conformance: {{observation}}",
+      "During inspection, the following critical deviation from specification was verified and photographed: {{observation}}"
+    ],
+    "actionDeadlineBlocks": [
+      "submit a detailed Root Cause Analysis and structural Repair Method Statement (using approved non-shrink repair materials) within {{deadline}}. No follow-on works or concealment shall proceed until written clearance is issued.",
+      "immediately halt any cosmetic patching, expose all loose concrete for joint engineering evaluation, and submit a comprehensive Rectification Proposal within {{deadline}}."
+    ],
+    "closingBlocks": [
+      "Please treat this matter with immediate priority and confirm receipt of this correspondence.",
+      "All costs, testing expenses, and schedule impacts resulting from this non-conformance shall be borne entirely by the Contractor."
+    ],
+    "toneVariants": {
+      "STANDARD_REMINDER": {
+        "openingVerbPhrase": "We kindly bring to your attention that",
+        "actionDirectivePhrase": "You are kindly requested to",
+        "closingClause": "We appreciate your prompt cooperation in resolving this quality issue so follow-on activities can resume smoothly.",
+        "persianLegalWeightNote": "«kindly requested to» لحن همکارانه برای اولین تذکر رسمی است؛ اما همچنان سند مکتوب NCR را در پرونده ثبت می‌کند."
+      },
+      "FIRM_CONTRACTUAL": {
+        "openingVerbPhrase": "Please be formally advised that",
+        "actionDirectivePhrase": "You are hereby instructed under the Contract to",
+        "closingClause": "Please note that payment certification for the affected elements shall remain withheld under Sub-Clause 14.6 until NCR {{doc_ref}} is formally closed out.",
+        "persianLegalWeightNote": "«hereby instructed under the Contract» دستور الزام‌آور قراردادی است و پرداخت بخش معیوب در صورت‌وضعیت را تا بسته شدن NCR متوقف می‌کند."
+      },
+      "FINAL_WARNING": {
+        "openingVerbPhrase": "You are hereby put on Formal Final Notice that",
+        "actionDirectivePhrase": "Failure to comply and",
+        "closingClause": "Should you fail to comply within {{deadline}}, the Engineer will recommend demolition/replacement or engagement of a specialist third-party contractor at your sole risk and expense under Sub-Clause 7.6.",
+        "persianLegalWeightNote": "«Formal Final Notice / Sub-Clause 7.6» بالاترین سطح هشدار قراردادی است و مجوز تخریب یا انجام اصلاح توسط پیمانکار ثالث به هزینه پیمانکار را فراهم می‌کند."
+      }
+    }
+  },
+  {
+    "id": "smart_site_instruction",
+    "code": "SI-RECT",
+    "title": "Site Instruction (SI) to Rectify Defective Work",
+    "badge": "SI",
+    "subtitle": "Issue an authoritative written Site Instruction ordering immediate correction of defective workmanship or safety breaches.",
+    "defaultSubject": "Site Instruction SI-{{doc_ref}} – Rectification of Defective Work at {{location}}",
+    "fields": [
+      { "key": "doc_ref", "label": "SI Ref Number", "defaultValue": "SI-047", "multiline": false },
+      { "key": "contractor", "label": "Contractor Name / PM", "defaultValue": "Site Manager, Apex Civil Contractors", "multiline": false },
+      { "key": "location", "label": "Exact Zone / Gridline", "defaultValue": "Retaining Wall RW-02, Gridlines D1–D6", "multiline": false },
+      { "key": "clause", "label": "Contract Clause", "defaultValue": "Sub-Clause 3.3 (Instructions of the Engineer) & Sub-Clause 7.6 (Remedial Work)", "multiline": false },
+      { "key": "observation", "label": "Defect Details", "defaultValue": "Waterproofing membrane lap joints showed unbonded seams and missing protection board prior to scheduled backfilling.", "multiline": true },
+      { "key": "deadline", "label": "Rectification Deadline", "defaultValue": "within 72 hours (prior to 17:00 on Wednesday)", "multiline": false }
+    ],
+    "openingBlocks": [
+      "This Site Instruction ({{doc_ref}}) is issued following our site inspection at {{location}}.",
+      "Pursuant to our site walk-through today at {{location}}, the Engineer issues Site Instruction {{doc_ref}} with immediate effect."
+    ],
+    "contractualRefBlocks": [
+      "In accordance with {{clause}}, the Contractor shall comply with all written instructions issued by the Engineer regarding the execution and rectification of the Works.",
+      "Under {{clause}}, any work found not to comply with the Contract Specifications shall be promptly rectified at the Contractor's own cost and time."
+    ],
+    "observationBlocks": [
+      "Our inspection identified the following defective work requiring immediate correction: {{observation}}",
+      "The following non-compliant workmanship was witnessed on site and cannot be accepted: {{observation}}"
+    ],
+    "actionDeadlineBlocks": [
+      "halt all subsequent backfilling in this zone, rectify all defective seams in accordance with the manufacturer's datasheet, and invite the Consultant for re-inspection via a fresh WIR {{deadline}}.",
+      "remove and replace all defective sections, submit photographic verification, and obtain written Hold Point clearance {{deadline}}."
+    ],
+    "closingBlocks": [
+      "This Site Instruction involves zero additional cost and zero Extension of Time to the Contract.",
+      "Please acknowledge receipt of Site Instruction {{doc_ref}} and confirm your rectification schedule today."
+    ],
+    "toneVariants": {
+      "STANDARD_REMINDER": {
+        "openingVerbPhrase": "We draw your attention to the fact that",
+        "actionDirectivePhrase": "You are requested to",
+        "closingClause": "Kindly confirm once the area is ready for re-inspection so backfilling can proceed without unnecessary delay.",
+        "persianLegalWeightNote": "«requested to» مناسب دستور کار اصلاحی معمول است و همراهی فنی را حفظ می‌کند."
+      },
+      "FIRM_CONTRACTUAL": {
+        "openingVerbPhrase": "Please take formal notice that",
+        "actionDirectivePhrase": "You are hereby instructed to",
+        "closingClause": "For the avoidance of doubt, this Site Instruction constitutes a contractual rectification order at zero cost or time impact to the Employer.",
+        "persianLegalWeightNote": "عبارت «at zero cost or time impact» مانع از آن می‌شود که پیمانکار بعداً بابت این Site Instruction ادعای Variation یا تمدید زمان کند!"
+      },
+      "FINAL_WARNING": {
+        "openingVerbPhrase": "Take Final Contractual Notice that",
+        "actionDirectivePhrase": "You are strictly ordered to",
+        "closingClause": "Failure to execute this Site Instruction {{deadline}} will result in immediate Stop-Work enforcement in the affected zone and a contra-charge deduction under Sub-Clause 7.6.",
+        "persianLegalWeightNote": "«strictly ordered / contra-charge deduction» پیش‌نیاز قانونی توقف کار و کسر هزینه اصلاح از صورت‌وضعیت پیمانکار است."
+      }
+    }
+  },
+  {
+    "id": "smart_delay_notice",
+    "code": "LTR-DLY",
+    "title": "Notice of Delay / Behind-Schedule Warning",
+    "badge": "DELAY",
+    "subtitle": "Put the Contractor on formal notice for slow progress, inadequate resources, and demand a Recovery Program.",
+    "defaultSubject": "Notice of Slow Progress & Requirement for Recovery Program – Ref {{doc_ref}}",
+    "fields": [
+      { "key": "doc_ref", "label": "Notice Ref No.", "defaultValue": "ENG-DLY-019", "multiline": false },
+      { "key": "contractor", "label": "Contractor Name / PM", "defaultValue": "Project Director, Horizon Infrastructure", "multiline": false },
+      { "key": "location", "label": "Critical Activity / Zone", "defaultValue": "Superstructure Podium Slab & Core Walls (Zone A)", "multiline": false },
+      { "key": "clause", "label": "Contract Clause", "defaultValue": "Sub-Clause 8.6 (Rate of Progress) & Sub-Clause 8.7 (Delay Damages)", "multiline": false },
+      { "key": "observation", "label": "Measured Schedule Slippage", "defaultValue": "Actual progress stands at 31% against the Approved Baseline Program target of 46% (a 21-day critical-path slippage), driven by a 35% shortfall in rebar fixers and formwork carpenters.", "multiline": true },
+      { "key": "deadline", "label": "Recovery Program Due Date", "defaultValue": "within 5 calendar days (no later than Monday, 26 May)", "multiline": false }
+    ],
+    "openingBlocks": [
+      "Following our review of the Monthly Progress Update and Baseline Schedule comparison for {{location}}, we write to express serious concern regarding your current rate of progress.",
+      "With reference to Weekly Progress Meeting No. 22 and our independent resource tracking at {{location}}, the Engineer hereby issues this Notice of Slow Progress ({{doc_ref}})."
+    ],
+    "contractualRefBlocks": [
+      "Under {{clause}}, where actual progress is too slow to complete within the Time for Completion, the Engineer is entitled to instruct the Contractor to submit a revised Recovery Program.",
+      "Pursuant to {{clause}}, the Contractor is obliged to mobilize sufficient manpower, plant, and materials to maintain baseline milestones without additional cost to the Employer."
+    ],
+    "observationBlocks": [
+      "Our schedule audit confirms the following critical variance: {{observation}}",
+      "Independent site records establish the following Contractor-attributable slippage: {{observation}}"
+    ],
+    "actionDeadlineBlocks": [
+      "submit a realistic, resource-loaded Recovery Program supported by an accelerated manpower mobilization histogram and extended working-shift plan {{deadline}}.",
+      "deploy additional steel-fixing and formwork crews immediately and submit a binding Catch-Up Schedule demonstrating milestone recovery {{deadline}}."
+    ],
+    "closingBlocks": [
+      "All acceleration measures required to recover Contractor-caused delays shall be executed entirely at the Contractor's sole expense.",
+      "The Employer's rights under the Contract, including Delay Damages (Liquidated Damages), remain fully reserved."
+    ],
+    "toneVariants": {
+      "STANDARD_REMINDER": {
+        "openingVerbPhrase": "We note with concern that",
+        "actionDirectivePhrase": "You are kindly requested to",
+        "closingClause": "We remain available to meet with your planning team this week to review practical recovery measures together.",
+        "persianLegalWeightNote": "«note with concern» اولین اخطار رسمی تاخیر است؛ بدون تشدید تنش، سابقه مکتوب تاخیر را در پرونده ثبت می‌کند."
+      },
+      "FIRM_CONTRACTUAL": {
+        "openingVerbPhrase": "You are hereby formally notified under Sub-Clause 8.6 that",
+        "actionDirectivePhrase": "You are hereby instructed to",
+        "closingClause": "Please note that all acceleration costs shall be borne solely by the Contractor, and the Employer's rights under Sub-Clause 8.7 remain strictly reserved.",
+        "persianLegalWeightNote": "استناد به Sub-Clause 8.6 و محفوظ دانستن حق جریمه تاخیر (Sub-Clause 8.7) پیمانکار را رسماً مکلف به جبران تاخیر با هزینه خودش می‌کند."
+      },
+      "FINAL_WARNING": {
+        "openingVerbPhrase": "TAKE FINAL CONTRACTUAL WARNING that",
+        "actionDirectivePhrase": "You are hereby given final notice to",
+        "closingClause": "Failure to mobilize adequate resources and submit an acceptable Recovery Program {{deadline}} will compel the Engineer to report persistent default to the Employer for enforcement of Delay Damages or Sub-Clause 15.1 Notice to Correct.",
+        "persianLegalWeightNote": "اشاره به Notice to Correct (بند ۱۵.۱ فیدیک) جدی‌ترین اخطار پیش از اعمال جریمه تاخیر یا فسخ قرارداد است."
+      }
+    }
+  },
+  {
+    "id": "smart_material_reject",
+    "code": "LTR-REJ",
+    "title": "Rejection of Substandard Material / Method Statement",
+    "badge": "REJECT",
+    "subtitle": "Reject non-compliant materials on site or an inadequate Method Statement and order immediate quarantine/removal.",
+    "defaultSubject": "Formal Rejection of Non-Compliant Material / Submittal {{doc_ref}} – {{location}}",
+    "fields": [
+      { "key": "doc_ref", "label": "MAR / MS Ref No.", "defaultValue": "MAR-063 / MS-029", "multiline": false },
+      { "key": "contractor", "label": "Contractor Name / PM", "defaultValue": "Procurement & QA Manager, Al-Noor Contracting", "multiline": false },
+      { "key": "location", "label": "Material / Work Package", "defaultValue": "Basement Waterproofing Membrane (40 Rolls Delivered)", "multiline": false },
+      { "key": "clause", "label": "Contract / Spec Clause", "defaultValue": "Sub-Clause 7.5 (Rejection) & Technical Spec Section 07100", "multiline": false },
+      { "key": "observation", "label": "Technical Non-Compliance", "defaultValue": "Delivered membrane thickness measured 3.1 mm against the specified 4.0 mm minimum, lacked third-party hydrostatic test certificates, and was delivered to site without prior MAR approval.", "multiline": true },
+      { "key": "deadline", "label": "Removal / Resubmission Deadline", "defaultValue": "within 48 hours of this notice", "multiline": false }
+    ],
+    "openingBlocks": [
+      "We refer to your submittal {{doc_ref}} and the unapproved material delivery observed today for {{location}}.",
+      "Following technical review of {{doc_ref}} and physical verification of stock delivered for {{location}}, the Engineer hereby issues this formal Notice of Rejection."
+    ],
+    "contractualRefBlocks": [
+      "In strict accordance with {{clause}}, no material may be delivered for permanent incorporation or installed on site without prior written Material Approval Request (MAR) clearance.",
+      "Under {{clause}}, materials failing to meet specified physical and laboratory standards shall be rejected and removed from site at the Contractor's sole expense."
+    ],
+    "observationBlocks": [
+      "Specifically, the submittal/delivery is rejected on the following technical grounds: {{observation}}",
+      "Our technical audit recorded the following non-compliance with Contract Specifications: {{observation}}"
+    ],
+    "actionDeadlineBlocks": [
+      "immediately quarantine and remove all rejected rolls from the project site, and resubmit a fully compliant MAR backed by accredited third-party lab certificates {{deadline}}.",
+      "cease any preparation using the unapproved product, revise the Method Statement to address all attached redline comments, and resubmit for formal review {{deadline}}."
+    ],
+    "closingBlocks": [
+      "Any schedule delay or procurement cost arising from ordering unapproved materials remains strictly the Contractor's responsibility.",
+      "No permanent installation shall commence until written Code 'A' or Code 'B' approval is issued by the Engineer."
+    ],
+    "toneVariants": {
+      "STANDARD_REMINDER": {
+        "openingVerbPhrase": "Following our technical evaluation, we advise that",
+        "actionDirectivePhrase": "You are kindly requested to",
+        "closingClause": "Upon receipt of your revised compliant submittal, our team will prioritize technical review to support your schedule.",
+        "persianLegalWeightNote": "لحن حرفه‌ای و سازنده برای رد مدرک فنی/متریال؛ با اعلام آمادگی برای بررسی سریع نسخه اصلاح‌شده."
+      },
+      "FIRM_CONTRACTUAL": {
+        "openingVerbPhrase": "Please be formally notified that",
+        "actionDirectivePhrase": "You are hereby instructed to",
+        "closingClause": "For the record, procurement prior to Engineer's approval was undertaken entirely at the Contractor's own risk and confers no entitlement to EOT or cost.",
+        "persianLegalWeightNote": "تاکید بر اینکه خرید قبل از تایید مشاور تماماً با ریسک پیمانکار بوده و هیچ حقی برای تمدید زمان (EOT) ایجاد نمی‌کند."
+      },
+      "FINAL_WARNING": {
+        "openingVerbPhrase": "You are hereby placed on Final Notice that",
+        "actionDirectivePhrase": "You are strictly directed to",
+        "closingClause": "Any attempt to incorporate rejected or unapproved materials into the Permanent Works will trigger an immediate Stop-Work Order, mandatory removal, and formal Escalation to the Employer.",
+        "persianLegalWeightNote": "هشدار نهایی برای جلوگیری از مصرف پنهانی متریال مردودشده؛ همراه با تهدید توقف کار و گزارش رسمی به کارفرما."
+      }
+    }
+  },
+  {
+    "id": "smart_claim_reject",
+    "code": "LTR-CLM",
+    "title": "Formal Rejection of Unsubstantiated Claim / Variation",
+    "badge": "CLAIM",
+    "subtitle": "Reject an unsupported EOT, standby, or retroactive Variation Order claim calmly and contractually.",
+    "defaultSubject": "Engineer's Response to Contractor's Claim / Variation Proposal {{doc_ref}} – {{location}}",
+    "fields": [
+      { "key": "doc_ref", "label": "Claim / VO Ref No.", "defaultValue": "VO-09 / CLM-04", "multiline": false },
+      { "key": "contractor", "label": "Contractor Name / PM", "defaultValue": "Commercial Director, Horizon Civil Works", "multiline": false },
+      { "key": "location", "label": "Claim Subject & Area", "defaultValue": "Alleged Standby & Retroactive Rock Excavation – Building C", "multiline": false },
+      { "key": "clause", "label": "Contract Clause", "defaultValue": "Sub-Clause 13.1 (Right to Vary) & Sub-Clause 20.1 (Contractor's Claims)", "multiline": false },
+      { "key": "observation", "label": "Reasons for Rejection", "defaultValue": "No prior written Variation Instruction was issued, no 28-day Notice of Claim was submitted within the contractual time-bar, and jointly signed Daily Reports confirm the crew was reassigned to Zone D rather than idle.", "multiline": true },
+      { "key": "deadline", "label": "Response / Close-Out Window", "defaultValue": "within 7 calendar days if any new verifiable contemporary records exist", "multiline": false }
+    ],
+    "openingBlocks": [
+      "We acknowledge receipt of your letter ref. {{doc_ref}} claiming additional payment/time in connection with {{location}}.",
+      "Reference is made to your commercial submission {{doc_ref}} regarding {{location}}. Having thoroughly evaluated your claim against the Contract and Contemporary Site Records, we respond as follows."
+    ],
+    "contractualRefBlocks": [
+      "Pursuant to {{clause}}, entitlement to additional payment or Extension of Time strictly requires prior written instruction or timely contractual notice supported by verified contemporary records.",
+      "Under {{clause}}, the Engineer is bound to determine claims objectively based solely on contractual entitlement and verified factual proof."
+    ],
+    "observationBlocks": [
+      "Our contractual and factual review establishes that the claim is unsubstantiated for the following reasons: {{observation}}",
+      "Based on jointly signed site documentation, the Engineer cannot recognize entitlement because: {{observation}}"
+    ],
+    "actionDeadlineBlocks": [
+      "note that Claim/Variation {{doc_ref}} is hereby rejected in full and shall not be included in any Interim Payment Certificate, unless new contractually admissible contemporary records are submitted {{deadline}}.",
+      "withdraw the unsupported commercial valuation from IPC discussions and strictly adhere to prior written notice and joint survey procedures for any future site events."
+    ],
+    "closingBlocks": [
+      "This response is issued strictly without prejudice to any other rights or remedies available to the Employer under the Contract.",
+      "The Engineer remains committed to administering the Contract fairly and transparently in accordance with its express terms."
+    ],
+    "toneVariants": {
+      "STANDARD_REMINDER": {
+        "openingVerbPhrase": "Following our initial review, we wish to clarify that",
+        "actionDirectivePhrase": "You are kindly advised to",
+        "closingClause": "Should you hold additional signed contemporary records not included in your initial submission, we remain open to reviewing them objectively.",
+        "persianLegalWeightNote": "لحن شفاف اما ملایم برای رد اولیه ادعای ناقص؛ امکان بررسی مدارک جدید معتبر را باز می‌گذارد."
+      },
+      "FIRM_CONTRACTUAL": {
+        "openingVerbPhrase": "Please be formally advised that the Engineer rejects the claim on the grounds that",
+        "actionDirectivePhrase": "You are hereby notified to",
+        "closingClause": "Accordingly, the Contractor has no contractual entitlement to additional cost or Extension of Time, and this letter is issued without prejudice to the Employer's rights.",
+        "persianLegalWeightNote": "رد قطعی قراردادی با قید «no contractual entitlement» و «without prejudice» — کلید دفاع در برابر داوری و ادعاهای آتی."
+      },
+      "FINAL_WARNING": {
+        "openingVerbPhrase": "The Engineer hereby issues its Final Contractual Rejection confirming that",
+        "actionDirectivePhrase": "You are formally put on notice to",
+        "closingClause": "Any continued inclusion of this rejected claim in future IPC applications will delay verification of affected schedules and shall be struck out automatically without further correspondence.",
+        "persianLegalWeightNote": "رد نهایی و قطعی؛ جلوی تکرار ماهانه یک ادعای ردشده در صورت‌وضعیت‌های بعدی (IPC) را می‌گیرد."
+      }
+    }
+  },
+  {
+    "id": "smart_rfi_drawings",
+    "code": "LTR-DRW",
+    "title": "Request for Clarification / Revised Shop Drawings",
+    "badge": "RFI / DRW",
+    "subtitle": "Instruct the Contractor to resolve drawing clashes, clarify missing details, or submit overdue revised shop drawings.",
+    "defaultSubject": "Urgent Requirement for Revised Shop Drawings & Technical Clarification – {{doc_ref}}",
+    "fields": [
+      { "key": "doc_ref", "label": "Transmittal / RFI Ref", "defaultValue": "TR-104 / SD-STR-018", "multiline": false },
+      { "key": "contractor", "label": "Contractor Technical Office", "defaultValue": "Technical Office Manager, Meridian Structural Works", "multiline": false },
+      { "key": "location", "label": "Affected Drawings / Area", "defaultValue": "Transfer Beam Reinforcement & MEP Sleeve Coordination – Level 2", "multiline": false },
+      { "key": "clause", "label": "Contract Clause", "defaultValue": "Sub-Clause 5.2 (Contractor's Documents) & Design Coordination Spec", "multiline": false },
+      { "key": "observation", "label": "Missing Details / Clashes", "defaultValue": "Submitted Rev. 01 shop drawings omitted 300 mm chilled-water pipe sleeves through Beams TB-04 & TB-05 and failed to resolve rebar congestion at the beam-column joint.", "multiline": true },
+      { "key": "deadline", "label": "Resubmission Deadline", "defaultValue": "within 3 working days (by Thursday at 12:00)", "multiline": false }
+    ],
+    "openingBlocks": [
+      "We refer to your shop drawing submittal {{doc_ref}} covering {{location}}, which was returned with Consultant Code 'C' (Revise and Resubmit) comments.",
+      "With reference to the upcoming construction sequence at {{location}}, we require urgent clarification and revised shop drawings under {{doc_ref}}."
+    ],
+    "contractualRefBlocks": [
+      "In accordance with {{clause}}, the Contractor is responsible for full multi-discipline coordination (Structural, Architectural, and MEP) prior to submitting shop drawings for approval.",
+      "Pursuant to {{clause}}, no fabrication or site installation may proceed until revised shop drawings incorporating all Consultant comments receive formal approval."
+    ],
+    "observationBlocks": [
+      "Our technical review identified the following unresolved coordination issues: {{observation}}",
+      "Specifically, the following discrepancies must be clarified and resolved before approval can be granted: {{observation}}"
+    ],
+    "actionDeadlineBlocks": [
+      "resolve all structural-MEP clashes, attach a written point-by-point Comment Resolution Sheet, and resubmit Rev. 02 shop drawings {{deadline}}.",
+      "convene a technical coordination session with our Structural and MEP Resident Engineers tomorrow and submit fully coordinated Rev. 02 drawings {{deadline}}."
+    ],
+    "closingBlocks": [
+      "Please note that review periods under the Contract commence only upon receipt of a complete, fully coordinated submittal.",
+      "Prompt resubmission will help protect your planned concrete pour date without incurring coordination delays."
+    ],
+    "toneVariants": {
+      "STANDARD_REMINDER": {
+        "openingVerbPhrase": "To maintain smooth site progress, we kindly remind you that",
+        "actionDirectivePhrase": "You are kindly requested to",
+        "closingClause": "Our Structural and MEP engineers are available tomorrow morning to walk through any redline comments with your draftsmen.",
+        "persianLegalWeightNote": "لحن همکارانه فنی برای تسریع هماهنگی نقشه‌های سازه و تاسیسات پیش از شروع اجرا."
+      },
+      "FIRM_CONTRACTUAL": {
+        "openingVerbPhrase": "Please be formally advised that",
+        "actionDirectivePhrase": "You are hereby instructed to",
+        "closingClause": "Please note that any resulting delay to Level 2 reinforcement or concrete works caused by late or uncoordinated shop drawings rests solely with the Contractor.",
+        "persianLegalWeightNote": "ثبت رسمی مسئولیت تاخیر ناشی از ضعف دفتر فنی پیمانکار تا بعداً ادعای تاخیر بررسی مدارک علیه مشاور مطرح نشود."
+      },
+      "FINAL_WARNING": {
+        "openingVerbPhrase": "You are hereby placed on Formal Notice of Late Submittal that",
+        "actionDirectivePhrase": "You are strictly required to",
+        "closingClause": "Failure to submit fully coordinated Rev. 02 drawings {{deadline}} will be logged as a Contractor-attributable critical-path delay, and no pre-pour inspection will be accepted in this area.",
+        "persianLegalWeightNote": "ثبت رسمی تاخیر بحرانی از ناحیه پیمانکار و ممنوعیت پذیرش WIR بتن‌ریزی تا زمان ارائه نقشه هماهنگ‌شده."
+      }
+    }
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "SiteEng",
+  "description": "Offline-first on-site English trainer and supervision toolkit for Resident and Site Engineers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

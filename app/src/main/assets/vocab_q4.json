@@ -1,0 +1,1766 @@
+[
+  {
+    "id": "v253",
+    "month": 10,
+    "lesson": 37,
+    "session": 1,
+    "topic": "Scheduling & Project Controls",
+    "term": "Baseline Program (Clause 8.3)",
+    "pronunciation": "BAYS-layn PROH-gram",
+    "persian": "برنامه زمان‌بندی مبنا (بیس‌لاین)",
+    "collocations": [
+      "approved baseline schedule",
+      "Primavera P6 native file",
+      "track against baseline"
+    ],
+    "example": "Measure monthly physical progress strictly against the approved Clause 8.3 Baseline Program.",
+    "collocationPersian": [
+      "برنامه زمان‌بندی مبنای مصوب",
+      "فایل اصلی نرم‌افزار پریماورا P6",
+      "پایش پیشرفت نسبت به برنامه مبنا"
+    ]
+  },
+  {
+    "id": "v254",
+    "month": 10,
+    "lesson": 37,
+    "session": 1,
+    "topic": "Scheduling & Project Controls",
+    "term": "Critical Path & Total Float",
+    "pronunciation": "KRIT-i-kul path / floh-t",
+    "persian": "مسیر بحرانی و شناوری کل فعالیت‌ها",
+    "collocations": [
+      "zero float activity",
+      "driving delay",
+      "critical path slippage"
+    ],
+    "example": "Pier P3 substructure sits on the critical path with zero float—any delay impacts completion directly.",
+    "collocationPersian": [
+      "فعالیت با شناوری صفر",
+      "تاخیر پیشران و بحرانی",
+      "عقب‌افتادگی مسیر بحرانی"
+    ]
+  },
+  {
+    "id": "v255",
+    "month": 10,
+    "lesson": 37,
+    "session": 2,
+    "topic": "Scheduling & Project Controls",
+    "term": "S-Curve & Earned Value",
+    "pronunciation": "es-kerv / ernd VAL-yoo",
+    "persian": "منحنی پیشرفت S و ارزش کسب‌شده (SPI/CPI)",
+    "collocations": [
+      "planned vs actual S-curve",
+      "Schedule Performance Index (SPI)",
+      "variance analysis"
+    ],
+    "example": "An SPI of 0.84 on the monthly S-curve shows an urgent need for manpower acceleration.",
+    "collocationPersian": [
+      "منحنی S برنامه‌ای در برابر واقعی",
+      "شاخص عملکرد زمان‌بندی (SPI)",
+      "تحلیل انحراف پیشرفت"
+    ]
+  },
+  {
+    "id": "v256",
+    "month": 10,
+    "lesson": 37,
+    "session": 2,
+    "topic": "Scheduling & Project Controls",
+    "term": "Two-Week Look-Ahead Schedule",
+    "pronunciation": "luk-uh-HED SKEJ-ool",
+    "persian": "برنامه اجرایی دو هفته آینده",
+    "collocations": [
+      "rolling look-ahead",
+      "align inspection resources",
+      "identify constraints"
+    ],
+    "example": "Submit your Two-Week Look-Ahead every Thursday so we can allocate inspectors and flag bottlenecks.",
+    "collocationPersian": [
+      "برنامه دوهفته‌ای گردشی (Look-Ahead)",
+      "هماهنگی نیروی بازرسی مشاور",
+      "شناسایی موانع پیش رو"
+    ]
+  },
+  {
+    "id": "v257",
+    "month": 10,
+    "lesson": 37,
+    "session": 3,
+    "topic": "Scheduling & Project Controls",
+    "term": "Recovery Program (Clause 8.6)",
+    "pronunciation": "ri-KUV-er-ee PROH-gram",
+    "persian": "برنامه جبرانی تاخیرات (بند ۸.۶ فیدیک)",
+    "collocations": [
+      "resource-loaded recovery plan",
+      "additional shifts at Contractor's cost",
+      "mitigate slippage"
+    ],
+    "example": "Under Clause 8.6, instruct a resource-loaded Recovery Program whenever progress falls critically behind.",
+    "collocationPersian": [
+      "برنامه جبرانی با تخصیص منابع",
+      "شیفت‌های اضافی به هزینه پیمانکار",
+      "جبران عقب‌افتادگی برنامه"
+    ]
+  },
+  {
+    "id": "v258",
+    "month": 10,
+    "lesson": 37,
+    "session": 3,
+    "topic": "Scheduling & Project Controls",
+    "term": "Long-Lead Item",
+    "pronunciation": "long-leed AY-tem",
+    "persian": "اقلام با زمان تامین طولانی (وارداتی/سفارشی)",
+    "collocations": [
+      "procurement tracker",
+      "bridge bearings & switchgear",
+      "place order early"
+    ],
+    "example": "Track procurement of long-lead bridge bearings weekly so fabrication delays never stall deck erection.",
+    "collocationPersian": [
+      "جدول پیگیری تدارکات مصالح",
+      "نئوپرن پل و تابلو برق فشارقوی",
+      "ثبت سفارش زودهنگام"
+    ]
+  },
+  {
+    "id": "v259",
+    "month": 10,
+    "lesson": 37,
+    "session": 3,
+    "topic": "Scheduling & Project Controls",
+    "term": "Key Milestone & Sectional Completion",
+    "pronunciation": "kee MAYL-stohn",
+    "persian": "نقطه عطف کلیدی و تحویل بخشی پروژه",
+    "collocations": [
+      "contractual milestone date",
+      "intermediate milestone",
+      "sectional taking-over"
+    ],
+    "example": "Verify resource allocation for Milestone 2 to protect the Employer's sectional opening target.",
+    "collocationPersian": [
+      "تاریخ مایلستون قراردادی",
+      "مایلستون میانی پروژه",
+      "تحویل موقت بخشی از کار"
+    ]
+  },
+  {
+    "id": "v260",
+    "month": 10,
+    "lesson": 38,
+    "session": 1,
+    "topic": "Daily & Monthly Progress Reports",
+    "term": "Contemporary Records",
+    "pronunciation": "kon-TEM-po-rer-ee REK-erdz",
+    "persian": "مستندات هم‌زمان کارگاهی (مبنای حقوقی)",
+    "collocations": [
+      "verified daily logs",
+      "time-stamped photos",
+      "substantiate claims"
+    ],
+    "example": "Accurate daily reports are essential contemporary records if an EOT or cost dispute arises later.",
+    "collocationPersian": [
+      "گزارش‌های روزانه تاییدشده",
+      "عکس‌های دارای تاریخ و ساعت",
+      "مستندسازی برای ادعاها"
+    ]
+  },
+  {
+    "id": "v261",
+    "month": 10,
+    "lesson": 38,
+    "session": 1,
+    "topic": "Daily & Monthly Progress Reports",
+    "term": "Manpower Histogram",
+    "pronunciation": "MAN-pow-er HIS-to-gram",
+    "persian": "نمودار نیروی انسانی برنامه‌ای در برابر واقعی",
+    "collocations": [
+      "planned vs actual headcount",
+      "trade breakdown",
+      "under-resourcing"
+    ],
+    "example": "The monthly manpower histogram proves actual steel fixers stayed 40% below planned levels.",
+    "collocationPersian": [
+      "تعداد نیروی برنامه‌ای در برابر واقعی",
+      "تفکیک نیرو به ازای هر رسته شغلی",
+      "کمبود نیروی انسانی کارگاه"
+    ]
+  },
+  {
+    "id": "v262",
+    "month": 10,
+    "lesson": 38,
+    "session": 2,
+    "topic": "Daily & Monthly Progress Reports",
+    "term": "Plant & Equipment Utilization",
+    "pronunciation": "plant yoo-ti-li-ZAY-shun",
+    "persian": "گزارش کارکرد و توقف ماشین‌آلات کارگاهی",
+    "collocations": [
+      "active vs idle hours",
+      "equipment breakdown log",
+      "standby claim check"
+    ],
+    "example": "Log active versus idle excavator hours separately so broken machinery is not billed as active plant.",
+    "collocationPersian": [
+      "ساعات کارکرد فعال در برابر بیکاری",
+      "گزارش خرابی ماشین‌آلات",
+      "بررسی ادعای توقف ماشین‌آلات"
+    ]
+  },
+  {
+    "id": "v263",
+    "month": 10,
+    "lesson": 38,
+    "session": 2,
+    "topic": "Daily & Monthly Progress Reports",
+    "term": "Discrepancy / Does Not Tally",
+    "pronunciation": "dis-KREP-un-see / TAL-ee",
+    "persian": "مغایرت و هم‌خوانی نداشتن آمار",
+    "collocations": [
+      "figures do not tally",
+      "reconcile site headcount",
+      "return for revision"
+    ],
+    "example": "The concrete volume in Daily Report #98 does not tally with the signed batching tickets.",
+    "collocationPersian": [
+      "اعدادی که با هم همخوانی ندارند",
+      "تطبیق آمار نیروی انسانی کارگاه",
+      "برگشت گزارش برای اصلاح"
+    ]
+  },
+  {
+    "id": "v264",
+    "month": 10,
+    "lesson": 38,
+    "session": 3,
+    "topic": "Daily & Monthly Progress Reports",
+    "term": "Executive Summary & Dashboard",
+    "pronunciation": "ig-ZEK-yoo-tiv SUM-er-ee",
+    "persian": "خلاصه مدیریتی گزارش ماهانه",
+    "collocations": [
+      "key risks & bottlenecks",
+      "red-amber-green status",
+      "Employer briefing"
+    ],
+    "example": "Open the Monthly Progress Report with a concise one-page Executive Summary highlighting critical risks.",
+    "collocationPersian": [
+      "ریسک‌ها و گلوگاه‌های کلیدی",
+      "وضعیت رنگی قرمز-زرد-سبز (RAG)",
+      "گزارش مدیریتی برای کارفرما"
+    ]
+  },
+  {
+    "id": "v265",
+    "month": 10,
+    "lesson": 38,
+    "session": 3,
+    "topic": "Daily & Monthly Progress Reports",
+    "term": "Submittal & RFI Aging Log",
+    "pronunciation": "AY-jing log",
+    "persian": "گزارش وضعیت و عمر سابمیتال‌ها و RFIها",
+    "collocations": [
+      "overdue submittals",
+      "review turnaround days",
+      "critical blockers"
+    ],
+    "example": "Keep the RFI Aging Log updated daily to prove the Consultant met every 14-day review obligation.",
+    "collocationPersian": [
+      "مدارک فنی معوقه و دارای تاخیر",
+      "تعداد روزهای بررسی و پاسخگویی",
+      "موانع بحرانی پیشرفت"
+    ]
+  },
+  {
+    "id": "v266",
+    "month": 10,
+    "lesson": 38,
+    "session": 3,
+    "topic": "Daily & Monthly Progress Reports",
+    "term": "Productivity Rate (Output KPI)",
+    "pronunciation": "pro-duk-TIV-i-tee rayt",
+    "persian": "نرخ بهره‌وری و پیشرفت روزانه واقعی",
+    "collocations": [
+      "m³ concrete per week",
+      "rebar tons per man-day",
+      "realistic forecast"
+    ],
+    "example": "At your current productivity rate of 35 meters of pipe per week, you will miss completion by 6 weeks.",
+    "collocationPersian": [
+      "مترمکعب بتن‌ریزی در هفته",
+      "تن آرماتوربندی به ازای نفر-روز",
+      "پیش‌بینی واقع‌بینانه پیشرفت"
+    ]
+  },
+  {
+    "id": "v267",
+    "month": 10,
+    "lesson": 39,
+    "session": 1,
+    "topic": "Chairing Site Progress Meetings & MoM",
+    "term": "Minutes of Meeting (MoM)",
+    "pronunciation": "MIN-its ov MEE-ting",
+    "persian": "صورتجلسه رسمی کارگاهی (MoM)",
+    "collocations": [
+      "issue draft MoM within 48h",
+      "record commitments",
+      "stand confirmed"
+    ],
+    "example": "Circulate the Minutes of Meeting within 48 hours; unchallenged items stand confirmed as accurate.",
+    "collocationPersian": [
+      "ارسال پیش‌نویس صورتجلسه ظرف ۴۸ ساعت",
+      "ثبت تعهدات طرفین در صورتجلسه",
+      "قطعی و تاییدشده تلقی شدن"
+    ]
+  },
+  {
+    "id": "v268",
+    "month": 10,
+    "lesson": 39,
+    "session": 1,
+    "topic": "Chairing Site Progress Meetings & MoM",
+    "term": "Action Item & Action Owner",
+    "pronunciation": "AK-shun AY-tem",
+    "persian": "بند اقدامی، مسئول پیگیری و مهلت انجام",
+    "collocations": [
+      "assign single owner",
+      "target close-out date",
+      "status: Open / Closed / Overdue"
+    ],
+    "example": "Never write 'Contractor' as action owner without a specific deadline and measurable deliverable.",
+    "collocationPersian": [
+      "تعیین یک مسئول مشخص برای هر کار",
+      "تاریخ هدف بستن اقدام",
+      "وضعیت: باز / بسته‌شده / معوق"
+    ]
+  },
+  {
+    "id": "v269",
+    "month": 10,
+    "lesson": 39,
+    "session": 2,
+    "topic": "Chairing Site Progress Meetings & MoM",
+    "term": "Matters Arising / Previous Minutes",
+    "pronunciation": "MAT-erz uh-RAY-zing",
+    "persian": "مرور مصوبات و پیگیری‌های جلسه قبل",
+    "collocations": [
+      "review open actions",
+      "carry over overdue items",
+      "confirm previous MoM"
+    ],
+    "example": "Let's start Meeting #22 by reviewing Matters Arising and closing verified actions from last week.",
+    "collocationPersian": [
+      "مرور اقدامات باز جلسات قبل",
+      "انتقال موارد معوق به جلسه جدید",
+      "تایید صورتجلسه قبلی"
+    ]
+  },
+  {
+    "id": "v270",
+    "month": 10,
+    "lesson": 39,
+    "session": 2,
+    "topic": "Chairing Site Progress Meetings & MoM",
+    "term": "Agenda & Timekeeping",
+    "pronunciation": "uh-JEN-duh",
+    "persian": "دستور جلسه و مدیریت زمان جلسه",
+    "collocations": [
+      "stick to the agenda",
+      "park off-topic items",
+      "Any Other Business (AOB)"
+    ],
+    "example": "Let's park that commercial detail for a separate QS meeting so we stay on track with today's agenda.",
+    "collocationPersian": [
+      "پایبندی به دستور جلسه",
+      "موکول‌کردن بحث‌های حاشیه‌ای",
+      "سایر موارد متفرقه (AOB)"
+    ]
+  },
+  {
+    "id": "v271",
+    "month": 10,
+    "lesson": 39,
+    "session": 3,
+    "topic": "Chairing Site Progress Meetings & MoM",
+    "term": "For the Record / Let the Minutes Reflect",
+    "pronunciation": "let the MIN-its ri-FLEKT",
+    "persian": "جهت ثبت در صورتجلسه رسمی",
+    "collocations": [
+      "clarify for the record",
+      "document delay notice",
+      "avoid verbal ambiguity"
+    ],
+    "example": "For the record, please note that Consultant cleared Zone B drawings five days ahead of schedule.",
+    "collocationPersian": [
+      "شفاف‌سازی برای ثبت در صورتجلسه",
+      "مستندسازی اخطار تاخیر",
+      "پرهیز از ابهام توافق‌های شفاهی"
+    ]
+  },
+  {
+    "id": "v272",
+    "month": 10,
+    "lesson": 39,
+    "session": 3,
+    "topic": "Chairing Site Progress Meetings & MoM",
+    "term": "Escalation & Bottleneck",
+    "pronunciation": "es-ka-LAY-shun / BOT-ul-nek",
+    "persian": "ارجاع به سطح بالاتر و گلوگاه اجرایی",
+    "collocations": [
+      "unresolved interface bottleneck",
+      "escalate to senior management",
+      "unblock permit"
+    ],
+    "example": "If utility relocation approval stalls beyond Friday, we will escalate the bottleneck to the Employer.",
+    "collocationPersian": [
+      "گلوگاه حل‌نشده تداخل بین بخش‌ها",
+      "ارجاع به مدیریت ارشد پروژه",
+      "بازکردن گره صدور مجوز"
+    ]
+  },
+  {
+    "id": "v273",
+    "month": 10,
+    "lesson": 39,
+    "session": 3,
+    "topic": "Chairing Site Progress Meetings & MoM",
+    "term": "Any Other Business (AOB)",
+    "pronunciation": "en-ee UTH-er BIZ-nes",
+    "persian": "سایر موارد متفرقه در پایان جلسه",
+    "collocations": [
+      "raise under AOB",
+      "brief closing remarks",
+      "confirm next meeting date"
+    ],
+    "example": "Before we adjourn, is there any urgent site coordination point to raise under Any Other Business?",
+    "collocationPersian": [
+      "طرح موضوع در بخش سایر موارد",
+      "جمع‌بندی کوتاه پایانی جلسه",
+      "تایید تاریخ جلسه بعدی"
+    ]
+  },
+  {
+    "id": "v274",
+    "month": 10,
+    "lesson": 40,
+    "session": 1,
+    "topic": "Negotiation & Diplomatic Pushback",
+    "term": "De-escalation",
+    "pronunciation": "dee-es-ka-LAY-shun",
+    "persian": "تنش‌زدایی و آرام‌سازی فضای مذاکره",
+    "collocations": [
+      "stay calm and objective",
+      "separate people from contract",
+      "lower the temperature"
+    ],
+    "example": "Acknowledge the Contractor's logistical stress first to de-escalate before enforcing the specification.",
+    "collocationPersian": [
+      "حفظ آرامش و نگاه بی‌طرفانه",
+      "تفکیک افراد از مفاد قرارداد",
+      "کاهش تنش و آرام‌کردن فضا"
+    ]
+  },
+  {
+    "id": "v275",
+    "month": 10,
+    "lesson": 40,
+    "session": 1,
+    "topic": "Negotiation & Diplomatic Pushback",
+    "term": "Contractual Anchor",
+    "pronunciation": "kon-TRAK-choo-ul ANG-ker",
+    "persian": "تکیه‌گاه و استناد قراردادی در گفتگو",
+    "collocations": [
+      "cite the exact sub-clause",
+      "objective standard",
+      "remove personal bias"
+    ],
+    "example": "Using a clear contractual anchor turns a personal argument into a straightforward technical check.",
+    "collocationPersian": [
+      "استناد به شماره دقیق بند قرارداد",
+      "معیار فنی و عینی",
+      "حذف قضاوت شخصی"
+    ]
+  },
+  {
+    "id": "v276",
+    "month": 10,
+    "lesson": 40,
+    "session": 2,
+    "topic": "Negotiation & Diplomatic Pushback",
+    "term": "Conditional Cooperation",
+    "pronunciation": "kon-DISH-un-ul koh-op-er-AY-shun",
+    "persian": "همکاری مشروط (انعطاف زمانی بدون گذشت از کیفیت)",
+    "collocations": [
+      "subject to verification",
+      "provided requirements are met",
+      "expedite inspection"
+    ],
+    "example": "We'll inspect early tomorrow morning, subject to receiving the passing lab report tonight.",
+    "collocationPersian": [
+      "مشروط به تایید و راستی‌آزمایی",
+      "به شرط برآورده‌شدن الزامات",
+      "تسریع در انجام بازرسی"
+    ]
+  },
+  {
+    "id": "v277",
+    "month": 10,
+    "lesson": 40,
+    "session": 2,
+    "topic": "Negotiation & Diplomatic Pushback",
+    "term": "At Contractor's Sole Risk and Cost",
+    "pronunciation": "sohl risk and kost",
+    "persian": "صرفاً با ریسک و هزینه خود پیمانکار",
+    "collocations": [
+      "proceeding without clearance",
+      "unauthorized work",
+      "no entitlement to payment"
+    ],
+    "example": "Any work executed past an ITP Hold Point is strictly at the Contractor's sole risk and cost.",
+    "collocationPersian": [
+      "ادامه کار بدون مجوز کتبی",
+      "اجرای کار غیرمجاز",
+      "عدم استحقاق دریافت وجه"
+    ]
+  },
+  {
+    "id": "v278",
+    "month": 10,
+    "lesson": 40,
+    "session": 3,
+    "topic": "Negotiation & Diplomatic Pushback",
+    "term": "Without Prejudice",
+    "pronunciation": "with-OWT PREJ-oo-dis",
+    "persian": "بدون ایجاد حق یا اسقاط حقوق قانونی (اصطلاح حقوقی)",
+    "collocations": [
+      "without prejudice to the Contract",
+      "settlement discussion",
+      "preserve legal rights"
+    ],
+    "example": "This technical workshop is held without prejudice to either party's contractual rights.",
+    "collocationPersian": [
+      "بدون ایجاد تعهد یا سلب حقوق قراردادی",
+      "مذاکره جهت حل‌وفصل دوستانه",
+      "حفظ حقوق قانونی در قرارداد"
+    ]
+  },
+  {
+    "id": "v279",
+    "month": 10,
+    "lesson": 40,
+    "session": 3,
+    "topic": "Negotiation & Diplomatic Pushback",
+    "term": "Mutual Accountability",
+    "pronunciation": "MYOO-choo-ul uh-kown-tuh-BIL-i-tee",
+    "persian": "پاسخگویی متقابل و شفافیت حرفه‌ای",
+    "collocations": [
+      "honor commitments",
+      "fair and impartial Engineer",
+      "build site credibility"
+    ],
+    "example": "Returning Contractor submittals promptly builds credibility when you push back firmly on quality.",
+    "collocationPersian": [
+      "پایبندی به تعهدات اعلام‌شده",
+      "مهندس مشاور منصف و بی‌طرف",
+      "ساخت اعتبار حرفه‌ای در کارگاه"
+    ]
+  },
+  {
+    "id": "v280",
+    "month": 10,
+    "lesson": 40,
+    "session": 3,
+    "topic": "Negotiation & Diplomatic Pushback",
+    "term": "Verbal Assurance vs. Written Commitment",
+    "pronunciation": "VER-bul uh-SHOR-uns",
+    "persian": "قول شفاهی در برابر تعهد کتبی رسمی",
+    "collocations": [
+      "confirm in writing",
+      "follow-up email",
+      "formal record"
+    ],
+    "example": "Always follow up important site discussions with a brief written confirmation the same afternoon.",
+    "collocationPersian": [
+      "تایید کتبی توافق‌های شفاهی",
+      "ایمیل پیگیری رسمی",
+      "سند و سابقه رسمی مکاتبات"
+    ]
+  },
+  {
+    "id": "v281",
+    "month": 11,
+    "lesson": 41,
+    "session": 1,
+    "topic": "BOQ, Measurement & IPCs",
+    "term": "Bill of Quantities (BOQ)",
+    "pronunciation": "bil ov KWON-ti-teez",
+    "persian": "فهرست مقادیر و بها (BOQ)",
+    "collocations": [
+      "remeasurable contract",
+      "BOQ unit rate",
+      "method of measurement"
+    ],
+    "example": "Verify every claimed IPC line directly against the BOQ item description and Method of Measurement.",
+    "collocationPersian": [
+      "قرارداد فهرست‌بهایی (اندازه‌گیری مجدد)",
+      "بهای واحد ردیف BOQ",
+      "روش استاندارد متره و برآورد"
+    ]
+  },
+  {
+    "id": "v282",
+    "month": 11,
+    "lesson": 41,
+    "session": 1,
+    "topic": "BOQ, Measurement & IPCs",
+    "term": "Interim Payment Certificate (IPC)",
+    "pronunciation": "IN-ter-im PAY-ment ser-TIF-i-kit",
+    "persian": "گواهی پرداخت موقت / صورت‌وضعیت ماهانه (IPC)",
+    "collocations": [
+      "monthly payment application",
+      "certify within 28 days",
+      "cumulative valuation"
+    ],
+    "example": "Complete technical and QA reconciliation before certifying Interim Payment Certificate #08.",
+    "collocationPersian": [
+      "درخواست پرداخت ماهانه پیمانکار",
+      "تایید و صدور گواهی ظرف ۲۸ روز",
+      "ارزیابی تجمعی صورت‌وضعیت"
+    ]
+  },
+  {
+    "id": "v283",
+    "month": 11,
+    "lesson": 41,
+    "session": 2,
+    "topic": "BOQ, Measurement & IPCs",
+    "term": "Joint Measurement Sheet",
+    "pronunciation": "joynt MEZH-er-ment sheet",
+    "persian": "صورت‌جلسه متره و اندازه‌گیری مشترک",
+    "collocations": [
+      "signed by both QS engineers",
+      "neat-line dimensions",
+      "supporting backup"
+    ],
+    "example": "Attach signed Joint Measurement Sheets and as-built cross-sections for every earthworks item.",
+    "collocationPersian": [
+      "امضاشده توسط هر دو مترور (QS)",
+      "ابعاد دقیق مطابق نقشه",
+      "مستندات پشتیبان متره"
+    ]
+  },
+  {
+    "id": "v284",
+    "month": 11,
+    "lesson": 41,
+    "session": 2,
+    "topic": "BOQ, Measurement & IPCs",
+    "term": "Withholding & Deduction",
+    "pronunciation": "with-HOHL-ding / di-DUK-shun",
+    "persian": "تعلیق موقت پرداخت و کسورات صورت‌وضعیت",
+    "collocations": [
+      "withhold for open NCR",
+      "release upon close-out",
+      "rectification cost deduction"
+    ],
+    "example": "We are withholding USD 22,000 from IPC #08 pending satisfactory closure of NCR-031.",
+    "collocationPersian": [
+      "نگهداری وجه بابت NCR باز",
+      "آزادسازی پس از بستن NCR",
+      "کسر هزینه اصلاح از صورت‌وضعیت"
+    ]
+  },
+  {
+    "id": "v285",
+    "month": 11,
+    "lesson": 41,
+    "session": 3,
+    "topic": "BOQ, Measurement & IPCs",
+    "term": "Retention Money",
+    "pronunciation": "ri-TEN-shun MUN-ee",
+    "persian": "سپرده حسن انجام کار",
+    "collocations": [
+      "10% retention deduction",
+      "limit of retention 5%",
+      "release half at TOC"
+    ],
+    "example": "Check that 10% retention is deducted correctly up to the contractual cap of 5% of Contract Price.",
+    "collocationPersian": [
+      "کسر ۱۰ درصد حسن انجام کار",
+      "سقف ۵ درصد سپرده حسن انجام کار",
+      "آزادسازی نیمی از سپرده در تحویل موقت"
+    ]
+  },
+  {
+    "id": "v286",
+    "month": 11,
+    "lesson": 41,
+    "session": 3,
+    "topic": "BOQ, Measurement & IPCs",
+    "term": "Advance Payment Recovery",
+    "pronunciation": "ad-VANS PAY-ment ri-KUV-er-ee",
+    "persian": "استهلاک (کسر تدریجی) پیش‌پرداخت",
+    "collocations": [
+      "amortization percentage",
+      "pro-rata deduction",
+      "advance payment bond"
+    ],
+    "example": "Verify the 15% advance payment recovery formula is applied accurately in this month's IPC summary.",
+    "collocationPersian": [
+      "درصد استهلاک پیش‌پرداخت",
+      "کسر به نسبت پیشرفت کار",
+      "ضمانت‌نامه پیش‌پرداخت"
+    ]
+  },
+  {
+    "id": "v287",
+    "month": 11,
+    "lesson": 41,
+    "session": 3,
+    "topic": "BOQ, Measurement & IPCs",
+    "term": "Material on Site (MOS)",
+    "pronunciation": "ma-TEER-ee-ul on sayt",
+    "persian": "مصالح پای کار در صورت‌وضعیت (MOS)",
+    "collocations": [
+      "80% invoice value",
+      "proof of ownership",
+      "deduct once incorporated"
+    ],
+    "example": "Certify Material on Site only with paid invoices, valid MIR approval, and protected site storage.",
+    "collocationPersian": [
+      "۸۰ درصد ارزش فاکتور مصالح پای کار",
+      "اثبات مالکیت مصالح توسط پیمانکار",
+      "کسر از مصالح پای کار پس از نصب"
+    ]
+  },
+  {
+    "id": "v288",
+    "month": 11,
+    "lesson": 42,
+    "session": 1,
+    "topic": "Variations, Dayworks & Valuation",
+    "term": "Variation Order (VO)",
+    "pronunciation": "vair-ee-AY-shun OR-der",
+    "persian": "دستور تغییر کار / الحاقیه مالی (VO)",
+    "collocations": [
+      "instructed change in scope",
+      "prior Employer approval",
+      "star rate valuation"
+    ],
+    "example": "No Contractor extra-cost claim is payable as a Variation without a prior written Variation Instruction.",
+    "collocationPersian": [
+      "تغییر ابلاغ‌شده در محدوده کار",
+      "تایید قبلی کارفرما",
+      "قیمت‌گذاری با قیمت جدید (ستاره‌دار)"
+    ]
+  },
+  {
+    "id": "v289",
+    "month": 11,
+    "lesson": 42,
+    "session": 1,
+    "topic": "Variations, Dayworks & Valuation",
+    "term": "Star Rate / New Rate Build-Up",
+    "pronunciation": "star rayt",
+    "persian": "قیمت جدید (خارج از فهرست بها)",
+    "collocations": [
+      "pro-rata from BOQ",
+      "market quotations",
+      "transparent cost breakdown"
+    ],
+    "example": "When BOQ rates do not apply, evaluate the proposed Star Rate using three competitive vendor quotes.",
+    "collocationPersian": [
+      "استخراج به نسبت از فهرست‌بها",
+      "استعلام قیمت بازار",
+      "آنالیز شفاف قیمت"
+    ]
+  },
+  {
+    "id": "v290",
+    "month": 11,
+    "lesson": 42,
+    "session": 2,
+    "topic": "Variations, Dayworks & Valuation",
+    "term": "Daywork Sheet",
+    "pronunciation": "DAY-werk sheet",
+    "persian": "گزارش کار روزمزد (دِی‌ورک)",
+    "collocations": [
+      "sign for record only",
+      "labor & plant hours",
+      "verify daily"
+    ],
+    "example": "Sign Daywork sheets daily 'for verification of hours/resources only—not entitlement to payment'.",
+    "collocationPersian": [
+      "امضا صرفاً برای ثبت ساعات و نفرات",
+      "ساعات کارکرد نیرو و ماشین‌آلات",
+      "تایید روزانه برگه‌های کار روزمزد"
+    ]
+  },
+  {
+    "id": "v291",
+    "month": 11,
+    "lesson": 42,
+    "session": 2,
+    "topic": "Variations, Dayworks & Valuation",
+    "term": "Provisional Sum",
+    "pronunciation": "pro-VIZH-un-ul sum",
+    "persian": "مبلغ مشروط / علی‌الحساب در قرارداد",
+    "collocations": [
+      "expend only on instruction",
+      "nominated subcontractor",
+      "omit unused balance"
+    ],
+    "example": "Provisional Sums may only be expended upon explicit written instruction from the Engineer.",
+    "collocationPersian": [
+      "هزینه‌کرد صرفاً با دستور کتبی مشاور",
+      "پیمانکار جزء معرفی‌شده توسط کارفرما",
+      "حذف مانده مصرف‌نشده از مبلغ پیمان"
+    ]
+  },
+  {
+    "id": "v292",
+    "month": 11,
+    "lesson": 42,
+    "session": 3,
+    "topic": "Variations, Dayworks & Valuation",
+    "term": "Omission & Addition",
+    "pronunciation": "oh-MISH-un and uh-DISH-un",
+    "persian": "حذف و اضافه در مقادیر یا شرح کار پیمان",
+    "collocations": [
+      "net variation value",
+      "scope omission credit",
+      "re-measurement"
+    ],
+    "example": "Prepare a net Variation calculation offsetting the omitted paving area against the added drainage line.",
+    "collocationPersian": [
+      "مبلغ خالص تغییرات قرارداد",
+      "کسر مبلغ کارهای حذف‌شده",
+      "متره مجدد مقادیر اجراشده"
+    ]
+  },
+  {
+    "id": "v293",
+    "month": 11,
+    "lesson": 42,
+    "session": 3,
+    "topic": "Variations, Dayworks & Valuation",
+    "term": "Value Engineering (VE)",
+    "pronunciation": "VAL-yoo en-ji-NEER-ing",
+    "persian": "مهندسی ارزش (پیشنهاد بهینه‌سازی هزینه/زمان)",
+    "collocations": [
+      "Contractor VE proposal",
+      "maintain design life",
+      "share cost savings"
+    ],
+    "example": "Evaluate the Contractor's Value Engineering proposal carefully to verify durability is not reduced.",
+    "collocationPersian": [
+      "پیشنهاد مهندسی ارزش پیمانکار",
+      "حفظ عمر مفید طراحی سازه",
+      "تقسیم صرفه‌جویی هزینه بین طرفین"
+    ]
+  },
+  {
+    "id": "v294",
+    "month": 11,
+    "lesson": 42,
+    "session": 3,
+    "topic": "Variations, Dayworks & Valuation",
+    "term": "Deemed Included in Rates",
+    "pronunciation": "deemd in-KLOO-did",
+    "persian": "منظورشده در نرخ‌های واحد فهرست بها",
+    "collocations": [
+      "ancillary works",
+      "no separate payment",
+      "preamble notes"
+    ],
+    "example": "Per the BOQ Preamble, formwork, curing, and routine dewatering are deemed included in the unit rates.",
+    "collocationPersian": [
+      "کارهای جانبی و متفرقه",
+      "بدون پرداخت جداگانه",
+      "مقدمه و توضیحات فهرست‌بها"
+    ]
+  },
+  {
+    "id": "v295",
+    "month": 11,
+    "lesson": 43,
+    "session": 1,
+    "topic": "Claims, EOT & Delay Analysis",
+    "term": "Extension of Time (EOT)",
+    "pronunciation": "ik-STEN-shun ov taym",
+    "persian": "تمدید مدت پیمان (EOT)",
+    "collocations": [
+      "excusable delay",
+      "Time Impact Analysis (TIA)",
+      "revised Time for Completion"
+    ],
+    "example": "An Extension of Time is recommended only when an Employer-risk event delays the critical path.",
+    "collocationPersian": [
+      "تاخیر مجاز قراردادی",
+      "تحلیل اثر زمانی تاخیر (TIA)",
+      "مدت زمان اصلاح‌شده تکمیل پروژه"
+    ]
+  },
+  {
+    "id": "v296",
+    "month": 11,
+    "lesson": 43,
+    "session": 1,
+    "topic": "Claims, EOT & Delay Analysis",
+    "term": "Notice of Claim (Clause 20.1)",
+    "pronunciation": "NOH-tis ov klaym",
+    "persian": "اخطار رسمی ادعا (مهلت ۲۸ روزه فیدیک)",
+    "collocations": [
+      "28-day time-bar",
+      "condition precedent",
+      "detailed particulars"
+    ],
+    "example": "Under FIDIC Clause 20.1, failure to give Notice of Claim within 28 days can time-bar entitlement.",
+    "collocationPersian": [
+      "مهلت قانونی ۲۸ روزه اعلام ادعا",
+      "شرط پیش‌نیاز بررسی ادعا",
+      "جزئیات مستند ادعا"
+    ]
+  },
+  {
+    "id": "v297",
+    "month": 11,
+    "lesson": 43,
+    "session": 2,
+    "topic": "Claims, EOT & Delay Analysis",
+    "term": "Concurrent Delay",
+    "pronunciation": "kon-KUR-unt di-LAY",
+    "persian": "تاخیر هم‌زمان کارفرما و پیمانکار",
+    "collocations": [
+      "time without money",
+      "overlapping critical delays",
+      "forensic schedule analysis"
+    ],
+    "example": "Where Contractor manpower shortage runs concurrently with an Employer delay, prolongation cost is disallowed.",
+    "collocationPersian": [
+      "تمدید زمان بدون پرداخت خسارت مالی",
+      "همپوشانی تاخیرات بحرانی",
+      "تحلیل تخصصی تاخیرات زمان‌بندی"
+    ]
+  },
+  {
+    "id": "v298",
+    "month": 11,
+    "lesson": 43,
+    "session": 2,
+    "topic": "Claims, EOT & Delay Analysis",
+    "term": "Prolongation Cost",
+    "pronunciation": "proh-long-GAY-shun kost",
+    "persian": "هزینه بالاسری و تجهیز کارگاه ناشی از تمدید مدت",
+    "collocations": [
+      "site preliminaries",
+      "audited actual cost",
+      "head-office overhead"
+    ],
+    "example": "Substantiate prolongation cost strictly with audited actual site overheads, not percentage formulas.",
+    "collocationPersian": [
+      "هزینه‌های بالاسری و تجهیز کارگاه",
+      "هزینه‌های واقعی حسابرسی‌شده",
+      "بالاسری دفتر مرکزی پیمانکار"
+    ]
+  },
+  {
+    "id": "v299",
+    "month": 11,
+    "lesson": 43,
+    "session": 3,
+    "topic": "Claims, EOT & Delay Analysis",
+    "term": "Delay Damages (Liquidated Damages)",
+    "pronunciation": "LIK-wi-day-tid DAM-i-jiz",
+    "persian": "خسارت تاخیر روزانه قراردادی (جریمه تاخیر)",
+    "collocations": [
+      "capped at 10% Contract Price",
+      "culpable Contractor delay",
+      "deduct from IPC"
+    ],
+    "example": "If culpable delay pushes past the Time for Completion, Delay Damages apply per the Contract Data.",
+    "collocationPersian": [
+      "سقف ۱۰ درصد مبلغ کل پیمان",
+      "تاخیر غیرمجاز منتسب به پیمانکار",
+      "کسر جریمه از صورت‌وضعیت (IPC)"
+    ]
+  },
+  {
+    "id": "v300",
+    "month": 11,
+    "lesson": 43,
+    "session": 3,
+    "topic": "Claims, EOT & Delay Analysis",
+    "term": "Engineer's Determination (Clause 3.5)",
+    "pronunciation": "di-ter-mi-NAY-shun",
+    "persian": "تصمیم‌گیری منصفانه مهندس مشاور (بند ۳.۵)",
+    "collocations": [
+      "consult both parties",
+      "fair determination",
+      "binding unless revised"
+    ],
+    "example": "Before issuing a Clause 3.5 Determination, consult both Employer and Contractor to seek agreement.",
+    "collocationPersian": [
+      "مشورت با هر دو طرف قرارداد",
+      "تصمیم‌گیری منصفانه مهندس مشاور",
+      "لازم‌الاجرا مگر با بازنگری رسمی"
+    ]
+  },
+  {
+    "id": "v301",
+    "month": 11,
+    "lesson": 43,
+    "session": 3,
+    "topic": "Claims, EOT & Delay Analysis",
+    "term": "Force Majeure / Exceptional Event",
+    "pronunciation": "fors ma-ZHER",
+    "persian": "قوه قهریه / حوادث غیرمترقبه",
+    "collocations": [
+      "beyond party's control",
+      "notice within 14 days",
+      "excusable non-compensable"
+    ],
+    "example": "Exceptionally adverse storm flooding may qualify as a Force Majeure event for time relief only.",
+    "collocationPersian": [
+      "خارج از کنترل طرفین (فورس ماژور)",
+      "اخطار کتبی ظرف ۱۴ روز",
+      "تاخیر مجاز بدون جبران مالی"
+    ]
+  },
+  {
+    "id": "v302",
+    "month": 11,
+    "lesson": 44,
+    "session": 1,
+    "topic": "Bonds, Insurance & Subcontractors",
+    "term": "Performance Security / Bond",
+    "pronunciation": "per-FOR-muns si-KYOO-ri-tee",
+    "persian": "ضمانت‌نامه حسن انجام تعهدات",
+    "collocations": [
+      "unconditional bank guarantee",
+      "valid until Performance Certificate",
+      "extend expiry date"
+    ],
+    "example": "Verify the Performance Bond expiry date is extended whenever an Extension of Time is granted.",
+    "collocationPersian": [
+      "ضمانت‌نامه بانکی بی‌قیدوشرط",
+      "معتبر تا صدور گواهی پایان دوره تضمین",
+      "تمدید تاریخ اعتبار ضمانت‌نامه"
+    ]
+  },
+  {
+    "id": "v303",
+    "month": 11,
+    "lesson": 44,
+    "session": 1,
+    "topic": "Bonds, Insurance & Subcontractors",
+    "term": "CAR Insurance (Contractors' All Risks)",
+    "pronunciation": "see-ay-ar in-SHOR-uns",
+    "persian": "بیمه تمام‌خطر پیمانکاران",
+    "collocations": [
+      "third-party liability",
+      "joint insured names",
+      "valid policy endorsement"
+    ],
+    "example": "Check that CAR and Third-Party Liability insurance policies remain active before certifying IPCs.",
+    "collocationPersian": [
+      "بیمه مسئولیت مدنی شخص ثالث",
+      "درج نام مشترک کارفرما و پیمانکار",
+      "الحاقیه معتبر بیمه‌نامه"
+    ]
+  },
+  {
+    "id": "v304",
+    "month": 11,
+    "lesson": 44,
+    "session": 2,
+    "topic": "Bonds, Insurance & Subcontractors",
+    "term": "Domestic vs. Nominated Subcontractor",
+    "pronunciation": "sub-kon-TRAK-ter",
+    "persian": "پیمانکار جزء عادی در برابر پیمانکار جزء معرفی‌شده",
+    "collocations": [
+      "prior written consent",
+      "prequalification dossier",
+      "main Contractor liability"
+    ],
+    "example": "No subcontractor may mobilize on site without the Engineer's prior written consent.",
+    "collocationPersian": [
+      "موافقت کتبی قبلی مشاور و کارفرما",
+      "پرونده ارزیابی صلاحیت پیمانکار جزء",
+      "حفظ مسئولیت پیمانکار اصلی"
+    ]
+  },
+  {
+    "id": "v305",
+    "month": 11,
+    "lesson": 44,
+    "session": 2,
+    "topic": "Bonds, Insurance & Subcontractors",
+    "term": "Collateral Warranty",
+    "pronunciation": "ko-LAT-er-ul WOR-un-tee",
+    "persian": "ضمانت‌نامه مستقیم تولیدکننده/پیمانکار جزء به کارفرما",
+    "collocations": [
+      "10-year waterproofing warranty",
+      "direct Employer recourse",
+      "handover requirement"
+    ],
+    "example": "Collect the 10-year manufacturer and applicator waterproofing warranty prior to Taking-Over.",
+    "collocationPersian": [
+      "ضمانت‌نامه ۱۰ ساله آب‌بندی",
+      "حق رجوع مستقیم کارفرما",
+      "الزام زمان تحویل پروژه"
+    ]
+  },
+  {
+    "id": "v306",
+    "month": 11,
+    "lesson": 44,
+    "session": 3,
+    "topic": "Bonds, Insurance & Subcontractors",
+    "term": "Back-Charge / Contra Charge",
+    "pronunciation": "bak-charj / KON-truh charj",
+    "persian": "کسر هزینه خسارت یا کار جایگزین از حساب پیمانکار",
+    "collocations": [
+      "remedial work by others",
+      "formal notice before back-charge",
+      "cost substantiation"
+    ],
+    "example": "Notify the Contractor formally if failure to repair damaged kerbs requires a back-charge.",
+    "collocationPersian": [
+      "اجرای کار اصلاحی توسط پیمانکار دیگر",
+      "اخطار رسمی پیش از کسر هزینه",
+      "مستندسازی کامل هزینه‌ها"
+    ]
+  },
+  {
+    "id": "v307",
+    "month": 11,
+    "lesson": 44,
+    "session": 3,
+    "topic": "Bonds, Insurance & Subcontractors",
+    "term": "Cash Flow Forecast",
+    "pronunciation": "kash floh FOR-kast",
+    "persian": "پیش‌بینی جریان نقدی پروژه",
+    "collocations": [
+      "quarterly budget projection",
+      "align with updated schedule",
+      "Employer finance planning"
+    ],
+    "example": "Update the quarterly Cash Flow Forecast alongside every revised work schedule.",
+    "collocationPersian": [
+      "پیش‌بینی بودجه فصلی پروژه",
+      "هماهنگی با برنامه زمان‌بندی به‌روز",
+      "برنامه‌ریزی مالی کارفرما"
+    ]
+  },
+  {
+    "id": "v308",
+    "month": 11,
+    "lesson": 44,
+    "session": 3,
+    "topic": "Bonds, Insurance & Subcontractors",
+    "term": "Final Account Statement",
+    "pronunciation": "FAY-nul uh-KOWNT",
+    "persian": "صورت‌وضعیت قطعی پیمان",
+    "collocations": [
+      "Statement at Completion",
+      "written discharge",
+      "final reconciliation"
+    ],
+    "example": "Review the Contractor's Draft Final Statement carefully against all closed VOs and remaining snags.",
+    "collocationPersian": [
+      "صورت‌حساب زمان تکمیل کار",
+      "مفاصاحساب و تسویه کتبی",
+      "تطبیق و تسویه نهایی حساب‌ها"
+    ]
+  },
+  {
+    "id": "v309",
+    "month": 12,
+    "lesson": 45,
+    "session": 1,
+    "topic": "Formal Site Correspondence & Notices",
+    "term": "Site Instruction (SI)",
+    "pronunciation": "sayt in-STRUK-shun",
+    "persian": "دستور کار رسمی کارگاهی (SI)",
+    "collocations": [
+      "issue written SI",
+      "under Sub-Clause 3.3",
+      "no cost/time impact"
+    ],
+    "example": "Confirm all verbal field directives through a numbered written Site Instruction within 24 hours.",
+    "collocationPersian": [
+      "صدور دستور کار کتبی (SI)",
+      "به استناد بند ۳.۳ قرارداد",
+      "بدون اثر مالی یا زمانی"
+    ]
+  },
+  {
+    "id": "v310",
+    "month": 12,
+    "lesson": 45,
+    "session": 1,
+    "topic": "Formal Site Correspondence & Notices",
+    "term": "Notice to Correct (Clause 15.1)",
+    "pronunciation": "NOH-tis too ko-REKT",
+    "persian": "اخطار رسمی اصلاح تخلف قراردادی (بند ۱۵.۱)",
+    "collocations": [
+      "specified reasonable time",
+      "persistent failure",
+      "precursor to termination"
+    ],
+    "example": "Where persistent non-compliance continues after repeated NCRs, advise the Engineer on a Clause 15.1 Notice.",
+    "collocationPersian": [
+      "مهلت معقول مشخص‌شده",
+      "قصور مستمر در انجام تعهدات",
+      "مقدمه فسخ قرارداد"
+    ]
+  },
+  {
+    "id": "v311",
+    "month": 12,
+    "lesson": 45,
+    "session": 2,
+    "topic": "Formal Site Correspondence & Notices",
+    "term": "Reservation of Rights",
+    "pronunciation": "rez-er-VAY-shun ov rayts",
+    "persian": "حفظ کلیه حقوق و اختیارات قراردادی کارفرما",
+    "collocations": [
+      "shall not be construed as a waiver",
+      "expressly reserve all rights",
+      "standard closing clause"
+    ],
+    "example": "End critical delay and defect letters with an explicit Reservation of Rights clause.",
+    "collocationPersian": [
+      "به منزله چشم‌پوشی از حقوق تلقی نمی‌شود",
+      "حفظ صریح کلیه حقوق قراردادی",
+      "بند استاندارد پایانی نامه‌ها"
+    ]
+  },
+  {
+    "id": "v312",
+    "month": 12,
+    "lesson": 45,
+    "session": 2,
+    "topic": "Formal Site Correspondence & Notices",
+    "term": "Notice of Dissatisfaction (NOD)",
+    "pronunciation": "dis-sat-is-FAK-shun",
+    "persian": "اخطار عدم رضایت نسبت به تصمیم مهندس یا هیئت حل اختلاف",
+    "collocations": [
+      "issue within 28 days",
+      "preserve arbitration right",
+      "formal contractual notice"
+    ],
+    "example": "Note the strict contractual window for issuing a Notice of Dissatisfaction under FIDIC.",
+    "collocationPersian": [
+      "صدور اخطار عدم رضایت ظرف ۲۸ روز",
+      "حفظ حق ارجاع به داوری",
+      "اعلامیه رسمی قراردادی"
+    ]
+  },
+  {
+    "id": "v313",
+    "month": 12,
+    "lesson": 45,
+    "session": 3,
+    "topic": "Formal Site Correspondence & Notices",
+    "term": "Hereby / Pursuant To / Notwithstanding",
+    "pronunciation": "heer-BAY / per-SOO-unt too",
+    "persian": "بدین‌وسیله / به موجب بند... / علی‌رغم... (واژگان نامه‌نگاری رسمی)",
+    "collocations": [
+      "pursuant to Sub-Clause 7.5",
+      "you are hereby instructed",
+      "notwithstanding the above"
+    ],
+    "example": "Pursuant to Sub-Clause 7.5, you are hereby notified that the defective concrete wall is rejected.",
+    "collocationPersian": [
+      "به استناد بند ۷.۵ قرارداد",
+      "بدین‌وسیله به شما ابلاغ می‌گردد",
+      "علی‌رغم موارد فوق"
+    ]
+  },
+  {
+    "id": "v314",
+    "month": 12,
+    "lesson": 45,
+    "session": 3,
+    "topic": "Formal Site Correspondence & Notices",
+    "term": "Dispute Avoidance Board (DAB / DAAB)",
+    "pronunciation": "dee-ay-ay-bee",
+    "persian": "هیئت پیشگیری و حل اختلاف پیمان",
+    "collocations": [
+      "standing dispute board",
+      "informal advisory opinion",
+      "avoid costly arbitration"
+    ],
+    "example": "Keep site records spotless and balanced so any DAAB visit sees objective, fair engineering supervision.",
+    "collocationPersian": [
+      "هیئت دائمی حل اختلاف (DAB)",
+      "نظر مشورتی غیررسمی",
+      "پرهیز از داوری پرهزینه"
+    ]
+  },
+  {
+    "id": "v315",
+    "month": 12,
+    "lesson": 45,
+    "session": 3,
+    "topic": "Formal Site Correspondence & Notices",
+    "term": "Suspension of Works (Clause 8.8)",
+    "pronunciation": "sus-PEN-shun ov werks",
+    "persian": "تعلیق رسمی عملیات اجرایی",
+    "collocations": [
+      "safety-driven suspension",
+      "protect suspended works",
+      "written resumption notice"
+    ],
+    "example": "Differentiate clearly between an Employer-risk suspension and a stop-work caused by Contractor default.",
+    "collocationPersian": [
+      "تعلیق کار به دلیل مسائل ایمنی",
+      "محافظت از کارهای متوقف‌شده",
+      "ابلاغیه کتبی شروع مجدد کار"
+    ]
+  },
+  {
+    "id": "v316",
+    "month": 12,
+    "lesson": 46,
+    "session": 1,
+    "topic": "Testing on Completion & Commissioning",
+    "term": "Tests on Completion",
+    "pronunciation": "tests on kom-PLEE-shun",
+    "persian": "آزمایش‌های پیش از تحویل موقت",
+    "collocations": [
+      "21-day advance notice",
+      "pre-commissioning & commissioning",
+      "pass criteria"
+    ],
+    "example": "Review the Contractor's Testing and Commissioning Program at least 42 days before Tests on Completion.",
+    "collocationPersian": [
+      "اطلاع‌رسانی ۲۱ روز پیش از آزمایش",
+      "پیش‌راه‌اندازی و راه‌اندازی",
+      "معیارهای قبولی آزمایش"
+    ]
+  },
+  {
+    "id": "v317",
+    "month": 12,
+    "lesson": 46,
+    "session": 1,
+    "topic": "Testing on Completion & Commissioning",
+    "term": "Integrated Systems Test (IST)",
+    "pronunciation": "IN-ti-gray-tid SIS-temz test",
+    "persian": "آزمایش یکپارچه کل سیستم‌ها (برق اضطراری، حریق، تهویه)",
+    "collocations": [
+      "cause-and-effect matrix",
+      "black-building power fail test",
+      "civil defense approval"
+    ],
+    "example": "Witness the full Cause-and-Effect Integrated Systems Test simulating fire alarm and power failure.",
+    "collocationPersian": [
+      "ماتریس علت و معلول سیستم حریق",
+      "تست قطع کامل برق ساختمان",
+      "تاییدیه سازمان آتش‌نشانی"
+    ]
+  },
+  {
+    "id": "v318",
+    "month": 12,
+    "lesson": 46,
+    "session": 2,
+    "topic": "Testing on Completion & Commissioning",
+    "term": "Testing, Adjusting & Balancing (TAB)",
+    "pronunciation": "tes-ting, uh-JUS-ting, BAL-un-sing",
+    "persian": "تنظیم و بالانس نهایی سیستم‌های تهویه و آب",
+    "collocations": [
+      "independent TAB specialist",
+      "airflow & hydronic balance",
+      "signed TAB report"
+    ],
+    "example": "Verify airflow rates at every diffuser against design values in the independent TAB report.",
+    "collocationPersian": [
+      "متخصص مستقل تست و بالانس (TAB)",
+      "توازن جریان هوا و آب سیستم تهویه",
+      "گزارش امضاشده TAB"
+    ]
+  },
+  {
+    "id": "v319",
+    "month": 12,
+    "lesson": 46,
+    "session": 2,
+    "topic": "Testing on Completion & Commissioning",
+    "term": "Load Bank & Functional Test",
+    "pronunciation": "lohd bangk / FUNK-shun-ul",
+    "persian": "تست بار کامل ژنراتور و عملکرد تجهیزات",
+    "collocations": [
+      "100% rated load for 4 hours",
+      "step-load response",
+      "thermal imaging scan"
+    ],
+    "example": "Run the standby diesel generator at 100% resistive load bank capacity for four continuous hours.",
+    "collocationPersian": [
+      "۱۰۰ درصد بار نامی به مدت ۴ ساعت",
+      "پاسخ دیزل به بارگذاری پله‌ای",
+      "اسکن حرارتی ترموویژن تابلوها"
+    ]
+  },
+  {
+    "id": "v320",
+    "month": 12,
+    "lesson": 46,
+    "session": 3,
+    "topic": "Testing on Completion & Commissioning",
+    "term": "Authority / Municipality NOC",
+    "pronunciation": "en-oh-see",
+    "persian": "عدم خلافی و تاییدیه نهایی شهرداری و سازمان‌ها (NOC)",
+    "collocations": [
+      "civil defense certificate",
+      "utility connection clearance",
+      "building completion certificate"
+    ],
+    "example": "Ensure Civil Defense and Municipality final completion NOCs are secured prior to handover.",
+    "collocationPersian": [
+      "گواهی تایید ایمنی آتش‌نشانی",
+      "تاییدیه اتصال انشعابات شهری",
+      "گواهی پایان کار ساختمان"
+    ]
+  },
+  {
+    "id": "v321",
+    "month": 12,
+    "lesson": 46,
+    "session": 3,
+    "topic": "Testing on Completion & Commissioning",
+    "term": "Operator Training & Handover Demo",
+    "pronunciation": "OP-er-ay-ter TRAY-ning",
+    "persian": "آموزش تیم بهره‌برداری کارفرما",
+    "collocations": [
+      "hands-on facility training",
+      "signed attendance log",
+      "video recording"
+    ],
+    "example": "Schedule hands-on training for the Employer's maintenance staff before issuing the Taking-Over Certificate.",
+    "collocationPersian": [
+      "آموزش عملی تیم بهره‌برداری",
+      "لیست امضاشده حضور در آموزش",
+      "ضبط ویدیویی جلسات آموزشی"
+    ]
+  },
+  {
+    "id": "v322",
+    "month": 12,
+    "lesson": 46,
+    "session": 3,
+    "topic": "Testing on Completion & Commissioning",
+    "term": "Spare Parts & Special Tools",
+    "pronunciation": "spair parts",
+    "persian": "قطعات یدکی و ابزارآلات تخصصی تحویلی",
+    "collocations": [
+      "2-year operational spares",
+      "inventory sign-off",
+      "labeled storage crates"
+    ],
+    "example": "Inspect and count all contractual spare parts against the BOQ schedule before signing the handover list.",
+    "collocationPersian": [
+      "قطعات یدکی بهره‌برداری ۲ ساله",
+      "صورتجلسه تحویل موجودی انبار",
+      "صندوق‌های برچسب‌گذاری‌شده قطعات"
+    ]
+  },
+  {
+    "id": "v323",
+    "month": 12,
+    "lesson": 47,
+    "session": 1,
+    "topic": "Snagging, As-Builts & Handover",
+    "term": "Snag List / Punch List",
+    "pronunciation": "snag list / punch list",
+    "persian": "فهرست نواقص پیش از تحویل موقت (پانچ لیست)",
+    "collocations": [
+      "joint snagging walkdown",
+      "Priority A safety snags",
+      "de-snagging verification"
+    ],
+    "example": "Categorize snag list items into Priority A (must close before TOC) and minor cosmetic Priority B snags.",
+    "collocationPersian": [
+      "بازدید مشترک رفع نواقص (اسنگ)",
+      "نواقص ایمنی با اولویت A",
+      "تایید رفع نواقص ثبت‌شده"
+    ]
+  },
+  {
+    "id": "v324",
+    "month": 12,
+    "lesson": 47,
+    "session": 1,
+    "topic": "Snagging, As-Builts & Handover",
+    "term": "As-Built Drawings",
+    "pronunciation": "az-BILT DRAW-ingz",
+    "persian": "نقشه‌های چون‌ساخت (ازبیلت)",
+    "collocations": [
+      "red-line markups",
+      "CAD & PDF handover",
+      "verified underground levels"
+    ],
+    "example": "Cross-check As-Built Drawings against red-line site markups so buried utilities are accurately recorded.",
+    "collocationPersian": [
+      "اصلاحات قرمزرنگ روی نقشه‌ها",
+      "تحویل فایل‌های CAD و PDF",
+      "ترازهای تاییدشده تاسیسات زیرزمینی"
+    ]
+  },
+  {
+    "id": "v325",
+    "month": 12,
+    "lesson": 47,
+    "session": 2,
+    "topic": "Snagging, As-Builts & Handover",
+    "term": "O&M Manuals (Operation & Maintenance)",
+    "pronunciation": "oh-and-em MAN-yoo-ulz",
+    "persian": "دفترچه‌های بهره‌برداری و نگهداری (O&M)",
+    "collocations": [
+      "preventive maintenance schedule",
+      "equipment datasheets",
+      "indexed digital binder"
+    ],
+    "example": "Taking-Over cannot be certified until complete, approved Operation & Maintenance Manuals are delivered.",
+    "collocationPersian": [
+      "برنامه نگهداری پیشگیرانه تجهیزات",
+      "برگه مشخصات فنی دستگاه‌ها",
+      "پوشه دیجیتال فهرست‌بندی‌شده"
+    ]
+  },
+  {
+    "id": "v326",
+    "month": 12,
+    "lesson": 47,
+    "session": 2,
+    "topic": "Snagging, As-Builts & Handover",
+    "term": "Taking-Over Certificate (TOC)",
+    "pronunciation": "TAY-king OH-ver ser-TIF-i-kit",
+    "persian": "گواهی تحویل موقت پروژه (TOC)",
+    "collocations": [
+      "substantial completion",
+      "transfer of site custody",
+      "commencement of DLP"
+    ],
+    "example": "Issuing the Taking-Over Certificate transfers care of the Works to the Employer and starts the DLP.",
+    "collocationPersian": [
+      "تکمیل اساسی و قابل بهره‌برداری",
+      "انتقال مسئولیت نگهداری کارگاه",
+      "شروع دوره تضمین و رفع نقص (DLP)"
+    ]
+  },
+  {
+    "id": "v327",
+    "month": 12,
+    "lesson": 47,
+    "session": 3,
+    "topic": "Snagging, As-Builts & Handover",
+    "term": "Substantial Completion",
+    "pronunciation": "sub-STAN-shul kom-PLEE-shun",
+    "persian": "تکمیل اساسی و قابل بهره‌برداری پروژه",
+    "collocations": [
+      "fit for intended purpose",
+      "minor outstanding work",
+      "no life-safety snags"
+    ],
+    "example": "Substantial Completion means the facility can be used safely for its intended purpose with only minor snags.",
+    "collocationPersian": [
+      "مناسب برای هدف بهره‌برداری",
+      "کارهای جزئی باقیمانده",
+      "بدون نقص ایمنی و جانی"
+    ]
+  },
+  {
+    "id": "v328",
+    "month": 12,
+    "lesson": 47,
+    "session": 3,
+    "topic": "Snagging, As-Builts & Handover",
+    "term": "Site Demobilization & Reinstatement",
+    "pronunciation": "dee-moh-bi-li-ZAY-shun",
+    "persian": "برچیدن کارگاه و اعاده زمین به وضعیت اولیه",
+    "collocations": [
+      "clear temporary cabins",
+      "reinstate access roads",
+      "environmental clearance"
+    ],
+    "example": "Require full removal of temporary offices, rubble, and reinstatement of laydown areas before closeout.",
+    "collocationPersian": [
+      "جمع‌آوری کانکس‌های موقت کارگاهی",
+      "بازسازی جاده‌های دسترسی",
+      "تاییدیه پاکسازی زیست‌محیطی"
+    ]
+  },
+  {
+    "id": "v329",
+    "month": 12,
+    "lesson": 47,
+    "session": 3,
+    "topic": "Snagging, As-Builts & Handover",
+    "term": "Key Handover & Asset Register",
+    "pronunciation": "AS-et REJ-is-ter",
+    "persian": "تحویل کلیدها و فهرست کدگذاری اموال و تجهیزات",
+    "collocations": [
+      "tagged master keys",
+      "barcode asset list",
+      "FM handover"
+    ],
+    "example": "Complete the tagged master key register and equipment Asset Register for the Facility Management team.",
+    "collocationPersian": [
+      "کلیدهای اصلی با برچسب شماره",
+      "فهرست اموال دارای بارکد",
+      "تحویل به تیم مدیریت ساختمان (FM)"
+    ]
+  },
+  {
+    "id": "v330",
+    "month": 12,
+    "lesson": 48,
+    "session": 1,
+    "topic": "Defects Liability Period (DLP) & Closeout",
+    "term": "Defects Liability Period (DLP)",
+    "pronunciation": "DEE-fekts lay-uh-BIL-i-tee",
+    "persian": "دوره تضمین و رفع نواقص (DLP)",
+    "collocations": [
+      "365-day DLP",
+      "notify latent defects",
+      "extend DLP for major repair"
+    ],
+    "example": "During the 12-month Defects Liability Period, the Contractor must rectify any defect promptly at its cost.",
+    "collocationPersian": [
+      "دوره تضمین ۳۶۵ روزه (DLP)",
+      "اعلام نواقص پنهان",
+      "تمدید دوره تضمین پس از تعمیرات عمده"
+    ]
+  },
+  {
+    "id": "v331",
+    "month": 12,
+    "lesson": 48,
+    "session": 1,
+    "topic": "Defects Liability Period (DLP) & Closeout",
+    "term": "Latent Defect",
+    "pronunciation": "LAY-tunt DEE-fekt",
+    "persian": "عیب پنهان سازه‌ای یا تاسیساتی",
+    "collocations": [
+      "hidden defect after handover",
+      "structural decennial liability",
+      "rectification notice"
+    ],
+    "example": "Water seepage appearing in the basement during winter rains is a classic latent defect under DLP.",
+    "collocationPersian": [
+      "نقص پنهان پس از تحویل موقت",
+      "مسئولیت ۱۰ ساله سازه‌ای",
+      "اخطار کتبی رفع نقص"
+    ]
+  },
+  {
+    "id": "v332",
+    "month": 12,
+    "lesson": 48,
+    "session": 2,
+    "topic": "Defects Liability Period (DLP) & Closeout",
+    "term": "Performance Certificate (FAC)",
+    "pronunciation": "per-FOR-muns ser-TIF-i-kit",
+    "persian": "گواهی تحویل قطعی پروژه (پایان DLP)",
+    "collocations": [
+      "fulfillment of all obligations",
+      "release final retention",
+      "return performance bond"
+    ],
+    "example": "Issue the Performance Certificate once all DLP snags are closed and final tests are verified.",
+    "collocationPersian": [
+      "انجام کامل کلیه تعهدات قراردادی",
+      "آزادسازی باقی‌مانده حسن انجام کار",
+      "استرداد ضمانت‌نامه انجام تعهدات"
+    ]
+  },
+  {
+    "id": "v333",
+    "month": 12,
+    "lesson": 48,
+    "session": 2,
+    "topic": "Defects Liability Period (DLP) & Closeout",
+    "term": "Final Payment Certificate (FPC)",
+    "pronunciation": "FAY-nul PAY-ment ser-TIF-i-kit",
+    "persian": "گواهی پرداخت نهایی و تسویه‌حساب قطعی",
+    "collocations": [
+      "accompanied by written discharge",
+      "release remaining 5% retention",
+      "close project accounts"
+    ],
+    "example": "Certify the Final Payment Certificate once the agreed Final Account and signed Discharge are received.",
+    "collocationPersian": [
+      "همراه با برگ تسویه‌حساب کتبی",
+      "آزادسازی ۵ درصد دوم سپرده",
+      "بستن نهایی حساب‌های پروژه"
+    ]
+  },
+  {
+    "id": "v334",
+    "month": 12,
+    "lesson": 48,
+    "session": 3,
+    "topic": "Defects Liability Period (DLP) & Closeout",
+    "term": "Written Discharge",
+    "pronunciation": "RIT-un DIS-charj",
+    "persian": "مفاصاحساب و اقرارنامه عدم ادعای بعدی پیمانکار",
+    "collocations": [
+      "full and final settlement",
+      "effective upon payment",
+      "Clause 14.12"
+    ],
+    "example": "The Contractor's Written Discharge confirms the Final Statement settles all claims under the Contract.",
+    "collocationPersian": [
+      "تسویه کامل و قطعی قرارداد",
+      "معتبر پس از دریافت وجه نهایی",
+      "ماده ۱۴.۱۲ قرارداد فیدیک"
+    ]
+  },
+  {
+    "id": "v335",
+    "month": 12,
+    "lesson": 48,
+    "session": 3,
+    "topic": "Defects Liability Period (DLP) & Closeout",
+    "term": "Lessons Learned Closeout Report",
+    "pronunciation": "LES-unz lernd",
+    "persian": "گزارش درس‌آموخته‌های پایانی پروژه",
+    "collocations": [
+      "archiving project records",
+      "quality & schedule takeaways",
+      "consultant closeout"
+    ],
+    "example": "Compile a concise Lessons Learned Closeout Report archiving all final certificates, NCRs, and VOs.",
+    "collocationPersian": [
+      "بایگانی کامل سوابق پروژه",
+      "درس‌آموخته‌های کیفیت و زمان‌بندی",
+      "گزارش اختتامیه مهندس مشاور"
+    ]
+  },
+  {
+    "id": "v336",
+    "month": 12,
+    "lesson": 48,
+    "session": 3,
+    "topic": "Defects Liability Period (DLP) & Closeout",
+    "term": "Resident Engineer Sign-Off Authority",
+    "pronunciation": "REZ-i-dunt en-ji-NEER",
+    "persian": "حدود اختیارات تفویضی مهندس مقیم",
+    "collocations": [
+      "delegation of authority letter",
+      "impartial contract administration",
+      "professional ethics"
+    ],
+    "example": "Always know the exact limits of your Delegation of Authority letter from the Engineer and Employer.",
+    "collocationPersian": [
+      "نامه تفویض اختیارات مهندس مشاور",
+      "اداره بی‌طرفانه قرارداد",
+      "اصول اخلاق حرفه‌ای مهندسی"
+    ]
+  }
+]

@@ -1,0 +1,1766 @@
+[
+  {
+    "id": "v001",
+    "month": 1,
+    "lesson": 1,
+    "session": 1,
+    "topic": "Mobilization & Site Setup",
+    "term": "Site Mobilization",
+    "pronunciation": "sayt moh-bi-li-ZAY-shun",
+    "persian": "تجهیز کارگاه",
+    "collocations": [
+      "mobilization period",
+      "mobilization advance",
+      "complete site mobilization"
+    ],
+    "example": "The Contractor must complete site mobilization within 28 days of the Commencement Date.",
+    "collocationPersian": [
+      "دوره تجهیز کارگاه",
+      "پیش‌پرداخت تجهیز کارگاه",
+      "تکمیل تجهیز کارگاه"
+    ]
+  },
+  {
+    "id": "v002",
+    "month": 1,
+    "lesson": 1,
+    "session": 1,
+    "topic": "Mobilization & Site Setup",
+    "term": "Site Handover",
+    "pronunciation": "sayt HAND-oh-ver",
+    "persian": "تحویل زمین کارگاه",
+    "collocations": [
+      "site handover protocol",
+      "partial site handover",
+      "handover certificate"
+    ],
+    "example": "We signed the site handover minutes with the Employer and Contractor this morning.",
+    "collocationPersian": [
+      "صورتجلسه تحویل زمین کارگاه",
+      "تحویل جزئی زمین کارگاه",
+      "گواهی تحویل کارگاه"
+    ]
+  },
+  {
+    "id": "v003",
+    "month": 1,
+    "lesson": 1,
+    "session": 1,
+    "topic": "Mobilization & Site Setup",
+    "term": "Hoarding & Fencing",
+    "pronunciation": "HOR-ding / FEN-sing",
+    "persian": "حصارکشی و فنس کارگاه",
+    "collocations": [
+      "perimeter hoarding",
+      "site security fencing",
+      "warning signage"
+    ],
+    "example": "Install rigid perimeter hoarding and controlled access gates before starting excavation.",
+    "collocationPersian": [
+      "حصارکشی پیرامونی کارگاه",
+      "فنس امنیتی کارگاه",
+      "تابلوهای هشدار ایمنی"
+    ]
+  },
+  {
+    "id": "v004",
+    "month": 1,
+    "lesson": 1,
+    "session": 2,
+    "topic": "Mobilization & Site Setup",
+    "term": "Temporary Facilities",
+    "pronunciation": "TEM-po-rer-ee fa-SIL-i-teez",
+    "persian": "تأسیسات موقت کارگاهی",
+    "collocations": [
+      "site offices",
+      "laydown yard",
+      "temporary power supply"
+    ],
+    "example": "The Consultant's site office and laboratory are part of the Contractor's temporary facilities.",
+    "collocationPersian": [
+      "دفاتر کارگاهی",
+      "محوطه دپوی مصالح",
+      "برق موقت کارگاه"
+    ]
+  },
+  {
+    "id": "v005",
+    "month": 1,
+    "lesson": 1,
+    "session": 2,
+    "topic": "Mobilization & Site Setup",
+    "term": "Laydown Area",
+    "pronunciation": "LAY-down AIR-ee-uh",
+    "persian": "محوطه دپو و انبار مصالح",
+    "collocations": [
+      "rebar laydown yard",
+      "material storage area",
+      "access haul road"
+    ],
+    "example": "Keep the rebar laydown area elevated on timber sleepers away from surface runoff.",
+    "collocationPersian": [
+      "محوطه انبار میلگرد",
+      "فضای نگهداری مصالح",
+      "جاده دسترسی حمل مصالح"
+    ]
+  },
+  {
+    "id": "v006",
+    "month": 1,
+    "lesson": 1,
+    "session": 3,
+    "topic": "Mobilization & Site Setup",
+    "term": "Commencement Date",
+    "pronunciation": "ko-MENS-ment dayt",
+    "persian": "تاریخ شروع پیمان",
+    "collocations": [
+      "notice to proceed",
+      "time for completion",
+      "from the Commencement Date"
+    ],
+    "example": "Time for Completion is calculated strictly from the official Commencement Date.",
+    "collocationPersian": [
+      "دستور شروع کار (NTP)",
+      "مدت زمان اجرای پیمان",
+      "از تاریخ شروع پیمان"
+    ]
+  },
+  {
+    "id": "v007",
+    "month": 1,
+    "lesson": 1,
+    "session": 3,
+    "topic": "Mobilization & Site Setup",
+    "term": "Haul Road",
+    "pronunciation": "hawl rohd",
+    "persian": "جاده دسترسی و حمل‌ونقل کارگاه",
+    "collocations": [
+      "temporary haul road",
+      "dust suppression",
+      "heavy truck access"
+    ],
+    "example": "Grade and water the haul road daily to control dust and maintain safe truck speeds.",
+    "collocationPersian": [
+      "جاده دسترسی موقت کارگاه",
+      "مهار و کنترل گردوغبار",
+      "تردد کامیون‌های سنگین"
+    ]
+  },
+  {
+    "id": "v008",
+    "month": 1,
+    "lesson": 2,
+    "session": 1,
+    "topic": "Surveying & Setting Out",
+    "term": "Setting Out",
+    "pronunciation": "SET-ing owt",
+    "persian": "پیاده‌سازی نقشه روی زمین",
+    "collocations": [
+      "joint setting out",
+      "verify setting-out coordinates",
+      "setting-out inspection"
+    ],
+    "example": "Never start foundation excavation until our surveyor checks and approves the setting out.",
+    "collocationPersian": [
+      "پیاده‌سازی مشترک نقشه",
+      "کنترل مختصات پیاده‌سازی",
+      "بازرسی پیاده‌سازی نقشه"
+    ]
+  },
+  {
+    "id": "v009",
+    "month": 1,
+    "lesson": 2,
+    "session": 1,
+    "topic": "Surveying & Setting Out",
+    "term": "Benchmark (BM)",
+    "pronunciation": "BENCH-mark",
+    "persian": "نقطه بنچ‌مارک (تراز مبنا)",
+    "collocations": [
+      "temporary benchmark (TBM)",
+      "elevations referenced to BM",
+      "protect the benchmark"
+    ],
+    "example": "All bridge pier elevations must be tied back to the approved primary benchmark.",
+    "collocationPersian": [
+      "بنچ‌مارک موقت (TBM)",
+      "ترازهای مبناگرفته از بنچ‌مارک",
+      "حفاظت از نقطه بنچ‌مارک"
+    ]
+  },
+  {
+    "id": "v010",
+    "month": 1,
+    "lesson": 2,
+    "session": 2,
+    "topic": "Surveying & Setting Out",
+    "term": "Chainage / Stationing",
+    "pronunciation": "CHAY-nij / STAY-shun-ing",
+    "persian": "کیلومتراژ مسیر",
+    "collocations": [
+      "at Chainage 1+450",
+      "mark chainage pegs",
+      "along the centerline"
+    ],
+    "example": "Excavation soft spots were logged between Chainage 1+200 and Chainage 1+350.",
+    "collocationPersian": [
+      "در کیلومتراژ ۱+۴۵۰",
+      "علامت‌گذاری میخ‌های کیلومتراژ",
+      "در امتداد خط محور مسیر"
+    ]
+  },
+  {
+    "id": "v011",
+    "month": 1,
+    "lesson": 2,
+    "session": 2,
+    "topic": "Surveying & Setting Out",
+    "term": "Invert Level (IL)",
+    "pronunciation": "IN-vert LEV-ul",
+    "persian": "کد کف لوله یا کانال (تراز اینورت)",
+    "collocations": [
+      "design invert level",
+      "check pipe invert",
+      "fall and gradient"
+    ],
+    "example": "Verify the stormwater culvert invert level before pouring the blinding concrete.",
+    "collocationPersian": [
+      "تراز کف طراحی‌شده (اینورت)",
+      "کنترل تراز کف لوله",
+      "شیب و گرادیان مسیر"
+    ]
+  },
+  {
+    "id": "v012",
+    "month": 1,
+    "lesson": 2,
+    "session": 3,
+    "topic": "Surveying & Setting Out",
+    "term": "Finished Floor Level (FFL)",
+    "pronunciation": "FIN-isht flor LEV-ul",
+    "persian": "تراز کف تمام‌شده",
+    "collocations": [
+      "structural slab level (SSL)",
+      "datum reference",
+      "level tolerance"
+    ],
+    "example": "Confirm the 50 mm screed allowance between Structural Slab Level and Finished Floor Level.",
+    "collocationPersian": [
+      "تراز دال سازه‌ای (SSL)",
+      "تراز مبنای مرجع",
+      "رواداری (تلرانس) تراز"
+    ]
+  },
+  {
+    "id": "v013",
+    "month": 1,
+    "lesson": 2,
+    "session": 3,
+    "topic": "Surveying & Setting Out",
+    "term": "Total Station & Plumbness",
+    "pronunciation": "TOH-tul STAY-shun / PLUM-nes",
+    "persian": "دوربین توتال‌استیشن و شاقولی بودن",
+    "collocations": [
+      "check verticality",
+      "plumb tolerance",
+      "calibrated survey instrument"
+    ],
+    "example": "Check column formwork plumbness with a calibrated total station before pouring.",
+    "collocationPersian": [
+      "کنترل شاقولی بودن",
+      "تلرانس شاقولی",
+      "دوربین نقشه‌برداری کالیبره‌شده"
+    ]
+  },
+  {
+    "id": "v014",
+    "month": 1,
+    "lesson": 2,
+    "session": 3,
+    "topic": "Surveying & Setting Out",
+    "term": "Existing Utilities Scan",
+    "pronunciation": "ig-ZIS-ting yoo-TIL-i-teez",
+    "persian": "شناسایی تاسیسات زیرزمینی موجود",
+    "collocations": [
+      "trial pit",
+      "cable avoidance tool (CAT)",
+      "utility relocation"
+    ],
+    "example": "Excavate hand-dug trial pits to expose existing live cables before machine trenching.",
+    "collocationPersian": [
+      "چاهک آزمایشی دستی",
+      "دستگاه ردیاب کابل زیرزمینی (CAT)",
+      "جابه‌جایی تاسیسات زیرزمینی"
+    ]
+  },
+  {
+    "id": "v015",
+    "month": 1,
+    "lesson": 3,
+    "session": 1,
+    "topic": "Drawings & Technical Submittals",
+    "term": "Issued for Construction (IFC)",
+    "pronunciation": "ISH-ood for kon-STRUK-shun",
+    "persian": "نقشه‌های مصوب اجرا",
+    "collocations": [
+      "latest IFC revision",
+      "superseded drawing",
+      "build strictly to IFC"
+    ],
+    "example": "Remove all superseded Rev 00 sheets from the site shack; only IFC Rev 02 is valid.",
+    "collocationPersian": [
+      "آخرین ویرایش نقشه مصوب اجرا (IFC)",
+      "نقشه منسوخ‌شده (باطل)",
+      "اجرا دقیقاً مطابق نقشه مصوب IFC"
+    ]
+  },
+  {
+    "id": "v016",
+    "month": 1,
+    "lesson": 3,
+    "session": 1,
+    "topic": "Drawings & Technical Submittals",
+    "term": "Shop Drawings",
+    "pronunciation": "shop DRAW-ingz",
+    "persian": "نقشه‌های کارگاهی (شاپ دراوینگ)",
+    "collocations": [
+      "approved shop drawings",
+      "bar bending schedule",
+      "revise and resubmit"
+    ],
+    "example": "Submit rebar shop drawings at least 14 days before steel fabrication begins.",
+    "collocationPersian": [
+      "نقشه‌های کارگاهی تاییدشده",
+      "لیست‌وفر آرماتور (BBS)",
+      "اصلاح و ارسال مجدد"
+    ]
+  },
+  {
+    "id": "v017",
+    "month": 1,
+    "lesson": 3,
+    "session": 2,
+    "topic": "Drawings & Technical Submittals",
+    "term": "Request for Information (RFI)",
+    "pronunciation": "ri-KWEST for in-for-MAY-shun",
+    "persian": "درخواست شفاف‌سازی فنی (RFI)",
+    "collocations": [
+      "raise a technical RFI",
+      "drawing discrepancy",
+      "close out an RFI"
+    ],
+    "example": "Raise a formal RFI whenever you spot a clash between structural and MEP drawings.",
+    "collocationPersian": [
+      "ثبت درخواست شفاف‌سازی فنی (RFI)",
+      "مغایرت نقشه‌ها",
+      "بستن و پاسخ‌گویی به RFI"
+    ]
+  },
+  {
+    "id": "v018",
+    "month": 1,
+    "lesson": 3,
+    "session": 2,
+    "topic": "Drawings & Technical Submittals",
+    "term": "Method Statement (MS)",
+    "pronunciation": "ME-thud STAYT-ment",
+    "persian": "دستورالعمل اجرایی (متد استیتمنت)",
+    "collocations": [
+      "approved method statement",
+      "work sequence",
+      "step-by-step methodology"
+    ],
+    "example": "No structural work may begin without an approved Method Statement on site.",
+    "collocationPersian": [
+      "دستورالعمل اجرایی مصوب",
+      "توالی مراحل اجرا",
+      "روش اجرای گام‌به‌گام"
+    ]
+  },
+  {
+    "id": "v019",
+    "month": 1,
+    "lesson": 3,
+    "session": 3,
+    "topic": "Drawings & Technical Submittals",
+    "term": "Material Submittal",
+    "pronunciation": "ma-TEER-ee-ul sub-MIT-ul",
+    "persian": "سابمیتال مصالح (پیشنهاد تایید مصالح)",
+    "collocations": [
+      "approved vendor list",
+      "technical data sheet",
+      "sample approval"
+    ],
+    "example": "The concrete admixture cannot be used until its Material Submittal receives Code A or B approval.",
+    "collocationPersian": [
+      "فهرست سازندگان و تامین‌کنندگان مجاز (AVL)",
+      "برگه مشخصات فنی محصول (TDS)",
+      "تایید نمونه مصالح"
+    ]
+  },
+  {
+    "id": "v020",
+    "month": 1,
+    "lesson": 3,
+    "session": 3,
+    "topic": "Drawings & Technical Submittals",
+    "term": "Revise and Resubmit (Code C)",
+    "pronunciation": "ri-VAYZ and ree-sub-MIT",
+    "persian": "اصلاح و ارسال مجدد (کد C)",
+    "collocations": [
+      "returned with comments",
+      "address review comments",
+      "resubmittal turnaround"
+    ],
+    "example": "Shop Drawing SD-014 is returned Revise and Resubmit due to incorrect splice lengths.",
+    "collocationPersian": [
+      "برگشت‌داده‌شده با اصلاحات",
+      "برطرف کردن ملاحظات بررسی",
+      "مدت زمان بررسی مجدد مدارک"
+    ]
+  },
+  {
+    "id": "v021",
+    "month": 1,
+    "lesson": 3,
+    "session": 3,
+    "topic": "Drawings & Technical Submittals",
+    "term": "Technical Specification",
+    "pronunciation": "TEK-ni-kul spes-i-fi-KAY-shun",
+    "persian": "مشخصات فنی پیمان",
+    "collocations": [
+      "project specifications",
+      "strict compliance",
+      "in accordance with the spec"
+    ],
+    "example": "Where drawings and specifications conflict, notify the Engineer immediately for clarification.",
+    "collocationPersian": [
+      "مشخصات فنی پروژه",
+      "انطباق کامل و دقیق",
+      "مطابق با مشخصات فنی"
+    ]
+  },
+  {
+    "id": "v022",
+    "month": 1,
+    "lesson": 4,
+    "session": 1,
+    "topic": "Geotechnical & Site Investigation",
+    "term": "Geotechnical Report",
+    "pronunciation": "jee-oh-TEK-ni-kul ri-PORT",
+    "persian": "گزارش ژئوتکنیک و مکانیک خاک",
+    "collocations": [
+      "borehole log",
+      "bearing capacity",
+      "soil strata"
+    ],
+    "example": "Compare the excavated soil stratum against Borehole BH-04 in the Geotechnical Report.",
+    "collocationPersian": [
+      "لاگ گمانه ژئوتکنیک",
+      "ظرفیت باربری خاک",
+      "لایه‌های خاک"
+    ]
+  },
+  {
+    "id": "v023",
+    "month": 1,
+    "lesson": 4,
+    "session": 1,
+    "topic": "Geotechnical & Site Investigation",
+    "term": "Allowable Bearing Capacity",
+    "pronunciation": "uh-LOW-uh-bul BAIR-ing",
+    "persian": "ظرفیت باربری مجاز خاک",
+    "collocations": [
+      "plate load test",
+      "verify bearing stratum",
+      "differential settlement"
+    ],
+    "example": "We need a plate load test to verify the 250 kPa allowable bearing capacity at foundation level.",
+    "collocationPersian": [
+      "آزمایش بارگذاری صفحه (PLT)",
+      "تایید لایه باربر خاک",
+      "نشست نامتقارن"
+    ]
+  },
+  {
+    "id": "v024",
+    "month": 1,
+    "lesson": 4,
+    "session": 2,
+    "topic": "Geotechnical & Site Investigation",
+    "term": "Water Table / Groundwater",
+    "pronunciation": "WAW-ter TAY-bul",
+    "persian": "سطح آب زیرزمینی",
+    "collocations": [
+      "high water table",
+      "perched groundwater",
+      "monitor piezometer"
+    ],
+    "example": "Groundwater appeared 1.2 meters above the anticipated level shown in the borehole log.",
+    "collocationPersian": [
+      "سطح بالای آب زیرزمینی",
+      "آب زیرزمینی معلق",
+      "پایش پیزومتر (چاهک سطح آب)"
+    ]
+  },
+  {
+    "id": "v025",
+    "month": 1,
+    "lesson": 4,
+    "session": 2,
+    "topic": "Geotechnical & Site Investigation",
+    "term": "Trial Pit / Test Pit",
+    "pronunciation": "TRAY-ul pit",
+    "persian": "گمانه دستی / چاهک آزمایشی",
+    "collocations": [
+      "excavate a trial pit",
+      "visual soil inspection",
+      "locate underground services"
+    ],
+    "example": "Dig three trial pits along the retaining wall alignment to check bedrock depth.",
+    "collocationPersian": [
+      "حفر چاهک آزمایشی",
+      "بازرسی چشمی لایه‌های خاک",
+      "شناسایی تاسیسات زیرزمینی"
+    ]
+  },
+  {
+    "id": "v026",
+    "month": 1,
+    "lesson": 4,
+    "session": 3,
+    "topic": "Geotechnical & Site Investigation",
+    "term": "SPT (Standard Penetration Test)",
+    "pronunciation": "es-pee-tee",
+    "persian": "آزمایش نفوذ استاندارد (SPT)",
+    "collocations": [
+      "N-value blow count",
+      "loose sandy layer",
+      "refusal depth"
+    ],
+    "example": "Low SPT N-values in Zone B indicate loose sand requiring dynamic compaction.",
+    "collocationPersian": [
+      "تعداد ضربات N در آزمایش SPT",
+      "لایه ماسه‌ای سست",
+      "عمق امتناع (Refusal)"
+    ]
+  },
+  {
+    "id": "v027",
+    "month": 1,
+    "lesson": 4,
+    "session": 3,
+    "topic": "Geotechnical & Site Investigation",
+    "term": "Overburden & Topsoil Stripping",
+    "pronunciation": "OH-ver-ber-den / TOP-soyl",
+    "persian": "خاکبرداری لایه رویی و گیاهی",
+    "collocations": [
+      "strip organic topsoil",
+      "clear and grub",
+      "unsuitable material"
+    ],
+    "example": "Strip all organic topsoil to a minimum depth of 300 mm before starting embankment fill.",
+    "collocationPersian": [
+      "برداشت لایه خاک گیاهی سطحی",
+      "پاکسازی و ریشه‌کنی بستر",
+      "مصالح و خاک نامناسب"
+    ]
+  },
+  {
+    "id": "v028",
+    "month": 1,
+    "lesson": 4,
+    "session": 3,
+    "topic": "Geotechnical & Site Investigation",
+    "term": "Blinding / Lean Concrete",
+    "pronunciation": "BLAYN-ding / leen KON-kreet",
+    "persian": "بتن مگر (نظافت)",
+    "collocations": [
+      "75 mm blinding layer",
+      "lean concrete bed",
+      "protect formation level"
+    ],
+    "example": "Pour the C15 blinding concrete immediately after formation approval to prevent soil disturbance.",
+    "collocationPersian": [
+      "لایه بتن مگر ۷۵ میلی‌متری",
+      "بستر بتن کم‌عیار (نظافت)",
+      "حفاظت از تراز بستر نهایی"
+    ]
+  },
+  {
+    "id": "v029",
+    "month": 2,
+    "lesson": 5,
+    "session": 1,
+    "topic": "Bulk Earthworks & Cut/Fill",
+    "term": "Cut and Fill Balance",
+    "pronunciation": "kut and fil BAL-uns",
+    "persian": "توازن خاکبرداری و خاکریزی",
+    "collocations": [
+      "bulk excavation",
+      "approved borrow pit",
+      "haulage distance"
+    ],
+    "example": "Review the cut and fill mass-haul diagram before approving off-site spoil disposal.",
+    "collocationPersian": [
+      "عملیات خاکبرداری حجیم",
+      "قرضه خاک تاییدشده",
+      "فاصله حمل مصالح خاکی"
+    ]
+  },
+  {
+    "id": "v030",
+    "month": 2,
+    "lesson": 5,
+    "session": 1,
+    "topic": "Bulk Earthworks & Cut/Fill",
+    "term": "Formation Level",
+    "pronunciation": "for-MAY-shun LEV-ul",
+    "persian": "تراز بستر نهایی خاکبرداری",
+    "collocations": [
+      "trim to formation level",
+      "over-excavation",
+      "inspect formation"
+    ],
+    "example": "Do not disturb the final 150 mm above formation level with toothed excavator buckets.",
+    "collocationPersian": [
+      "تسطیح تا تراز نهایی بستر",
+      "اضافه‌برداری بیش از نقشه",
+      "بازرسی بستر نهایی"
+    ]
+  },
+  {
+    "id": "v031",
+    "month": 2,
+    "lesson": 5,
+    "session": 2,
+    "topic": "Bulk Earthworks & Cut/Fill",
+    "term": "Over-Excavation",
+    "pronunciation": "OH-ver eks-ka-VAY-shun",
+    "persian": "اضافه‌برداری (خاکبرداری بیش از نقشه)",
+    "collocations": [
+      "neat lines",
+      "backfill with lean concrete",
+      "at Contractor's cost"
+    ],
+    "example": "Any accidental over-excavation below design level must be backfilled with lean concrete at your expense.",
+    "collocationPersian": [
+      "خطوط دقیق نقشه اجرا",
+      "پرکردن با بتن مگر",
+      "به هزینه پیمانکار"
+    ]
+  },
+  {
+    "id": "v032",
+    "month": 2,
+    "lesson": 5,
+    "session": 2,
+    "topic": "Bulk Earthworks & Cut/Fill",
+    "term": "Unsuitable Material",
+    "pronunciation": "un-SOO-tuh-bul ma-TEER-ee-ul",
+    "persian": "خاک نامناسب (غیرقابل استفاده)",
+    "collocations": [
+      "organic clay",
+      "undercut and replace",
+      "dispose at licensed tip"
+    ],
+    "example": "Excavate all saturated unsuitable material and replace it with approved granular fill.",
+    "collocationPersian": [
+      "خاک رس آلی",
+      "برداشت خاک نامناسب و جایگزینی",
+      "دفع در محل مجاز تخلیه نخاله"
+    ]
+  },
+  {
+    "id": "v033",
+    "month": 2,
+    "lesson": 5,
+    "session": 3,
+    "topic": "Bulk Earthworks & Cut/Fill",
+    "term": "Benching & Terracing",
+    "pronunciation": "BEN-ching / TER-uh-sing",
+    "persian": "پله‌بریدگی در شیب خاکریزی",
+    "collocations": [
+      "cut horizontal benches",
+      "key into existing slope",
+      "slope stability"
+    ],
+    "example": "Cut horizontal benches into the existing hillside before placing new embankment lifts.",
+    "collocationPersian": [
+      "ایجاد پله‌های افقی در شیب",
+      "قفل‌کردن لایه جدید در شیب موجود",
+      "پایداری شیروانی"
+    ]
+  },
+  {
+    "id": "v034",
+    "month": 2,
+    "lesson": 5,
+    "session": 3,
+    "topic": "Bulk Earthworks & Cut/Fill",
+    "term": "Batter / Side Slope",
+    "pronunciation": "BAT-er / sayd slohp",
+    "persian": "شیب دیواره گود یا خاکریز",
+    "collocations": [
+      "1:1.5 side slope",
+      "trim the batter",
+      "slope erosion protection"
+    ],
+    "example": "Maintain a safe 1:1.5 batter angle in loose soil where trench shoring is not used.",
+    "collocationPersian": [
+      "شیب دیواره ۱ به ۱.۵",
+      "تسطیح و اصلاح شیب دیواره",
+      "حفاظت شیروانی در برابر فرسایش"
+    ]
+  },
+  {
+    "id": "v035",
+    "month": 2,
+    "lesson": 5,
+    "session": 3,
+    "topic": "Bulk Earthworks & Cut/Fill",
+    "term": "Borrow Pit & Stockpile",
+    "pronunciation": "BOR-oh pit / STOK-payl",
+    "persian": "قرضه خاک و دپوی مصالح",
+    "collocations": [
+      "approved borrow source",
+      "segregate stockpiles",
+      "sampling from stockpile"
+    ],
+    "example": "Collect representative gradation samples from the new borrow pit before hauling fill to site.",
+    "collocationPersian": [
+      "منبع قرضه تاییدشده",
+      "تفکیک دپوهای مصالح",
+      "نمونه‌برداری از دپو"
+    ]
+  },
+  {
+    "id": "v036",
+    "month": 2,
+    "lesson": 6,
+    "session": 1,
+    "topic": "Compaction & Soil Testing",
+    "term": "Field Density Test (FDT)",
+    "pronunciation": "feeld DEN-si-tee test",
+    "persian": "آزمایش دانسیته درجا (تراکم)",
+    "collocations": [
+      "sand replacement method",
+      "nuclear density gauge",
+      "pass FDT criteria"
+    ],
+    "example": "No subsequent fill lift may be placed until FDT confirms at least 95% compaction.",
+    "collocationPersian": [
+      "آزمایش تراکم به روش مخروط ماسه",
+      "دستگاه تراکم‌سنج هسته‌ای",
+      "احراز معیار قبولی آزمایش FDT"
+    ]
+  },
+  {
+    "id": "v037",
+    "month": 2,
+    "lesson": 6,
+    "session": 1,
+    "topic": "Compaction & Soil Testing",
+    "term": "Maximum Dry Density (MDD)",
+    "pronunciation": "MAK-si-mum dray DEN-si-tee",
+    "persian": "حداکثر وزن مخصوص خشک",
+    "collocations": [
+      "Modified Proctor test",
+      "98% of MDD",
+      "laboratory reference curve"
+    ],
+    "example": "Sub-base layers require a minimum relative compaction of 98% MDD per Modified Proctor.",
+    "collocationPersian": [
+      "آزمایش پراکتور اصلاح‌شده",
+      "۹۸ درصد حداکثر چگالی خشک",
+      "منحنی مرجع آزمایشگاهی"
+    ]
+  },
+  {
+    "id": "v038",
+    "month": 2,
+    "lesson": 6,
+    "session": 2,
+    "topic": "Compaction & Soil Testing",
+    "term": "Optimum Moisture Content (OMC)",
+    "pronunciation": "OP-ti-mum MOYS-cher",
+    "persian": "درصد رطوبت بهینه",
+    "collocations": [
+      "condition to OMC",
+      "within ±2% of OMC",
+      "moisture-density curve"
+    ],
+    "example": "The fill is 4% drier than OMC—bring the water bowser and disc harrow before rolling.",
+    "collocationPersian": [
+      "رساندن رطوبت خاک به رطوبت بهینه",
+      "در بازه ۲± درصد رطوبت بهینه",
+      "منحنی رطوبت-تراکم"
+    ]
+  },
+  {
+    "id": "v039",
+    "month": 2,
+    "lesson": 6,
+    "session": 2,
+    "topic": "Compaction & Soil Testing",
+    "term": "Scarify & Re-Compact",
+    "pronunciation": "SKAIR-i-fay / ree-kom-PAKT",
+    "persian": "شخم‌زدن و کوبش مجدد",
+    "collocations": [
+      "scarify to 200 mm",
+      "rework failed lot",
+      "witness retest"
+    ],
+    "example": "Since Lot 14 failed compaction, scarify the full lift, adjust moisture, and re-compact.",
+    "collocationPersian": [
+      "شخم‌زدن تا عمق ۲۰۰ میلی‌متر",
+      "اصلاح لایه مردودشده",
+      "نظارت بر آزمایش مجدد"
+    ]
+  },
+  {
+    "id": "v040",
+    "month": 2,
+    "lesson": 6,
+    "session": 3,
+    "topic": "Compaction & Soil Testing",
+    "term": "Proof Rolling",
+    "pronunciation": "proof ROH-ling",
+    "persian": "غلتک‌زنی آزمایشی (پروف رولینگ)",
+    "collocations": [
+      "loaded dump truck",
+      "detect pumping or rutting",
+      "identify soft spots"
+    ],
+    "example": "Witness proof rolling across the entire subgrade before approving sub-base placement.",
+    "collocationPersian": [
+      "کامیون کمپرسی بارگیری‌شده",
+      "تشخیص لرزش یا شیارافتادگی بستر",
+      "شناسایی نقاط سست بستر"
+    ]
+  },
+  {
+    "id": "v041",
+    "month": 2,
+    "lesson": 6,
+    "session": 3,
+    "topic": "Compaction & Soil Testing",
+    "term": "CBR (California Bearing Ratio)",
+    "pronunciation": "see-bee-ar",
+    "persian": "آزمایش نسبت باربری کالیفرنیا (CBR)",
+    "collocations": [
+      "soaked CBR value",
+      "minimum CBR 30%",
+      "subgrade strength"
+    ],
+    "example": "The imported capping layer must achieve a minimum soaked CBR of 30%.",
+    "collocationPersian": [
+      "مقدار CBR اشباع",
+      "حداقل ۳۰ درصد CBR",
+      "مقاومت بستر زیرسازی"
+    ]
+  },
+  {
+    "id": "v042",
+    "month": 2,
+    "lesson": 6,
+    "session": 3,
+    "topic": "Compaction & Soil Testing",
+    "term": "Atterberg Limits (PI / LL)",
+    "pronunciation": "AT-er-berg LIM-its",
+    "persian": "حدود اتربرگ (نشانه خمیری و حد روانی)",
+    "collocations": [
+      "plasticity index (PI)",
+      "non-plastic granular fill",
+      "liquid limit"
+    ],
+    "example": "Reject fill batches whose Plasticity Index exceeds the 6% specification limit.",
+    "collocationPersian": [
+      "شاخص خمیری (PI)",
+      "مصالح دانه‌ای غیرخمیری",
+      "حد روانی خاک"
+    ]
+  },
+  {
+    "id": "v043",
+    "month": 2,
+    "lesson": 7,
+    "session": 1,
+    "topic": "Shoring, Dewatering & Retaining",
+    "term": "Trench Shoring / Trench Box",
+    "pronunciation": "trench SHOR-ing",
+    "persian": "مهاربندی ترانشه و سپر فلزی",
+    "collocations": [
+      "engineered shoring system",
+      "install trench box",
+      "prevent cave-in"
+    ],
+    "example": "Install steel trench boxes for any utility excavation exceeding 1.5 meters in depth.",
+    "collocationPersian": [
+      "سیستم مهاربندی و سپرکوبی مهندسی",
+      "نصب جعبه مهار ترانشه",
+      "جلوگیری از ریزش گود"
+    ]
+  },
+  {
+    "id": "v044",
+    "month": 2,
+    "lesson": 7,
+    "session": 1,
+    "topic": "Shoring, Dewatering & Retaining",
+    "term": "Sheet Piling",
+    "pronunciation": "sheet PAY-ling",
+    "persian": "شمع‌کوبی صفحه‌ای (سپرسازی فلزی)",
+    "collocations": [
+      "interlocking sheet piles",
+      "waler beam and struts",
+      "vibratory hammer"
+    ],
+    "example": "Drive interlocking sheet piles along the canal bank to protect the adjacent road.",
+    "collocationPersian": [
+      "سپرهای فولادی قفل‌شونده",
+      "تیر افقی مهار (Waler) و استرات‌ها",
+      "چکش ویبره‌ای سپرکوبی"
+    ]
+  },
+  {
+    "id": "v045",
+    "month": 2,
+    "lesson": 7,
+    "session": 2,
+    "topic": "Shoring, Dewatering & Retaining",
+    "term": "Wellpoint Dewatering",
+    "pronunciation": "WEL-poynt dee-WAW-ter-ing",
+    "persian": "خشک‌کردن گود با چاهک‌های مکنده",
+    "collocations": [
+      "sump pumping",
+      "drawdown water level",
+      "settlement monitoring"
+    ],
+    "example": "Maintain wellpoint dewatering continuously until the basement raft can resist uplift.",
+    "collocationPersian": [
+      "پمپاژ از چاهک جمع‌آوری آب",
+      "پایین‌بردن سطح آب زیرزمینی",
+      "پایش نشست زمین و سازه‌ها"
+    ]
+  },
+  {
+    "id": "v046",
+    "month": 2,
+    "lesson": 7,
+    "session": 2,
+    "topic": "Shoring, Dewatering & Retaining",
+    "term": "Silt Trap / Settlement Tank",
+    "pronunciation": "silt trap",
+    "persian": "حوضچه ته‌نشینی گل‌ولای",
+    "collocations": [
+      "discharge permit",
+      "suspended solids",
+      "prevent drain blockage"
+    ],
+    "example": "Pass all pumped groundwater through a silt trap before discharging into city storm drains.",
+    "collocationPersian": [
+      "مجوز تخلیه آب کارگاهی",
+      "مواد جامد معلق در آب",
+      "جلوگیری از گرفتگی شبکه فاضلاب"
+    ]
+  },
+  {
+    "id": "v047",
+    "month": 2,
+    "lesson": 7,
+    "session": 3,
+    "topic": "Shoring, Dewatering & Retaining",
+    "term": "Geotextile Separation Fabric",
+    "pronunciation": "jee-oh-TEKS-tayl",
+    "persian": "لایه ژئوتکستایل جداکننده",
+    "collocations": [
+      "non-woven geotextile",
+      "minimum 300 mm overlap",
+      "prevent fines migration"
+    ],
+    "example": "Lay non-woven geotextile with 300 mm overlaps beneath the drainage gravel layer.",
+    "collocationPersian": [
+      "ژئوتکستایل نبافته",
+      "حداقل ۳۰۰ میلی‌متر همپوشانی",
+      "جلوگیری از شسته‌شدن ریزدانه‌ها"
+    ]
+  },
+  {
+    "id": "v048",
+    "month": 2,
+    "lesson": 7,
+    "session": 3,
+    "topic": "Shoring, Dewatering & Retaining",
+    "term": "Inclinometer & Settlement Pin",
+    "pronunciation": "in-kli-NOM-i-ter",
+    "persian": "انحراف‌سنج دیواره گود و پین نشست",
+    "collocations": [
+      "lateral wall movement",
+      "trigger alarm level",
+      "daily monitoring reading"
+    ],
+    "example": "Review inclinometer readings every morning while excavating next to the neighboring building.",
+    "collocationPersian": [
+      "جابه‌جایی جانبی دیواره گود",
+      "سطح هشدار و آستانه خطر",
+      "قرائت روزانه ابزاردقیق پایش"
+    ]
+  },
+  {
+    "id": "v049",
+    "month": 2,
+    "lesson": 7,
+    "session": 3,
+    "topic": "Shoring, Dewatering & Retaining",
+    "term": "Spoil Setback",
+    "pronunciation": "spoyl SET-bak",
+    "persian": "فاصله ایمن دپوی خاک از لبه گود",
+    "collocations": [
+      "keep spoil 1m clear",
+      "surcharge load",
+      "edge stability"
+    ],
+    "example": "Move the excavated spoil at least 1.5 meters back from the trench rim to prevent surcharge collapse.",
+    "collocationPersian": [
+      "حفظ فاصله ۱ متری دپوی خاک از لبه گود",
+      "بار سربار کنار گود",
+      "پایداری لبه گودبرداری"
+    ]
+  },
+  {
+    "id": "v050",
+    "month": 2,
+    "lesson": 8,
+    "session": 1,
+    "topic": "Granular Sub-base & Structural Backfill",
+    "term": "Structural Backfill",
+    "pronunciation": "STRUK-cher-ul BAK-fil",
+    "persian": "خاکریزی مهندسی (اطراف سازه)",
+    "collocations": [
+      "selected granular backfill",
+      "balanced lifts behind wall",
+      "hand-guided plate compactor"
+    ],
+    "example": "Compact structural backfill symmetrically on both sides of the box culvert.",
+    "collocationPersian": [
+      "مصالح دانه‌ای انتخابی برای خاکریزی",
+      "لایه‌های متوازن پشت دیوار",
+      "کمپکتور صفحه‌ای دستی"
+    ]
+  },
+  {
+    "id": "v051",
+    "month": 2,
+    "lesson": 8,
+    "session": 1,
+    "topic": "Granular Sub-base & Structural Backfill",
+    "term": "Gradation / Sieve Analysis",
+    "pronunciation": "gray-DAY-shun / siv",
+    "persian": "دانه‌بندی مصالح (آزمایش الک)",
+    "collocations": [
+      "well-graded aggregate",
+      "gradation envelope",
+      "fines content"
+    ],
+    "example": "The sub-base sieve analysis fell outside the specification envelope on the 0.075 mm sieve.",
+    "collocationPersian": [
+      "مصالح با دانه‌بندی پیوسته و مناسب",
+      "محدوده مجاز منحنی دانه‌بندی",
+      "درصد ریزدانه مصالح"
+    ]
+  },
+  {
+    "id": "v052",
+    "month": 2,
+    "lesson": 8,
+    "session": 2,
+    "topic": "Granular Sub-base & Structural Backfill",
+    "term": "Lift Thickness",
+    "pronunciation": "lift THIK-nes",
+    "persian": "ضخامت هر لایه خاکریزی",
+    "collocations": [
+      "loose lift thickness",
+      "compacted layer thickness",
+      "maximum 200 mm lift"
+    ],
+    "example": "Spread the embankment fill in uniform loose lifts not exceeding 250 mm.",
+    "collocationPersian": [
+      "ضخامت لایه کوبیده‌نشده",
+      "ضخامت لایه پس از کوبش",
+      "حداکثر ضخامت لایه ۲۰۰ میلی‌متر"
+    ]
+  },
+  {
+    "id": "v053",
+    "month": 2,
+    "lesson": 8,
+    "session": 2,
+    "topic": "Granular Sub-base & Structural Backfill",
+    "term": "Vibratory Roller & Jumping Jack",
+    "pronunciation": "VAY-bra-tor-ee ROH-ler",
+    "persian": "غلتک ویبره‌ای و کمپکتور قورباغه‌ای",
+    "collocations": [
+      "static vs vibratory pass",
+      "confined zone compaction",
+      "avoid structural damage"
+    ],
+    "example": "Use a jumping jack rammer—not a heavy vibratory roller—within 1 meter of the retaining wall.",
+    "collocationPersian": [
+      "عبور غلطک در حالت استاتیک یا ویبره‌ای",
+      "تراکم در نواحی محدود و کنار سازه",
+      "جلوگیری از آسیب به سازه مجاور"
+    ]
+  },
+  {
+    "id": "v054",
+    "month": 2,
+    "lesson": 8,
+    "session": 3,
+    "topic": "Granular Sub-base & Structural Backfill",
+    "term": "Weep Holes & French Drain",
+    "pronunciation": "weep hohlz / french drayn",
+    "persian": "زهکش‌های دیواره حائل (ویپ‌هول)",
+    "collocations": [
+      "relieve hydrostatic pressure",
+      "filter gravel pocket",
+      "perforated collector pipe"
+    ],
+    "example": "Ensure every weep hole is backed by a clean gravel pocket wrapped in geotextile.",
+    "collocationPersian": [
+      "کاهش فشار هیدرواستاتیک آب",
+      "کیسه شن فیلتر پشت دیوار",
+      "لوله زهکش مشبک جمع‌آوری آب"
+    ]
+  },
+  {
+    "id": "v055",
+    "month": 2,
+    "lesson": 8,
+    "session": 3,
+    "topic": "Granular Sub-base & Structural Backfill",
+    "term": "Gabion Wall / Riprap",
+    "pronunciation": "GAY-bee-un wawl / RIP-rap",
+    "persian": "دیوار گابیون و سنگ‌چین حفاظتی",
+    "collocations": [
+      "scour protection",
+      "wire mesh basket",
+      "slope armoring"
+    ],
+    "example": "Place rock riprap along the culvert outlet apron to prevent hydraulic scour.",
+    "collocationPersian": [
+      "حفاظت در برابر آبشستگی",
+      "سبد توری سنگی گابیون",
+      "پوشش حفاظتی شیروانی"
+    ]
+  },
+  {
+    "id": "v056",
+    "month": 2,
+    "lesson": 8,
+    "session": 3,
+    "topic": "Granular Sub-base & Structural Backfill",
+    "term": "Camber / Crossfall",
+    "pronunciation": "KAM-ber / KROS-fawl",
+    "persian": "شیب عرضی سطح راه (کمبر)",
+    "collocations": [
+      "2.5% crossfall",
+      "surface runoff drainage",
+      "straightedge check"
+    ],
+    "example": "Check sub-base crossfall with a 3-meter straightedge to eliminate standing water pockets.",
+    "collocationPersian": [
+      "شیب عرضی ۲.۵ درصد",
+      "هدایت و زهکشی آب سطحی",
+      "کنترل تسطیح با شمشه"
+    ]
+  },
+  {
+    "id": "v057",
+    "month": 3,
+    "lesson": 9,
+    "session": 1,
+    "topic": "Deep Foundations & Piling",
+    "term": "Bored Cast-in-Situ Pile",
+    "pronunciation": "bord kast-in-SEE-too payl",
+    "persian": "شمع درجا (حفاری‌شده)",
+    "collocations": [
+      "rotary drilling rig",
+      "pile cutoff level",
+      "casing installation"
+    ],
+    "example": "Verify pile diameter, verticality, and toe depth on the piling log before lowering the cage.",
+    "collocationPersian": [
+      "دستگاه حفاری دوار شمع",
+      "تراز قطع شمع (Cut-off)",
+      "نصب غلاف فلزی (کیسینگ)"
+    ]
+  },
+  {
+    "id": "v058",
+    "month": 3,
+    "lesson": 9,
+    "session": 1,
+    "topic": "Deep Foundations & Piling",
+    "term": "Bentonite Slurry",
+    "pronunciation": "BEN-to-nayt SLER-ee",
+    "persian": "دوغاب بنتونیت (پایدارسازی جداره شمع)",
+    "collocations": [
+      "slurry viscosity & density",
+      "sand content check",
+      "desanding unit"
+    ],
+    "example": "Test bentonite slurry sand content and Marsh funnel viscosity prior to concreting the pile.",
+    "collocationPersian": [
+      "ویسکوزیته و دانسیته دوغاب بنتونیت",
+      "کنترل درصد ماسه دوغاب",
+      "دستگاه ماسه‌گیر دوغاب"
+    ]
+  },
+  {
+    "id": "v059",
+    "month": 3,
+    "lesson": 9,
+    "session": 2,
+    "topic": "Deep Foundations & Piling",
+    "term": "Tremie Pipe Concreting",
+    "pronunciation": "TREM-ee payp",
+    "persian": "بتن‌ریزی زیر آب با لوله ترمی",
+    "collocations": [
+      "maintain 2m embedment",
+      "continuous pour",
+      "avoid concrete washout"
+    ],
+    "example": "Keep the tremie pipe tip submerged at least 2 meters inside fresh concrete throughout the pour.",
+    "collocationPersian": [
+      "حفظ ۲ متر مدفون‌بودن لوله ترمی در بتن",
+      "بتن‌ریزی پیوسته بدون وقفه",
+      "جلوگیری از شسته‌شدن بتن"
+    ]
+  },
+  {
+    "id": "v060",
+    "month": 3,
+    "lesson": 9,
+    "session": 2,
+    "topic": "Deep Foundations & Piling",
+    "term": "Pile Cut-Off Level (COL)",
+    "pronunciation": "payl KUT-of LEV-ul",
+    "persian": "تراز برش سر شمع",
+    "collocations": [
+      "chip away laitance",
+      "sound concrete head",
+      "starter bar projection"
+    ],
+    "example": "Over-pour each pile by 600 mm above Cut-Off Level so contaminated laitance can be hacked off cleanly.",
+    "collocationPersian": [
+      "تراشیدن لایه ضعیف شیره بتن سر شمع",
+      "بتن سالم و متراکم سر شمع",
+      "طول ریشه میلگرد بیرون‌زده"
+    ]
+  },
+  {
+    "id": "v061",
+    "month": 3,
+    "lesson": 9,
+    "session": 3,
+    "topic": "Deep Foundations & Piling",
+    "term": "Temporary Casing",
+    "pronunciation": "TEM-po-rer-ee KAY-sing",
+    "persian": "جداره محافظ موقت حفاری شمع",
+    "collocations": [
+      "oscillator casing",
+      "prevent borehole collapse",
+      "extract during pour"
+    ],
+    "example": "Install temporary steel casing through the top 6 meters of loose alluvial sand.",
+    "collocationPersian": [
+      "کیسینگ با دستگاه نوسان‌ساز",
+      "جلوگیری از ریزش دیواره چاه",
+      "خارج‌کردن غلاف حین بتن‌ریزی"
+    ]
+  },
+  {
+    "id": "v062",
+    "month": 3,
+    "lesson": 9,
+    "session": 3,
+    "topic": "Deep Foundations & Piling",
+    "term": "Toe Level & Socket Length",
+    "pronunciation": "toh LEV-ul / SOK-it length",
+    "persian": "تراز کف شمع و طول گیرایی در سنگ",
+    "collocations": [
+      "rock socket verification",
+      "core sample inspection",
+      "end-bearing pile"
+    ],
+    "example": "Inspect the drilling spoils to verify the 3-meter rock socket into sound limestone.",
+    "collocationPersian": [
+      "تایید کف‌نشینی شمع در بستر سنگی",
+      "بازرسی نمونه مغزه سنگ",
+      "شمع نوک‌باربر (اتکایی)"
+    ]
+  },
+  {
+    "id": "v063",
+    "month": 3,
+    "lesson": 9,
+    "session": 3,
+    "topic": "Deep Foundations & Piling",
+    "term": "Pile Cage Centralizers",
+    "pronunciation": "payl kayj SEN-tra-lay-zerz",
+    "persian": "اسپیسرهای گرد قفس آرماتور شمع",
+    "collocations": [
+      "75 mm pile cover",
+      "helical links",
+      "stiffener rings"
+    ],
+    "example": "Attach roller centralizers every 3 meters along the pile cage to guarantee 75 mm cover.",
+    "collocationPersian": [
+      "کاور ۷۵ میلی‌متری شمع",
+      "خاموت‌های مارپیچ (هلیکال)",
+      "حلقه‌های تقویتی قفسه آرماتور"
+    ]
+  },
+  {
+    "id": "v064",
+    "month": 3,
+    "lesson": 10,
+    "session": 1,
+    "topic": "Pile Testing & Integrity",
+    "term": "Static Pile Load Test",
+    "pronunciation": "STAT-ik payl lohd test",
+    "persian": "آزمایش بارگذاری استاتیکی شمع",
+    "collocations": [
+      "kentledge reaction system",
+      "1.5x working load",
+      "residual settlement"
+    ],
+    "example": "Monitor dial gauges continuously during the 24-hour holding stage of the static pile load test.",
+    "collocationPersian": [
+      "سیستم بارگذاری با وزنه تعادل",
+      "۱.۵ برابر بار بهره‌برداری",
+      "نشست باقیمانده پس از باربرداری"
+    ]
+  },
+  {
+    "id": "v065",
+    "month": 3,
+    "lesson": 10,
+    "session": 1,
+    "topic": "Pile Testing & Integrity",
+    "term": "PIT (Pile Integrity Test)",
+    "pronunciation": "pee-ay-tee",
+    "persian": "آزمایش سلامت شمع (پالس اکو)",
+    "collocations": [
+      "low-strain sonic test",
+      "detect necking or voids",
+      "100% of working piles"
+    ],
+    "example": "Perform Pile Integrity Testing on 100% of working piles after trimming to Cut-Off Level.",
+    "collocationPersian": [
+      "آزمایش یکپارچگی صوتی کرنش‌پایین (PIT)",
+      "تشخیص گردن‌شدگی یا حفره در شمع",
+      "۱۰۰ درصد شمع‌های اصلی پروژه"
+    ]
+  },
+  {
+    "id": "v066",
+    "month": 3,
+    "lesson": 10,
+    "session": 2,
+    "topic": "Pile Testing & Integrity",
+    "term": "Cross-Hole Sonic Logging (CSL)",
+    "pronunciation": "kros-hohl SON-ik LOG-ing",
+    "persian": "آزمایش سونیک لوله‌های تعبیه‌شده شمع (CSL)",
+    "collocations": [
+      "water-filled access tubes",
+      "detect concrete anomaly",
+      "ultrasonic pulse speed"
+    ],
+    "example": "Ensure all four CSL steel access tubes are securely tied, capped, and filled with clean water.",
+    "collocationPersian": [
+      "لوله‌های دسترسی پر از آب (CSL)",
+      "تشخیص ناهمگنی و نقص بتن",
+      "سرعت موج فراصوت در بتن"
+    ]
+  },
+  {
+    "id": "v067",
+    "month": 3,
+    "lesson": 10,
+    "session": 2,
+    "topic": "Pile Testing & Integrity",
+    "term": "Necking & Bulging",
+    "pronunciation": "NEK-ing / BUL-jing",
+    "persian": "نازک‌شدگی یا شکم‌دادگی مقطع شمع",
+    "collocations": [
+      "concrete volume over-consumption",
+      "theoretical vs actual curve",
+      "remedial coring"
+    ],
+    "example": "Plot theoretical versus actual concrete volume on every pile pour to detect necking early.",
+    "collocationPersian": [
+      "مصرف بیش از حد تئوری بتن",
+      "منحنی مقایسه حجم تئوری و واقعی",
+      "مغزه‌گیری اصلاحی برای بررسی"
+    ]
+  },
+  {
+    "id": "v068",
+    "month": 3,
+    "lesson": 10,
+    "session": 3,
+    "topic": "Pile Testing & Integrity",
+    "term": "Pile Eccentricity",
+    "pronunciation": "ek-sen-TRIS-i-tee",
+    "persian": "خروج از مرکزیت شمع",
+    "collocations": [
+      "as-built pile survey",
+      "tolerance ±75 mm",
+      "redesign pile cap"
+    ],
+    "example": "Pile P-12 exceeds the 75 mm positional tolerance; submit an as-built eccentricity check to the Designer.",
+    "collocationPersian": [
+      "نقشه‌برداری ازبیلت موقعیت شمع‌ها",
+      "تلرانس مجاز ۷۵± میلی‌متر",
+      "طراحی مجدد سرشمع (پایل‌کپ)"
+    ]
+  },
+  {
+    "id": "v069",
+    "month": 3,
+    "lesson": 10,
+    "session": 3,
+    "topic": "Pile Testing & Integrity",
+    "term": "PDA (Dynamic Pile Testing)",
+    "pronunciation": "pee-dee-ay",
+    "persian": "آزمایش دینامیکی شمع (PDA)",
+    "collocations": [
+      "drop hammer test",
+      "strain transducers",
+      "CAPWAP analysis"
+    ],
+    "example": "Dynamic PDA testing confirmed ultimate shaft friction and end-bearing capacity on Pier 2.",
+    "collocationPersian": [
+      "آزمایش بارگذاری دینامیکی با چکش",
+      "سنسورهای کرنش‌سنج روی شمع",
+      "تحلیل نرم‌افزاری CAPWAP"
+    ]
+  },
+  {
+    "id": "v070",
+    "month": 3,
+    "lesson": 10,
+    "session": 3,
+    "topic": "Pile Testing & Integrity",
+    "term": "Laitance",
+    "pronunciation": "LAY-tuns",
+    "persian": "شیره ضعیف سطحی بتن (لیتنس)",
+    "collocations": [
+      "hack off weak laitance",
+      "clean aggregate exposure",
+      "prevent weak joint"
+    ],
+    "example": "Chip away all soft laitance from the pile head until sound, hard coarse aggregate is visible.",
+    "collocationPersian": [
+      "تراشیدن لایه ضعیف سطحی بتن",
+      "نمایان‌کردن سنگدانه سالم",
+      "جلوگیری از درز اجرایی ضعیف"
+    ]
+  },
+  {
+    "id": "v071",
+    "month": 3,
+    "lesson": 11,
+    "session": 1,
+    "topic": "Diaphragm Walls & Anchors",
+    "term": "Diaphragm Wall (D-Wall)",
+    "pronunciation": "DAY-uh-fram wawl",
+    "persian": "دیوار دیافراگمی (آب‌بند و نگهبان)",
+    "collocations": [
+      "guide wall",
+      "hydrofraise / grab",
+      "stop-end waterstop"
+    ],
+    "example": "Inspect the reinforced concrete guide walls before commencing diaphragm wall excavation.",
+    "collocationPersian": [
+      "دیوار راهنمای حفاری (گاید وال)",
+      "دستگاه حفاری هیدروفرز یا گراب",
+      "واتراستاپ انتهای پانل"
+    ]
+  },
+  {
+    "id": "v072",
+    "month": 3,
+    "lesson": 11,
+    "session": 1,
+    "topic": "Diaphragm Walls & Anchors",
+    "term": "Ground Anchor / Tieback",
+    "pronunciation": "grownd ANG-ker / TAY-bak",
+    "persian": "انکر کششی / مهار پس‌کشیده گود",
+    "collocations": [
+      "bond length & free length",
+      "grout injection",
+      "proof stressing test"
+    ],
+    "example": "Witness anchor stressing to 125% of working load before locking off the tieback wedges.",
+    "collocationPersian": [
+      "طول مهاری و طول آزاد انکر",
+      "تزریق دوغاب سیمان",
+      "آزمایش کشش تاییدی انکر"
+    ]
+  },
+  {
+    "id": "v073",
+    "month": 3,
+    "lesson": 11,
+    "session": 2,
+    "topic": "Diaphragm Walls & Anchors",
+    "term": "Soil Nailing & Shotcrete",
+    "pronunciation": "soyl NAY-ling / SHOT-kreet",
+    "persian": "نیلینگ خاک و شاتکریت",
+    "collocations": [
+      "welded wire mesh",
+      "pull-out test",
+      "dry vs wet mix shotcrete"
+    ],
+    "example": "Conduct sacrificial pull-out tests on 5% of soil nails before excavating the next bench.",
+    "collocationPersian": [
+      "توری میلگرد جوش‌شده (مش)",
+      "آزمایش کشش بیرون‌کشی میخ",
+      "شاتکریت خشک در برابر تر"
+    ]
+  },
+  {
+    "id": "v074",
+    "month": 3,
+    "lesson": 11,
+    "session": 2,
+    "topic": "Diaphragm Walls & Anchors",
+    "term": "Jet Grouting",
+    "pronunciation": "jet GROWT-ing",
+    "persian": "تزریق پرفشار جت‌گروتینگ",
+    "collocations": [
+      "soil-cement columns",
+      "watertight cutoff curtain",
+      "trial column verification"
+    ],
+    "example": "Jet grouting was instructed to seal groundwater seepage between adjacent secant piles.",
+    "collocationPersian": [
+      "ستون‌های خاک-سیمان (جت گراوتینگ)",
+      "پرده آب‌بند زیرزمینی",
+      "تایید ستون آزمایشی"
+    ]
+  },
+  {
+    "id": "v075",
+    "month": 3,
+    "lesson": 11,
+    "session": 3,
+    "topic": "Diaphragm Walls & Anchors",
+    "term": "Secant Pile Wall",
+    "pronunciation": "SEE-kant payl wawl",
+    "persian": "دیوار شمع‌های متقاطع (سیکانت)",
+    "collocations": [
+      "primary soft piles",
+      "secondary reinforced piles",
+      "watertight shoring"
+    ],
+    "example": "Check verticality tolerance strictly so secondary piles properly interlock with primary piles.",
+    "collocationPersian": [
+      "شمع‌های اولیه کم‌مقاومت",
+      "شمع‌های ثانویه مسلح",
+      "دیوار نگهبان آب‌بند سکانت"
+    ]
+  },
+  {
+    "id": "v076",
+    "month": 3,
+    "lesson": 11,
+    "session": 3,
+    "topic": "Diaphragm Walls & Anchors",
+    "term": "Capping Beam",
+    "pronunciation": "KAP-ing beem",
+    "persian": "تیر تاج (کپینگ بیم بالای شمع‌ها)",
+    "collocations": [
+      "tie shoring piles together",
+      "continuous perimeter beam",
+      "anchor reaction"
+    ],
+    "example": "Complete the reinforced concrete capping beam before starting bulk excavation inside the pit.",
+    "collocationPersian": [
+      "یکپارچه‌کردن سر شمع‌های نگهبان",
+      "تیر تاج پیوسته پیرامونی",
+      "تکیه‌گاه واکنش انکرها"
+    ]
+  },
+  {
+    "id": "v077",
+    "month": 3,
+    "lesson": 11,
+    "session": 3,
+    "topic": "Diaphragm Walls & Anchors",
+    "term": "Strutting & Bracing",
+    "pronunciation": "STRUT-ing / BRAY-sing",
+    "persian": "مهاربندی افقی (استرات) گود",
+    "collocations": [
+      "steel tubular struts",
+      "pre-loading jacks",
+      "corner bracing"
+    ],
+    "example": "Pre-load the steel struts to design jacking force to minimize wall deflection.",
+    "collocationPersian": [
+      "شمع‌ها و استرات‌های لوله‌ای فولادی",
+      "جک‌های پیش‌بارگذاری استرات",
+      "مهاربندی گوشه گود"
+    ]
+  },
+  {
+    "id": "v078",
+    "month": 3,
+    "lesson": 12,
+    "session": 1,
+    "topic": "Pile Caps & Raft Foundations",
+    "term": "Pile Cap",
+    "pronunciation": "payl kap",
+    "persian": "سرشمع (پایل کپ)",
+    "collocations": [
+      "pile embedment into cap",
+      "bottom mat reinforcement",
+      "mass concrete pour"
+    ],
+    "example": "Confirm each pile head projects 100 mm cleanly into the pile cap soffit per the drawings.",
+    "collocationPersian": [
+      "مدفون‌شدن سر شمع داخل سرشمع",
+      "شبکه آرماتور پایین",
+      "بتن‌ریزی حجیم (Mass Concrete)"
+    ]
+  },
+  {
+    "id": "v079",
+    "month": 3,
+    "lesson": 12,
+    "session": 1,
+    "topic": "Pile Caps & Raft Foundations",
+    "term": "Raft / Mat Foundation",
+    "pronunciation": "raft / mat fown-DAY-shun",
+    "persian": "فونداسیون گسترده (رادیه)",
+    "collocations": [
+      "continuous raft pour",
+      "pour sequence plan",
+      "chair bars for top mat"
+    ],
+    "example": "Review the concrete delivery rate and backup pump plan prior to a 1,200 m³ raft pour.",
+    "collocationPersian": [
+      "بتن‌ریزی پیوسته فونداسیون گسترده",
+      "برنامه توالی بتن‌ریزی",
+      "خرک‌های نگهدارنده شبکه بالایی"
+    ]
+  },
+  {
+    "id": "v080",
+    "month": 3,
+    "lesson": 12,
+    "session": 2,
+    "topic": "Pile Caps & Raft Foundations",
+    "term": "Thermal Cracking & Thermocouples",
+    "pronunciation": "THER-mul KRAK-ing",
+    "persian": "ترک حرارتی بتن حجیم و ترموکوپل",
+    "collocations": [
+      "core-to-surface temperature differential",
+      "max 20°C differential",
+      "insulated curing blankets"
+    ],
+    "example": "Monitor embedded thermocouples every 6 hours to keep core-to-surface differential below 20°C.",
+    "collocationPersian": [
+      "اختلاف دمای مغز و سطح بتن",
+      "حداکثر ۲۰ درجه اختلاف دما",
+      "پتوهای عایق عمل‌آوری بتن"
+    ]
+  },
+  {
+    "id": "v081",
+    "month": 3,
+    "lesson": 12,
+    "session": 2,
+    "topic": "Pile Caps & Raft Foundations",
+    "term": "Shear Key & Starter Bars",
+    "pronunciation": "sheer kee / STAR-ter barz",
+    "persian": "کلید برشی و میلگردهای انتظار",
+    "collocations": [
+      "roughened construction joint",
+      "rebar dowel alignment",
+      "protect starter bars"
+    ],
+    "example": "Form a 50 mm shear key along the retaining wall kicker and cap all protruding starter bars.",
+    "collocationPersian": [
+      "درز اجرایی زبرشده",
+      "تراز و هم‌محوری میلگردهای انتظار",
+      "محافظت از میلگردهای ریشه"
+    ]
+  },
+  {
+    "id": "v082",
+    "month": 3,
+    "lesson": 12,
+    "session": 3,
+    "topic": "Pile Caps & Raft Foundations",
+    "term": "Hydrostatic Uplift",
+    "pronunciation": "hay-dro-STAT-ik UP-lift",
+    "persian": "نیروی شناوری آب زیرزمینی",
+    "collocations": [
+      "tension piles",
+      "anti-flotation check",
+      "keep pumps running"
+    ],
+    "example": "Do not switch off dewatering pumps until enough dead weight is built to resist hydrostatic uplift.",
+    "collocationPersian": [
+      "شمع‌های کششی (مقاوم در برابر بالاآمدگی)",
+      "کنترل شناورشدن سازه (آپلیفت)",
+      "روشن نگه‌داشتن مداوم پمپ‌ها"
+    ]
+  },
+  {
+    "id": "v083",
+    "month": 3,
+    "lesson": 12,
+    "session": 3,
+    "topic": "Pile Caps & Raft Foundations",
+    "term": "Kicker / Curb",
+    "pronunciation": "KIK-er / kerb",
+    "persian": "پاشنه بتن‌ریزی دیوار (کیکر)",
+    "collocations": [
+      "75 mm monolithic kicker",
+      "waterstop alignment",
+      "prevent grout leakage"
+    ],
+    "example": "Cast the 75 mm wall kicker monolithically with the raft slab to avoid a weak base joint.",
+    "collocationPersian": [
+      "کیکر یکپارچه ۷۵ میلی‌متری",
+      "هم‌راستایی نوار واتراستاپ",
+      "جلوگیری از نشت شیره بتن"
+    ]
+  },
+  {
+    "id": "v084",
+    "month": 3,
+    "lesson": 12,
+    "session": 3,
+    "topic": "Pile Caps & Raft Foundations",
+    "term": "Construction Joint (CJ)",
+    "pronunciation": "kon-STRUK-shun joynt",
+    "persian": "درز اجرایی بتن‌ریزی",
+    "collocations": [
+      "approved pour strip",
+      "stop-end mesh",
+      "bonding agent / green-cutting"
+    ],
+    "example": "Locate construction joints strictly at one-third span low-shear zones approved by the Engineer.",
+    "collocationPersian": [
+      "نوار جبرانی بتن‌ریزی مصوب",
+      "توری مشبک انتهای قطع بتن",
+      "چسب بتن یا واترجت سطح بتن تازه"
+    ]
+  }
+]

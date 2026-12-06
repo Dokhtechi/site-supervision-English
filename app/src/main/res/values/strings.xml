@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">SiteEng</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_vocab">Vocab</string>
+    <string name="nav_moms">MoMs</string>
+    <string name="nav_roleplay">Speak</string>
+    <string name="nav_docs">Docs</string>
+    <string name="nav_phrasebook">Phrases</string>
+    <string name="mode_offline">Offline Mode</string>
+    <string name="mode_online_ai">Online AI</string>
+    <string name="cd_hero_banner">Civil engineering site supervision blueprint illustration</string>
+    <string name="cd_roleplay_banner">Site engineers discussing blueprints illustration</string>
+    <string name="cd_speak_phrase">Listen to English pronunciation</string>
+    <string name="cd_voice_input">Speak your response</string>
+    <string name="cd_bookmark">Bookmark phrase</string>
+    <string name="cd_mark_mastered">Toggle mastered status</string>
+    <string name="cd_copy_text">Copy text to clipboard</string>
+    <string name="cd_share_text">Share or export document</string>
+    <string name="cd_save_draft">Save draft locally</string>
+    <string name="cd_delete_draft">Delete saved draft</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_toggle_persian">Toggle Persian usage notes</string>
+    <string name="cd_toggle_theme">Toggle dark theme</string>
+    <string name="cd_toggle_offline_override">Toggle forced offline mode</string>
+    <string name="cd_open_settings">Open settings and Persian study guide</string>
+</resources>

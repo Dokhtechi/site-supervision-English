@@ -1,0 +1,498 @@
+{
+  "cases": [
+    {
+      "id": "ipc_case_01",
+      "caseNumber": 1,
+      "title": "Unapproved Variation Order Hidden Inside IPC #07",
+      "ipcRef": "IPC-07 / Civil Package A",
+      "contractorName": "Al-Noor Civil Contracting",
+      "summaryContext": "The Contractor submitted IPC #07 for $146,850 covering structural foundation and excavation works. Audit the 4 BOQ rows below and spot the non-payable claim.",
+      "boqItems": [
+        {
+          "itemNo": "2.01",
+          "description": "Bulk Excavation in Ordinary Soil",
+          "unit": "m³",
+          "contractQty": 4500.0,
+          "previousQty": 3200.0,
+          "claimedCurrentQty": 800.0,
+          "unitRateUsd": 14.0,
+          "siteStatusNote": "Joint survey sheet #18 signed by Consultant Surveyor; within Contract BOQ.",
+          "hasDiscrepancy": false,
+          "discrepancyExplanation": "Compliant: backed by signed joint survey sheet #18 and total (4,000 m³) is within Contract Qty (4,500 m³)."
+        },
+        {
+          "itemNo": "2.04",
+          "description": "Blinding Concrete C15 (100 mm thick)",
+          "unit": "m³",
+          "contractQty": 420.0,
+          "previousQty": 260.0,
+          "claimedCurrentQty": 95.0,
+          "unitRateUsd": 110.0,
+          "siteStatusNote": "WIR-114 approved; slump and 7-day cube tests passed.",
+          "hasDiscrepancy": false,
+          "discrepancyExplanation": "Compliant: approved WIR-114 and passing QA/QC test records attached."
+        },
+        {
+          "itemNo": "VO-04*",
+          "description": "Extra Dewatering & Wellpoint Pumping (Zone C)",
+          "unit": "LS",
+          "contractQty": 0.0,
+          "previousQty": 0.0,
+          "claimedCurrentQty": 1.0,
+          "unitRateUsd": 34500.0,
+          "siteStatusNote": "No Engineer's Variation Instruction issued; Contractor submitted cost proposal 3 days ago (under review).",
+          "hasDiscrepancy": true,
+          "discrepancyExplanation": "DISCREPANCY: Item VO-04* has 0 Contract Qty and NO approved written Variation Order. An unapproved VO proposal cannot be certified in an IPC."
+        },
+        {
+          "itemNo": "3.02",
+          "description": "High-Yield Deformed Rebar (BS 4449)",
+          "unit": "Ton",
+          "contractQty": 380.0,
+          "previousQty": 140.0,
+          "claimedCurrentQty": 45.0,
+          "unitRateUsd": 1180.0,
+          "siteStatusNote": "Mill certificates verified; WIR-119 signed off; bar bending schedule matched.",
+          "hasDiscrepancy": false,
+          "discrepancyExplanation": "Compliant: WIR-119 and BBS backup measurements are complete."
+        }
+      ],
+      "discrepancyQuestion": "Which BOQ item must be deducted from IPC #07, and what exact English audit comment should you write on the IPC Review Sheet?",
+      "auditCommentOptions": [
+        {
+          "id": "ipc_c1_a",
+          "qualityTag": "Too Weak / Risky",
+          "commentText": "Item VO-04* looks reasonable because pumps were on site. Certified on account subject to future VO approval.",
+          "feedback": "Error! Certifying an unapproved Variation Order 'on account' violates Sub-Clause 13.3 and creates unauthorized Employer expenditure.",
+          "isCorrect": false
+        },
+        {
+          "id": "ipc_c1_b",
+          "qualityTag": "Too Aggressive / Unprofessional",
+          "commentText": "Item VO-04* is completely rejected forever because the Contractor tried to sneak an unapproved bill into IPC #07.",
+          "feedback": "Unprofessional wording. You must keep IPC remarks strictly factual and contractual without accusing the Contractor of 'sneaking' items.",
+          "isCorrect": false
+        },
+        {
+          "id": "ipc_c1_c",
+          "qualityTag": "Exact Contractual Audit Comment",
+          "commentText": "Item VO-04* ($34,500) is omitted from IPC #07 as no formal written Variation Order or Engineer's Determination has been approved to date. Resubmission may only be considered upon formal VO approval under Sub-Clause 13.3.",
+          "feedback": "Spot on! Clear, objective, cites the exact dollar deduction, states the contractual reason, and defines the condition for future consideration.",
+          "isCorrect": true
+        }
+      ],
+      "persianAuditNote": "هیچ آیتم تغییر کار (VO) که هنوز دستور تغییر کتبی و تایید رسمی مهندس مشاور و کارفرما را نگرفته، نباید در صورت‌وضعیت (IPC) گواهی شود. از واژه «omitted / deducted pending formal VO approval» استفاده کنید.",
+      "recommendedRedPenComment": "Item VO-04* ($34,500) is deducted from IPC #07 pending formal written Variation Order approval under Sub-Clause 13.3."
+    },
+    {
+      "id": "ipc_case_02",
+      "caseNumber": 2,
+      "title": "Structural Concrete Claimed With Open NCR & Pending Cube Tests",
+      "ipcRef": "IPC-11 / Superstructure Tower B",
+      "contractorName": "Meridian Structural Works",
+      "summaryContext": "The Contractor claimed 100% of Level 4 columns and transfer slab concrete in IPC #11. Check the Site Status / QA-QC notes carefully before certifying.",
+      "boqItems": [
+        {
+          "itemNo": "4.01",
+          "description": "Concrete Grade C40 – Level 4 Columns",
+          "unit": "m³",
+          "contractQty": 600.0,
+          "previousQty": 380.0,
+          "claimedCurrentQty": 110.0,
+          "unitRateUsd": 185.0,
+          "siteStatusNote": "NCR-024 OPEN for severe honeycombing on Columns C-08 & C-11; 28-day cube test for Batch #44 failed (34.2 MPa < 40 MPa).",
+          "hasDiscrepancy": true,
+          "discrepancyExplanation": "DISCREPANCY: Open structural NCR-024 AND failed 28-day compressive cube test (34.2 MPa vs 40 MPa). Non-conforming concrete must be held back until rectified and verified."
+        },
+        {
+          "itemNo": "4.03",
+          "description": "Formwork to Soffits of Level 4 Slab",
+          "unit": "m²",
+          "contractQty": 2800.0,
+          "previousQty": 1900.0,
+          "claimedCurrentQty": 450.0,
+          "unitRateUsd": 38.0,
+          "siteStatusNote": "WIR-204 signed off; falsework shoring verified by Structural Engineer.",
+          "hasDiscrepancy": false,
+          "discrepancyExplanation": "Compliant: formwork inspection WIR-204 is fully approved."
+        },
+        {
+          "itemNo": "4.05",
+          "description": "Waterstop PVC 250 mm at Construction Joints",
+          "unit": "m",
+          "contractQty": 900.0,
+          "previousQty": 520.0,
+          "claimedCurrentQty": 180.0,
+          "unitRateUsd": 22.0,
+          "siteStatusNote": "MAR-019 approved; installed length verified in WIR-206.",
+          "hasDiscrepancy": false,
+          "discrepancyExplanation": "Compliant: material approval and installation WIR verified."
+        }
+      ],
+      "discrepancyQuestion": "How should you treat Item 4.01 (Level 4 Columns Concrete) in IPC #11?",
+      "auditCommentOptions": [
+        {
+          "id": "ipc_c2_a",
+          "qualityTag": "Too Weak / Risky",
+          "commentText": "Certified 100% of Item 4.01 now; Contractor promised to repair NCR-024 next week.",
+          "feedback": "Error! Once paid, the Consultant loses commercial leverage to enforce structural core testing and NCR rectification.",
+          "isCorrect": false
+        },
+        {
+          "id": "ipc_c2_b",
+          "qualityTag": "Too Aggressive / Over-Broad",
+          "commentText": "Reject the entire IPC #11 including formwork and waterstops until the Contractor fixes the columns.",
+          "feedback": "Incorrect under FIDIC! You must NOT withhold payment for compliant items (4.03 & 4.05); withhold ONLY the non-conforming portion or estimated rectification value.",
+          "isCorrect": false
+        },
+        {
+          "id": "ipc_c2_c",
+          "qualityTag": "Exact Contractual Audit Comment",
+          "commentText": "Payment for the affected portion of Item 4.01 (Batch #44 & Columns C-08/C-11) is withheld under Sub-Clause 14.6 pending closure of NCR-024 and passing structural core test verification. Compliant items 4.03 and 4.05 are certified as verified.",
+          "feedback": "Textbook Resident Engineer practice! Withholds ONLY the defective/unverified concrete under Sub-Clause 14.6 while fairly certifying compliant works.",
+          "isCorrect": true
+        }
+      ],
+      "persianAuditNote": "نکته کلیدی قراردادی: در صورت وجود NCR باز یا رد شدن تست ۲۸ روزه بتن، نباید کل صورت‌وضعیت را مسدود کنید؛ بلکه فقط مبلغ مربوط به بخش معیوب (تحت بند ۱۴.۶ فیدیک) را تا رفع کامل NCR و پاس شدن تست کرگیری نگه دارید (Withhold).",
+      "recommendedRedPenComment": "Affected concrete volume under Item 4.01 is withheld pending NCR-024 closure and passing core test results under Sub-Clause 14.6."
+    },
+    {
+      "id": "ipc_case_03",
+      "caseNumber": 3,
+      "title": "Overpayment Claimed on Incomplete Milestone & Exceeded BOQ Qty",
+      "ipcRef": "IPC-14 / Roadworks & Drainage",
+      "contractorName": "Horizon Infrastructure LLC",
+      "summaryContext": "The Contractor is claiming 100% completion on Storm Drain Manholes and has exceeded Contract Qty on Granular Sub-Base without a Variation Order.",
+      "boqItems": [
+        {
+          "itemNo": "5.01",
+          "description": "Granular Sub-Base Course (200 mm compacted)",
+          "unit": "m³",
+          "contractQty": 1200.0,
+          "previousQty": 980.0,
+          "claimedCurrentQty": 340.0,
+          "unitRateUsd": 42.0,
+          "siteStatusNote": "Cumulative claimed = 1,320 m³ (+120 m³ over Contract Qty 1,200 m³); no Variation Order approved for overrun.",
+          "hasDiscrepancy": true,
+          "discrepancyExplanation": "DISCREPANCY #1: Cumulative Qty (980 + 340 = 1,320 m³) exceeds Contract Qty (1,200 m³) by 120 m³ without an approved Variation / re-measurement justification."
+        },
+        {
+          "itemNo": "5.04",
+          "description": "Precast Concrete Storm Manholes (Complete with Cover & Testing)",
+          "unit": "No.",
+          "contractQty": 16.0,
+          "previousQty": 8.0,
+          "claimedCurrentQty": 8.0,
+          "unitRateUsd": 2400.0,
+          "siteStatusNote": "Only precast rings installed for the last 4 manholes; heavy-duty ductile iron covers, benching, and hydrostatic leakage tests NOT completed.",
+          "hasDiscrepancy": true,
+          "discrepancyExplanation": "DISCREPANCY #2: BOQ unit rate covers 'Complete with Cover & Testing'. Claiming 100% for 4 incomplete manholes creates an overpayment; certify only 60–70% pro-rata or hold until testing passes."
+        },
+        {
+          "itemNo": "5.06",
+          "description": "Precast Concrete Kerbstones (150x300 mm)",
+          "unit": "m",
+          "contractQty": 1800.0,
+          "previousQty": 1100.0,
+          "claimedCurrentQty": 350.0,
+          "unitRateUsd": 26.0,
+          "siteStatusNote": "Alignment and haunching approved under WIR-312.",
+          "hasDiscrepancy": false,
+          "discrepancyExplanation": "Compliant: within Contract Qty and backed by WIR-312."
+        }
+      ],
+      "discrepancyQuestion": "Which audit remark correctly addresses BOTH the Contract Qty overrun (Item 5.01) and incomplete manholes (Item 5.04)?",
+      "auditCommentOptions": [
+        {
+          "id": "ipc_c3_a",
+          "qualityTag": "Too Weak / Risky",
+          "commentText": "Both items are almost done, so approve 1,320 m³ sub-base and all 8 manholes to help the Contractor's cash flow.",
+          "feedback": "Error! Paying above Contract Qty without authorization and paying 100% for untested, coverless manholes exposes the Employer to severe financial loss.",
+          "isCorrect": false
+        },
+        {
+          "id": "ipc_c3_b",
+          "qualityTag": "Too Harsh / Zero Payment",
+          "commentText": "Zero payment for Item 5.01 and zero payment for all 8 manholes in Item 5.04 until everything is 100% finished.",
+          "feedback": "Overly punitive! Four of the 8 manholes ARE complete, and 220 m³ of Item 5.01 IS within Contract Qty. Always certify the verified compliant portion fairly.",
+          "isCorrect": false
+        },
+        {
+          "id": "ipc_c3_c",
+          "qualityTag": "Exact Contractual Audit Comment",
+          "commentText": "Item 5.01 is capped at Contract Qty (220 m³ certified this period; 120 m³ overrun deducted pending re-measurement & VO verification). Item 5.04 is reduced to 4 fully tested manholes plus 60% partial valuation on 4 incomplete manholes pending covers, benching, and hydrostatic test sign-off.",
+          "feedback": "Master-level QS/RE auditing! Caps the overrun strictly at Contract Qty and applies fair pro-rata valuation on incomplete milestones.",
+          "isCorrect": true
+        }
+      ],
+      "persianAuditNote": "در صورت‌وضعیت هرگز بالاتر از مقدار پیمان (Contract Qty) بدون تاییدیه تغییر مقادیر پرداخت نکنید؛ و برای آیتم‌های ناقص (مثل منهول بدون دریچه و تست آب‌بندی)، یا فقط بخش تکمیل‌شده را تایید کنید یا درصد منطقی پیشرفت جزئی (Partial Pro-rata Valuation) اعمال نمایید.",
+      "recommendedRedPenComment": "Item 5.01 capped at Contract Qty (120 m³ overrun withheld pending VO); Item 5.04 adjusted to partial valuation pending covers and hydrostatic leakage tests."
+    },
+    {
+      "id": "ipc_case_04",
+      "caseNumber": 4,
+      "title": "Missing Backup Measurement Sheets & Unverified Materials on Site",
+      "ipcRef": "IPC-16 / MEP & Finishing Works",
+      "contractorName": "Apex Build Partners",
+      "summaryContext": "The Contractor claimed 1,450 m² of ceramic floor tiling with no joint measurement sheets, plus $58,000 for Materials on Site (MOS) without invoices or title proof.",
+      "boqItems": [
+        {
+          "itemNo": "6.02",
+          "description": "Porcelain Floor Tiling (600x600 mm) incl. Adhesive",
+          "unit": "m²",
+          "contractQty": 3200.0,
+          "previousQty": 1200.0,
+          "claimedCurrentQty": 1450.0,
+          "unitRateUsd": 54.0,
+          "siteStatusNote": "No joint measurement sheets or marked-up floor plans attached; Consultant walk-through estimates ~900 m² actually laid.",
+          "hasDiscrepancy": true,
+          "discrepancyExplanation": "DISCREPANCY #1: Missing signed backup measurement sheets and apparent 550 m² overclaim compared to actual site walk-through."
+        },
+        {
+          "itemNo": "MOS-03",
+          "description": "Materials on Site – Chilled Water Pumps (4 Units)",
+          "unit": "LS",
+          "contractQty": 1.0,
+          "previousQty": 0.0,
+          "claimedCurrentQty": 1.0,
+          "unitRateUsd": 58000.0,
+          "siteStatusNote": "Pumps delivered to laydown yard, but NO paid supplier invoice, NO Transfer of Ownership certificate, and NO weatherproof storage protection.",
+          "hasDiscrepancy": true,
+          "discrepancyExplanation": "DISCREPANCY #2: Materials on Site (Sub-Clause 14.5) requires proof of ownership/paid invoice, MAR compliance, and proper protected storage before certification."
+        },
+        {
+          "itemNo": "6.05",
+          "description": "Internal Gypsum Plastering (15 mm)",
+          "unit": "m²",
+          "contractQty": 5400.0,
+          "previousQty": 3100.0,
+          "claimedCurrentQty": 920.0,
+          "unitRateUsd": 18.0,
+          "siteStatusNote": "Joint measurement sheet MS-41 signed; WIR-402 approved.",
+          "hasDiscrepancy": false,
+          "discrepancyExplanation": "Compliant: signed MS-41 backup measurements and approved WIR-402 attached."
+        }
+      ],
+      "discrepancyQuestion": "What exact red-pen comment protects the Employer on both Item 6.02 and MOS-03?",
+      "auditCommentOptions": [
+        {
+          "id": "ipc_c4_a",
+          "qualityTag": "Too Weak / Risky",
+          "commentText": "Approve 1,450 m² tiling and MOS-03 since the pumps are physically visible in the yard.",
+          "feedback": "Dangerous! Without Transfer of Ownership proof and paid invoices, the unpaid supplier can legally repossess pumps the Employer already paid for!",
+          "isCorrect": false
+        },
+        {
+          "id": "ipc_c4_b",
+          "qualityTag": "Vague / Unclear",
+          "commentText": "Check tiling numbers again and send some pump documents later.",
+          "feedback": "Too vague! An IPC audit comment must specify exact certified vs. omitted amounts and the exact contractual documents required.",
+          "isCorrect": false
+        },
+        {
+          "id": "ipc_c4_c",
+          "qualityTag": "Exact Contractual Audit Comment",
+          "commentText": "Item 6.02 is omitted pending signed joint backup measurement sheets and marked-up floor plans reconciling actual laid area. Item MOS-03 ($58,000) is withheld under Sub-Clause 14.5 pending paid supplier invoices, vesting/ownership certificate, MAR approval, and compliant covered storage.",
+          "feedback": "Flawless! Protects the Employer against both unmeasured overclaims and supplier title risk on Materials on Site.",
+          "isCorrect": true
+        }
+      ],
+      "persianAuditNote": "برای مصالح پای کار (Materials on Site) طبق بند ۱۴.۵ فیدیک، صرفاً دیدن مصالح در کارگاه کافی نیست؛ فاکتور پرداخت‌شده، گواهی انتقال مالکیت (Vesting Certificate) و انبارداری استاندارد پیش‌شرط الزامی پرداخت است.",
+      "recommendedRedPenComment": "Item 6.02 withheld pending signed joint backup measurement sheets; MOS-03 withheld under Sub-Clause 14.5 pending paid invoices, vesting certificate, and protected storage."
+    }
+  ],
+  "redPenPhrases": [
+    {
+      "id": "redpen_ipc_01",
+      "category": "IPC_DEDUCTIONS",
+      "title": "Deduct Quantity Exceeding Contract BOQ",
+      "englishComment": "Claimed cumulative quantity exceeds the Contract BOQ limit; payment is capped at the approved BOQ quantity pending formal Variation authorization.",
+      "persianWeightNote": "پرداخت را دقیقاً در سقف مقدار قرارداد متوقف می‌کند و مازاد را منوط به تصویب رسمی تغییر مقادیر (VO) می‌نماید.",
+      "whenToUse": "When Previous + Current Qty > Contract Qty without an approved VO."
+    },
+    {
+      "id": "redpen_ipc_02",
+      "category": "IPC_DEDUCTIONS",
+      "title": "Withhold Payment Due to Open NCR",
+      "englishComment": "Payment for this line item is withheld under Sub-Clause 14.6 pending full rectification and formal close-out of NCR No. [__].",
+      "persianWeightNote": "استناد مستقیم به بند ۱۴.۶ قرارداد برای نگه داشتن پرداخت کار معیوب تا زمان بسته شدن رسمی NCR.",
+      "whenToUse": "When claimed work has an open Non-Conformance Report."
+    },
+    {
+      "id": "redpen_ipc_03",
+      "category": "IPC_DEDUCTIONS",
+      "title": "Omit Unapproved Variation Order",
+      "englishComment": "Unapproved Variation item [VO-__] is omitted from this IPC as no written Engineer's Instruction or agreed valuation exists to date.",
+      "persianWeightNote": "حذف قاطع ادعای تغییر کار تاییدنشده بدون ایجاد تعهد ضمنی مالی.",
+      "whenToUse": "When Contractor inserts pending or verbal VOs into an IPC."
+    },
+    {
+      "id": "redpen_ipc_04",
+      "category": "IPC_DEDUCTIONS",
+      "title": "Reject Missing Backup Measurement Sheets",
+      "englishComment": "Quantity cannot be certified due to missing jointly signed backup measurement sheets and marked-up as-built/location sketches.",
+      "persianWeightNote": "بدون صورت‌مجلس متره مشترک امضاشده و کروکی محل اجرا، مقدار ادعایی گواهی نمی‌شود.",
+      "whenToUse": "When Contractor submits lump numbers with zero calculation backup."
+    },
+    {
+      "id": "redpen_ipc_05",
+      "category": "IPC_DEDUCTIONS",
+      "title": "Reduce Overstated Milestone Percentage",
+      "englishComment": "Claimed completion percentage is reduced from [__]% to [__]% to reflect actual verified progress on site; remaining balance is held pending commissioning and testing.",
+      "persianWeightNote": "کاهش درصد ادعایی پیمانکار به میزان واقعی پیشرفت و حفظ باقیمانده تا زمان تست و راه‌اندازی.",
+      "whenToUse": "When Contractor claims 100% on partially installed elements."
+    },
+    {
+      "id": "redpen_ipc_06",
+      "category": "IPC_DEDUCTIONS",
+      "title": "Withhold Missing QA/QC Test Certificates",
+      "englishComment": "Certification is deferred until passing 28-day concrete cube results / FDT compaction reports and approved WIRs are attached to the IPC backup.",
+      "persianWeightNote": "تعلیق تایید مالی تا ارائه جواب قبولی آزمایش‌های کنترل کیفیت و WIR تاییدشده.",
+      "whenToUse": "When concrete or earthworks are claimed without passed lab tests."
+    },
+    {
+      "id": "redpen_ipc_07",
+      "category": "IPC_DEDUCTIONS",
+      "title": "Reject Materials on Site Without Title Proof",
+      "englishComment": "Materials on Site (MOS) claim is disallowed under Sub-Clause 14.5 due to missing paid supplier invoices, vesting certificate, and compliant covered storage.",
+      "persianWeightNote": "رد ادعای مصالح پای کار به دلیل نبود سند مالکیت، فاکتور تسویه‌شده یا انبارداری غیراستاندارد.",
+      "whenToUse": "When MOS lacks ownership transfer proof or sits unprotected outdoors."
+    },
+    {
+      "id": "redpen_ipc_08",
+      "category": "IPC_DEDUCTIONS",
+      "title": "Apply Provisional Contra-Charge Deduction",
+      "englishComment": "A provisional deduction of $[__] is applied for unresolved third-party/site damages and housekeeping rectification carried out by others.",
+      "persianWeightNote": "کسر موقت هزینه خسارت یا کارهای اصلاحی انجام‌شده توسط دیگران از صورت‌وضعیت پیمانکار.",
+      "whenToUse": "When Contractor ignores written notices to repair damage caused by their crew."
+    },
+    {
+      "id": "redpen_rep_01",
+      "category": "PROGRESS_REPORTS",
+      "title": "Challenge Inflated Manpower Count",
+      "englishComment": "Reported manpower (84 workers) conflicts with Consultant's independent headcount (59 workers at 09:30 hrs). Revise the Daily Report to reflect actual verified site attendance.",
+      "persianWeightNote": "مقایسه آمار نفرات گزارش پیمانکار با آمار مستقل مشاور؛ جلوی ادعای دروغین منابع انسانی در آینده را می‌گیرد.",
+      "whenToUse": "When Daily Report inflates labor numbers."
+    },
+    {
+      "id": "redpen_rep_02",
+      "category": "PROGRESS_REPORTS",
+      "title": "Flag Unreported Critical-Path Slippage",
+      "englishComment": "The Monthly Progress Report omits a 14-day negative float on the critical path (Substructure Tower A). Update the narrative and attach a realistic Recovery Program.",
+      "persianWeightNote": "افشای تاخیر پنهان‌شده در مسیر بحرانی گزارش ماهانه و الزام پیمانکار به ارائه برنامه جبرانی.",
+      "whenToUse": "When Monthly Report paints an overly optimistic schedule picture."
+    },
+    {
+      "id": "redpen_rep_03",
+      "category": "PROGRESS_REPORTS",
+      "title": "Reject Vague Progress Descriptions",
+      "englishComment": "Vague entries such as 'concrete works ongoing' are not acceptable. Specify exact gridlines, levels, pour volumes (m³), and corresponding WIR numbers.",
+      "persianWeightNote": "جلوگیری از گزارش‌های کلی‌گویی‌شده؛ الزام به ثبت آکس، تراز، حجم دقیق و شماره WIR.",
+      "whenToUse": "When Daily Report lacks measurable locations or quantities."
+    },
+    {
+      "id": "redpen_rep_04",
+      "category": "PROGRESS_REPORTS",
+      "title": "Challenge Unsubstantiated Weather Delay",
+      "englishComment": "Weather stoppage claimed for 4 hours on Tuesday is not supported by site anemometer/rainfall logs; light rain lasted 35 minutes only. Amend the delay log accordingly.",
+      "persianWeightNote": "رد ادعای اغراق‌شده تاخیر جوی با استناد به ثبت واقعی زمان بارندگی یا باد در کارگاه.",
+      "whenToUse": "When Contractor exaggerates rain/wind downtime to build an EOT file."
+    },
+    {
+      "id": "redpen_rep_05",
+      "category": "PROGRESS_REPORTS",
+      "title": "Note Missing Equipment & Breakdown Log",
+      "englishComment": "Daily Report fails to log that Tower Crane #2 was out of service for 6 hours due to mechanical failure. All plant breakdowns must be recorded accurately.",
+      "persianWeightNote": "ثبت دقیق خرابی ماشین‌آلات پیمانکار برای جلوگیری از نسبت دادن تاخیر ناشی از خرابی تجهیزات به کارفرما.",
+      "whenToUse": "When Contractor hides equipment downtime in daily logs."
+    },
+    {
+      "id": "redpen_rep_06",
+      "category": "PROGRESS_REPORTS",
+      "title": "Require Updated Submittal & NCR Register",
+      "englishComment": "The Monthly Report is returned as incomplete: the Material Submittal Log, RFI Tracker, and Open NCR Register have not been updated to the cut-off date.",
+      "persianWeightNote": "برگشت گزارش ماهانه به دلیل به‌روز نبودن لاگ مدارک فنی، RFI و لیست NCRهای باز.",
+      "whenToUse": "When Contractor recycles last month's logs without updating statuses."
+    },
+    {
+      "id": "redpen_rep_07",
+      "category": "PROGRESS_REPORTS",
+      "title": "Reject Self-Serving Delay Attribution",
+      "englishComment": "Consultant rejects the Contractor's unilateral statement attributing basement delay to 'pending Consultant design'. Drawing Rev. 01 was issued 19 days ahead of schedule on [Date].",
+      "persianWeightNote": "رد فوری ادعاهای یک‌طرفه پیمانکار که سعی می‌کند تاخیر خود را در گزارش ماهانه به گردن مشاور بیندازد.",
+      "whenToUse": "When Contractor slips blame against Consultant into Monthly Report text."
+    },
+    {
+      "id": "redpen_rep_08",
+      "category": "PROGRESS_REPORTS",
+      "title": "Require Geo-Tagged Progress Photos",
+      "englishComment": "Progress photographs must be date-stamped, clearly captioned by gridline/elevation, and reflect actual cut-off date conditions rather than prior-month images.",
+      "persianWeightNote": "الزام به ارائه عکس‌های دارای تاریخ و توضیح آکس دقیق تا عکس‌های ماه قبل مجدداً استفاده نشوند.",
+      "whenToUse": "When Monthly Report reuses old or unlabeled site photos."
+    },
+    {
+      "id": "redpen_mom_01",
+      "category": "MOM_ACTIONS",
+      "title": "Binding Recovery Program Action Item",
+      "englishComment": "ACTION [Contractor PM – Due: Thu 15 May]: Submit a fully resourced Recovery Program detailing night-shift crews and additional formwork sets to recover the 12-day structural slippage.",
+      "persianWeightNote": "ثبت اقدام الزام‌آور با مسئول مشخص (PM پیمانکار)، تاریخ دقیق و جزئیات منابع لازم در صورتجلسه.",
+      "whenToUse": "Recording schedule recovery commitments in Weekly MoM."
+    },
+    {
+      "id": "redpen_mom_02",
+      "category": "MOM_ACTIONS",
+      "title": "Binding NCR Close-Out Deadline",
+      "englishComment": "ACTION [Contractor QA/QC Manager – Due: Mon 19 May]: Submit structural Repair Method Statement and non-shrink grout datasheet to close out NCR-024 prior to any follow-on works.",
+      "persianWeightNote": "تعیین مهلت قطعی برای بستن NCR و مشروط کردن کارهای بعدی به رفع آن.",
+      "whenToUse": "Tracking open NCRs in site meetings."
+    },
+    {
+      "id": "redpen_mom_03",
+      "category": "MOM_ACTIONS",
+      "title": "Binding Shop Drawing Resubmission",
+      "englishComment": "ACTION [Contractor Technical Office – Due: Wed 21 May]: Resubmit MEP coordination shop drawings (Rev. 02) incorporating all Consultant comments from Transmittal TR-088.",
+      "persianWeightNote": "الزام دفتر فنی پیمانکار به اصلاح و ارسال مجدد نقشه‌های کارگاهی بر اساس شماره نامه قبلی.",
+      "whenToUse": "Chasing overdue shop drawing revisions."
+    },
+    {
+      "id": "redpen_mom_04",
+      "category": "MOM_ACTIONS",
+      "title": "HSE Corrective Action & Verification",
+      "englishComment": "ACTION [Contractor HSE Officer – Immediate / Within 24 hrs]: Install compliant edge guardrails and toe-boards along Level 3 perimeter and submit photographic proof to Consultant HSE.",
+      "persianWeightNote": "دستور فوری ایمنی با مهلت ۲۴ ساعته و الزام ارائه مستند تصویری.",
+      "whenToUse": "Recording urgent HSE defects in Weekly Progress MoM."
+    },
+    {
+      "id": "redpen_mom_05",
+      "category": "MOM_ACTIONS",
+      "title": "Joint Measurement Reconciliation",
+      "englishComment": "ACTION [Contractor QS & Consultant QS – Due: Fri 23 May]: Conduct joint site re-measurement for Zones A–C excavation to finalize IPC #09 backup sheets without further delay.",
+      "persianWeightNote": "تعیین تکلیف مشترک مترورهای طرفین با تاریخ قطعی برای رفع اختلاف مقادیر صورت‌وضعیت.",
+      "whenToUse": "Resolving disputed BOQ quantities before IPC cut-off."
+    },
+    {
+      "id": "redpen_mom_06",
+      "category": "MOM_ACTIONS",
+      "title": "Long-Lead Material Procurement Tracking",
+      "englishComment": "ACTION [Contractor Procurement – Due: Next Weekly Meeting]: Provide confirmed factory dispatch letters and bill of lading dates for switchgear and chiller units.",
+      "persianWeightNote": "الزام پیمانکار به ارائه مدارک واقعی حمل و ارسال کارخانه برای تجهیزات دیرتحویل (Long-Lead).",
+      "whenToUse": "Preventing last-minute procurement excuses."
+    },
+    {
+      "id": "redpen_mom_07",
+      "category": "MOM_ACTIONS",
+      "title": "Protective MoM Claim Non-Admission Clause",
+      "englishComment": "RECORDED NOTE [Without Prejudice]: Consultant noted Contractor's verbal mention of potential EOT; no entitlement is recognized unless formally notified and substantiated under Sub-Clause 20.1.",
+      "persianWeightNote": "بند طلایی محافظتی در صورتجلسه: ثبت شفاهی ادعا به معنی پذیرش استحقاق نیست و نیازمند تشریفات بند ۲۰.۱ است.",
+      "whenToUse": "Whenever Contractor raises a verbal claim during a meeting."
+    },
+    {
+      "id": "redpen_mom_08",
+      "category": "MOM_ACTIONS",
+      "title": "MoM Accuracy & Deemed Acceptance Clause",
+      "englishComment": "DISTRIBUTION NOTE: Any factual comments on these Minutes of Meeting must be submitted in writing within 3 working days of issue; otherwise, the Minutes shall be deemed an accurate and binding record.",
+      "persianWeightNote": "بند استاندارد پایان صورتجلسه: در صورت عدم اعتراض کتبی ظرف ۳ روز کاری، متن صورتجلسه قطعی و لازم‌الاجرا تلقی می‌شود.",
+      "whenToUse": "Closing every Weekly Site Progress MoM."
+    }
+  ]
+}

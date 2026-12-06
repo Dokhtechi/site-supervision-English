@@ -1,0 +1,1784 @@
+[
+  {
+    "id": "mom_28",
+    "week": 28,
+    "code": "WPM-028",
+    "phase": "Phase 4: Bridges, Roads & Utilities",
+    "title": "Bridge Bearings, Elastomeric Pedestals & Girder Erection Night Window",
+    "dateLabel": "Week 28 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 55.2% | Actual 54.6% (-0.6%)",
+    "items": [
+      {
+        "itemNo": "28.1",
+        "category": "Progress & Schedule",
+        "discussion": "All 8 precast bridge girders on Span 1 were erected during the approved 01:00–05:00 AM highway closure window with zero safety incidents.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "28.2",
+        "category": "Technical & Submittals",
+        "discussion": "Elastomeric bearing pedestals on Pier 2 were leveled to ±1.5 mm using high-strength epoxy mortar, and bearing shear-test certificates were verified prior to girder seating.",
+        "actionBy": "Consultant (Struct)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "28.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Bridge deck diaphragms and continuity slab reinforcement over Pier 1 require joint survey and structural WIR approval before next week's deck casting.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 29",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "28.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Temporary transverse girder bracing frames must remain bolted until deck slab concrete reaches 75% design strength to prevent lateral girder rollover.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Until Cure",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "28.5",
+        "category": "Commercial & IPC",
+        "discussion": "Contractor submitted quotation for Variation VO-003 (additional acoustic noise barrier along Bridge Approach West). QS requested three competitive market quotations for star-rate valuation.",
+        "actionBy": "Contractor (QS)",
+        "dueDate": "Week 29",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Bearing pedestals leveled within ±1.5 mm prior to girder seating.",
+      "Three competitive market quotations required for star-rate valuation."
+    ]
+  },
+  {
+    "id": "mom_29",
+    "week": 29,
+    "code": "WPM-029",
+    "phase": "Phase 4: Bridges, Roads & Utilities",
+    "title": "Bridge Deck Waterproofing, Expansion Joints & Slip-Form Barriers",
+    "dateLabel": "Week 29 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 57.4% | Actual 56.8% (-0.6%)",
+    "items": [
+      {
+        "itemNo": "29.1",
+        "category": "Progress & Schedule",
+        "discussion": "Bridge Span 1 and Span 2 concrete deck slabs cured for 7 continuous wet days. Slip-form concrete New Jersey parapet barrier installation commences Wednesday.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 30",
+        "status": "Open"
+      },
+      {
+        "itemNo": "29.2",
+        "category": "Technical & Submittals",
+        "discussion": "Modular bridge expansion joint gap width must be preset strictly for the measured ambient bridge deck temperature on installation morning per manufacturer's thermal table.",
+        "actionBy": "Contractor (Tech)",
+        "dueDate": "Week 30",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "29.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Pull-off adhesion testing on the torch-on bridge deck waterproofing membrane achieved 1.15 MPa (exceeding the 0.8 MPa minimum). Membrane must be protected prior to asphalt paver entry.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "29.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Full perimeter fall-arrest lifelines must be maintained along bridge deck edges until permanent parapet barriers are cured and structurally continuous.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Ongoing",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "29.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 6 draft valuation reviewed; Consultant confirmed precast girders are transferred from Material-on-Site (80%) to Permanent Works (100%) upon verified deck continuity.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Week 30",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Expansion joint gap width must be preset for measured ambient temperature.",
+      "Material-on-Site deducted automatically once incorporated into Permanent Works."
+    ]
+  },
+  {
+    "id": "mom_30",
+    "week": 30,
+    "code": "WPM-030",
+    "phase": "Phase 4: Bridges, Roads & Utilities",
+    "title": "Road Sub-Base Trimming, Blue-Top Pegs & Prime Coat Application",
+    "dateLabel": "Week 30 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 59.6% | Actual 59.0% (-0.6%)",
+    "items": [
+      {
+        "itemNo": "30.1",
+        "category": "Progress & Schedule",
+        "discussion": "Main arterial road aggregate roadbase (250 mm) reached 78% completion between Chainage 0+000 and 1+600. Motor grader final blue-top trimming is underway.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 31",
+        "status": "Open"
+      },
+      {
+        "itemNo": "30.2",
+        "category": "Technical & Submittals",
+        "discussion": "Finished roadbase elevation tolerances (+0 / -15 mm) and 2.5% crossfall must be signed off via joint survey sheet before bituminous MC-70 prime coat spraying.",
+        "actionBy": "Contractor (Survey)",
+        "dueDate": "Before Prime",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "30.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "MC-70 prime coat application rate (1.1 L/m²) shall be verified by tray weight tests and cured undisturbed for 24 to 48 hours with zero construction traffic allowed over primed lanes.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 31",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "30.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Bitumen distributor operators must wear thermal-resistant gloves, face shields, and long-sleeve flame-retardant coveralls; fire extinguishers mounted on tanker.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Ongoing",
+        "status": "Open"
+      },
+      {
+        "itemNo": "30.5",
+        "category": "Commercial & IPC",
+        "discussion": "Contractor's claim CLM-001 (earlier groundwater dewatering) detailed particulars were reviewed; Consultant will issue a fair Sub-Clause 3.5 Determination next week after final consultation.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Week 31",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Zero construction traffic allowed over primed roadbase lanes.",
+      "Consultant will issue a fair Sub-Clause 3.5 Determination following consultation."
+    ]
+  },
+  {
+    "id": "mom_31",
+    "week": 31,
+    "code": "WPM-031",
+    "phase": "Phase 4: Bridges, Roads & Utilities",
+    "title": "Asphalt Binder Course Laying, Marshall Density & Echelon Paving",
+    "dateLabel": "Week 31 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 61.8% | Actual 61.3% (-0.5%)",
+    "items": [
+      {
+        "itemNo": "31.1",
+        "category": "Progress & Schedule",
+        "discussion": "Trial Asphalt Binder Course strip (150 m) passed compaction, gradation, and smoothness criteria. Full-scale paving along Eastbound lanes begins tomorrow.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 32",
+        "status": "Open"
+      },
+      {
+        "itemNo": "31.2",
+        "category": "Technical & Submittals",
+        "discussion": "Hot-mix asphalt delivery temperature must not drop below 135°C at paver screed (checked via calibrated infrared thermometer). Any cooled load under 125°C shall be rejected immediately.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Continuous",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "31.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Asphalt core extraction on Section 1 recorded 97.6% Marshall density and 72 mm compacted thickness (spec ≥ 70 mm). Longitudinal cold joints must be saw-cut vertically and painted with tack coat.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Ongoing",
+        "status": "Open"
+      },
+      {
+        "itemNo": "31.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Paver crew and roller operators must maintain eye contact and keep clear of roller blind spots; reflective cones and flashing arrow boards mandatory along active highway diversions.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Ongoing",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "31.5",
+        "category": "Commercial & IPC",
+        "discussion": "Sub-Clause 3.5 Determination on CLM-001 issued granting 6 days excusable non-compensable EOT due to concurrent Contractor piling rig breakdown. Both parties acknowledged receipt.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Closed",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Any cooled asphalt load below 125°C shall be rejected immediately.",
+      "6 days excusable non-compensable EOT determined due to concurrent delay."
+    ]
+  },
+  {
+    "id": "mom_32",
+    "week": 32,
+    "code": "WPM-032",
+    "phase": "Phase 4: Bridges, Roads & Utilities",
+    "title": "Stormwater Box Culverts, Pipe Bedding & Hydrostatic Pressure Testing",
+    "dateLabel": "Week 32 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 64.0% | Actual 63.4% (-0.6%)",
+    "items": [
+      {
+        "itemNo": "32.1",
+        "category": "Progress & Schedule",
+        "discussion": "Precast stormwater box culverts (2.0 m x 1.5 m) installed across Crossing C-2; wingwall and headwall reinforcement is 70% complete.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 33",
+        "status": "Open"
+      },
+      {
+        "itemNo": "32.2",
+        "category": "Technical & Submittals",
+        "discussion": "Potable water 400 mm ductile iron main passed 1.5x operating hydrostatic pressure testing (15 bar for 2 hours) with zero pressure drop on calibrated gauges.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "32.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Granular pea-gravel bedding under pipe haunches must be hand-tamped thoroughly before machine backfilling; color-coded utility warning tape must be laid 300 mm above pipe crown.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Before Backfill",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "32.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Deep sewer trenches exceeding 1.5 m require engineered trench boxes and safe access ladders spaced every 15 m. One unshored trial excavation was halted under Stop-Work Authority until shored.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Closed",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "32.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 6 certified on time. Contractor reminded to submit signed as-built utility coordinates alongside pipe trench payment claims.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Ongoing",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Unshored excavation halted under Stop-Work Authority until shored.",
+      "As-built utility coordinates must accompany trench payment claims."
+    ]
+  },
+  {
+    "id": "mom_33",
+    "week": 33,
+    "code": "WPM-033",
+    "phase": "Phase 4: Bridges, Roads & Utilities",
+    "title": "Gravity Sewer CCTV Inspection, Thrust Blocks & Kerbstone Alignment",
+    "dateLabel": "Week 33 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 66.0% | Actual 65.5% (-0.5%)",
+    "items": [
+      {
+        "itemNo": "33.1",
+        "category": "Progress & Schedule",
+        "discussion": "Underground wet utilities reached 85% completion. Precast concrete kerbstones and interlocking pedestrian walkways started along Boulevard North.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 34",
+        "status": "Open"
+      },
+      {
+        "itemNo": "33.2",
+        "category": "Technical & Submittals",
+        "discussion": "Gravity sewer Lines S1–S4 passed air testing, manhole exfiltration tests, and CCTV robotic camera inspection with zero sags, joint offsets, or debris.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "33.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Concrete thrust blocks at 90-degree watermain bends must be cast directly against undisturbed trench soil—never against loose backfill—and isolated from flexible pipe joints with polythene sheet.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 34",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "33.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Wheel-wash bay at Gate 2 must operate for every departing truck to prevent mud track-out onto public municipal roads.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Daily",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "33.5",
+        "category": "Commercial & IPC",
+        "discussion": "Variation Order VO-003 (acoustic barrier) value agreed at USD 148,500 based on verified market quotes and Employer approval.",
+        "actionBy": "Employer Rep",
+        "dueDate": "Closed",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Thrust blocks must be cast directly against undisturbed soil.",
+      "CCTV camera inspection confirmed zero sags or joint offsets."
+    ]
+  },
+  {
+    "id": "mom_34",
+    "week": 34,
+    "code": "WPM-034",
+    "phase": "Phase 4: Bridges, Roads & Utilities",
+    "title": "Wearing Course Paving, Straightedge Rideability & Road Markings",
+    "dateLabel": "Week 34 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 68.0% | Actual 67.6% (-0.4%)",
+    "items": [
+      {
+        "itemNo": "34.1",
+        "category": "Progress & Schedule",
+        "discussion": "Asphalt Wearing Course (50 mm polymer-modified bitumen) laid across 1.2 km of main highway in hot echelon formation with zero cold center joints.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 35",
+        "status": "Open"
+      },
+      {
+        "itemNo": "34.2",
+        "category": "Technical & Submittals",
+        "discussion": "3-meter straightedge verification recorded deviations under 3 mm across 98% of lanes; localized 6 mm depression at Chainage 1+120 marked for milling and full-width inlay patching.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 35",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "34.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Sand-patch macrotexture and British Pendulum skid-resistance testing confirmed friction values above specification threshold. Thermoplastic lane markings with glass beads scheduled after 14-day curing.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Week 36",
+        "status": "Open"
+      },
+      {
+        "itemNo": "34.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Zero LTI milestone crossed 165,000 safe man-hours. Contractor hosted a site-wide safety recognition lunch for top-performing crews.",
+        "actionBy": "All Parties",
+        "dueDate": "For Record",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "34.5",
+        "category": "Commercial & IPC",
+        "discussion": "Weighbridge asphalt tonnage tickets reconciled against theoretical area x thickness x density; 1.8% excess wastage remains unbillable per contract.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Closed",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Localized depression marked for milling and full-width inlay patching.",
+      "Excess material wastage beyond neat lines remains unbillable."
+    ]
+  },
+  {
+    "id": "mom_35",
+    "week": 35,
+    "code": "WPM-035",
+    "phase": "Phase 4: Bridges, Roads & Utilities",
+    "title": "Street Lighting Foundations, Earthing Grids & Utility Tie-In Permits",
+    "dateLabel": "Week 35 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 70.0% | Actual 69.5% (-0.5%)",
+    "items": [
+      {
+        "itemNo": "35.1",
+        "category": "Progress & Schedule",
+        "discussion": "Bridge interchange approach ramps reached 92% civil completion. Street lighting pole bases and feeder-pillar concrete plinths are 80% complete.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 36",
+        "status": "Open"
+      },
+      {
+        "itemNo": "35.2",
+        "category": "Technical & Submittals",
+        "discussion": "Substation earth pit resistance tested at 0.62 ohms (spec < 1.0 ohm). Exothermic copper-tape bonding joints inspected prior to trench backfilling.",
+        "actionBy": "Consultant (Elec)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "35.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "NCR-005 opened after non-approved uPVC conduit batch was delivered without Material Inspection Request (MIR). Batch red-tagged in quarantine for off-site removal within 48 hours.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "48 Hours",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "35.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Lock-Out / Tag-Out (LOTO) procedure must be formally enforced before any temporary-to-permanent LV switchgear tie-in work begins next week.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Week 36",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "35.5",
+        "category": "Commercial & IPC",
+        "discussion": "Contractor submitted Employer's utility authority connection fees invoice for reimbursement under Provisional Sum Item PS-04; receipts verified and approved.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Week 36",
+        "status": "Closed"
+      }
+    ],
+    "usefulPhrases": [
+      "Batch red-tagged in quarantine for off-site removal within 48 hours.",
+      "LOTO procedure strictly enforced prior to switchgear tie-in."
+    ]
+  },
+  {
+    "id": "mom_36",
+    "week": 36,
+    "code": "WPM-036",
+    "phase": "Phase 4: Bridges, Roads & Utilities",
+    "title": "External Drainage Ponding Checks & Phase 4 Civil Sign-Off",
+    "dateLabel": "Week 36 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 72.0% | Actual 71.7% (-0.3%)",
+    "items": [
+      {
+        "itemNo": "36.1",
+        "category": "Progress & Schedule",
+        "discussion": "Phase 4 civil highway and utility corridors are 96% complete, keeping the project virtually on baseline schedule (-0.3%).",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "For Record",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "36.2",
+        "category": "Technical & Submittals",
+        "discussion": "Simulated rainwater flushing along roadway gullies confirmed positive drainage flow with zero standing ponding along kerb channels.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "36.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "NCR-005 closed with gate-pass documentary proof that rejected conduit batch left site and approved vendor material was verified via MIR-118.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "36.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Permanent highway crash cushions and reflective cat's-eye road studs installed prior to partial detour handover.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Week 37",
+        "status": "Open"
+      },
+      {
+        "itemNo": "36.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 7 certified within 24 days. Cumulative certified value reached 70.4% of Contract Price.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Closed",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Simulated flushing confirmed positive drainage with zero ponding.",
+      "Gate-pass documentary proof confirmed off-site removal of rejected goods."
+    ]
+  },
+  {
+    "id": "mom_37",
+    "week": 37,
+    "code": "WPM-037",
+    "phase": "Phase 5: Architectural, MEP & Commercial",
+    "title": "Masonry Blockwork, Wall Ties, Lintels & Plaster Hollowness Audit",
+    "dateLabel": "Week 37 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 74.0% | Actual 73.6% (-0.4%)",
+    "items": [
+      {
+        "itemNo": "37.1",
+        "category": "Progress & Schedule",
+        "discussion": "Internal concrete blockwork on Levels 1–3 reached 90% completion. Wet plastering and floor screeding started in Zone A.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 38",
+        "status": "Open"
+      },
+      {
+        "itemNo": "37.2",
+        "category": "Technical & Submittals",
+        "discussion": "Blockwork partitions must incorporate galvanized wall ties every 3 courses, precast lintels with min 200 mm bearing, and 20 mm compressible top-of-wall movement joints under structural soffits.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Ongoing",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "37.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Rubber mallet sounding test in Level 1 Corridor detected hollow de-bonded render across 18 m² where expanded metal lath at concrete-to-block junctions was omitted. Contractor shall hack off and redo.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 38",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "37.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Mobile aluminum scaffold towers used by plasterers and MEP trades must have locked castor wheels and zero riders while relocating towers.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Immediate",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "37.5",
+        "category": "Commercial & IPC",
+        "discussion": "Contractor raised query regarding Provisional Sum PS-06 (Landscaping). Employer confirmed intent to omit PS-06; Consultant will issue formal Omission Instruction under Clause 13.5.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Week 38",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Hollow de-bonded render shall be hacked off and redone at Contractor's cost.",
+      "Formal Omission Instruction to be issued under Clause 13.5."
+    ]
+  },
+  {
+    "id": "mom_38",
+    "week": 38,
+    "code": "WPM-038",
+    "phase": "Phase 5: Architectural, MEP & Commercial",
+    "title": "Wet-Area Waterproofing, 48h Flood Test & MEP 1st-Fix Close-Up",
+    "dateLabel": "Week 38 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 76.0% | Actual 75.5% (-0.5%)",
+    "items": [
+      {
+        "itemNo": "38.1",
+        "category": "Progress & Schedule",
+        "discussion": "MEP 1st-fix concealed conduits, chilled-water risers, and fire-fighting mains reached 82% completion on Levels 1–4.",
+        "actionBy": "Contractor (MEP)",
+        "dueDate": "Week 39",
+        "status": "Open"
+      },
+      {
+        "itemNo": "38.2",
+        "category": "Technical & Submittals",
+        "discussion": "Wet-room cementitious waterproofing must turn up 300 mm over 50x50 mm mortar angle fillets and pass a witnessed 48-hour water ponding test with dry soffit verification below before tiling.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Each Zone",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "38.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Close-up inspection (WIR) is mandatory before closing gypsum drywalls or ceiling bulkheads—any closed partition lacking signed MEP pressure and continuity tests will be opened at Contractor's expense.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Ongoing",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "38.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Temporary electrical distribution boards on upper floors passed monthly ELCB (30 mA) earth-leakage trip testing with valid inspection stickers.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "38.5",
+        "category": "Commercial & IPC",
+        "discussion": "Joint walkdown completed to validate MEP chilled-water piping progress percentages for upcoming IPC No. 8.",
+        "actionBy": "Joint QS",
+        "dueDate": "Week 39",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Any closed partition lacking signed MEP close-up WIR will be opened.",
+      "48-hour water ponding test requires dry soffit verification below."
+    ]
+  },
+  {
+    "id": "mom_39",
+    "week": 39,
+    "code": "WPM-039",
+    "phase": "Phase 5: Architectural, MEP & Commercial",
+    "title": "IPC No. 8 Disputes, Non-Conforming Deductions & Back-Charge Notice",
+    "dateLabel": "Week 39 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 78.0% | Actual 77.2% (-0.8%)",
+    "items": [
+      {
+        "itemNo": "39.1",
+        "category": "Progress & Schedule",
+        "discussion": "Curtain-wall aluminum mullion erection slowed by 4 days waiting for structural silicone compatibility test report from the sealant manufacturer.",
+        "actionBy": "Contractor (Facade)",
+        "dueDate": "Week 40",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "39.2",
+        "category": "Technical & Submittals",
+        "discussion": "Approved Benchmark Mock-Up Room (Unit 101) was jointly signed off by Employer and Consultant; all subsequent tiling, joinery, and paint finishes must strictly match mock-up workmanship.",
+        "actionBy": "All Parties",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "39.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "UL-listed firestop sealants at all MEP floor-slab penetrations must be installed by a certified specialist with itemized penetration tags for Civil Defense inspection.",
+        "actionBy": "Contractor (MEP)",
+        "dueDate": "Week 41",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "39.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Exterior facade mast-climber platforms inspected by third-party engineer; daily pre-use checklist must be signed by operator before ascending.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Daily",
+        "status": "Open"
+      },
+      {
+        "itemNo": "39.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 8 review identified three disputed items: (1) unapproved ceramic tile variation, (2) incomplete firestopping deductions, and (3) notice of potential back-charge if damaged municipal kerbstone is not rectified within 7 days.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Week 40",
+        "status": "Action Required"
+      }
+    ],
+    "usefulPhrases": [
+      "All subsequent finishes must strictly match the signed benchmark mock-up.",
+      "Formal notice of back-charge issued if rectification exceeds 7 days."
+    ]
+  },
+  {
+    "id": "mom_40",
+    "week": 40,
+    "code": "WPM-040",
+    "phase": "Phase 5: Architectural, MEP & Commercial",
+    "title": "Curtain Wall Water Hose Test, Chilled Water Flushing & Ceiling Void Clash",
+    "dateLabel": "Week 40 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 80.0% | Actual 79.4% (-0.6%)",
+    "items": [
+      {
+        "itemNo": "40.1",
+        "category": "Progress & Schedule",
+        "discussion": "Curtain-wall glazing reached 65% completion after silicone compatibility approval. Overall progress stands at 79.4%.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 41",
+        "status": "Open"
+      },
+      {
+        "itemNo": "40.2",
+        "category": "Technical & Submittals",
+        "discussion": "RFI-062 resolved a ceiling-void clash between 600 mm HVAC supply duct and sprinkler branch line in Level 2 Lobby by rerouting the branch pipe—zero cost or time impact confirmed.",
+        "actionBy": "Consultant (MEP)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "40.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Field water-hose leakage test (AAMA 501.2) on Curtain Wall Bay CW-04 revealed minor gasket weeping at mullion transom joint. Facade subcontractor shall reseal and retest before proceeding.",
+        "actionBy": "Contractor (Facade)",
+        "dueDate": "Week 41",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "40.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Chemical flushing of chilled-water piping requires Material Safety Data Sheets (MSDS) on site, chemical-resistant PPE, and neutralized effluent disposal tickets.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Week 41",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "40.5",
+        "category": "Commercial & IPC",
+        "discussion": "Contractor rectified the damaged municipal kerbstone; proposed back-charge notice was withdrawn. IPC No. 8 certified.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      }
+    ],
+    "usefulPhrases": [
+      "RFI resolved ceiling-void clash with zero cost or time impact.",
+      "Reseal and retest weeping transom joint before proceeding."
+    ]
+  },
+  {
+    "id": "mom_41",
+    "week": 41,
+    "code": "WPM-041",
+    "phase": "Phase 5: Architectural, MEP & Commercial",
+    "title": "Switchgear Delivery, Plantroom Inertia Plinths & Quality Dossier Audit",
+    "dateLabel": "Week 41 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 82.0% | Actual 81.6% (-0.4%)",
+    "items": [
+      {
+        "itemNo": "41.1",
+        "category": "Progress & Schedule",
+        "discussion": "Main MV/LV switchgear panels, chillers, and 1,500 kVA standby diesel generator were rigged onto roof and basement inertia plinths.",
+        "actionBy": "Contractor (MEP)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "41.2",
+        "category": "Technical & Submittals",
+        "discussion": "Progressive Quality Handover Dossier audit revealed 22% of earlier concrete and steel test certificates remain un-indexed. Contractor must assign a dedicated QA document controller to close the gap before TOC.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 43",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "41.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Chiller spring vibration isolators and flexible pipe connectors were verified against approved shop drawings prior to final chilled-water tie-in.",
+        "actionBy": "Consultant (MEP)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "41.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Plantroom becomes a Restricted Live Electrical Zone next Monday upon energization readiness. Authorized Electrical Persons list must be posted on the door.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Week 42",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "41.5",
+        "category": "Commercial & IPC",
+        "discussion": "Contractor submitted EOT Claim No. 2 (12 days) citing late Employer selection of lobby marble stone. Consultant initiated Time Impact Analysis (TIA) verification against baseline critical path.",
+        "actionBy": "Consultant (Planning)",
+        "dueDate": "Week 43",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Assign a dedicated QA document controller to complete the handover dossier.",
+      "Time Impact Analysis verification initiated against the baseline critical path."
+    ]
+  },
+  {
+    "id": "mom_42",
+    "week": 42,
+    "code": "WPM-042",
+    "phase": "Phase 5: Architectural, MEP & Commercial",
+    "title": "Permanent Power Energization, Floor Flatness & Paint Inspection",
+    "dateLabel": "Week 42 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 84.0% | Actual 83.5% (-0.5%)",
+    "items": [
+      {
+        "itemNo": "42.1",
+        "category": "Progress & Schedule",
+        "discussion": "Permanent utility power energization to Main Distribution Board MDB-01 was completed safely after passing insulation resistance (Megger) and earth continuity tests.",
+        "actionBy": "Contractor (Elec)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "42.2",
+        "category": "Technical & Submittals",
+        "discussion": "Ceramic and stone floor slopes in wet zones verified at 1:100 toward floor gullies using laser datum; zero lippage exceeding 1 mm allowed.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Ongoing",
+        "status": "Open"
+      },
+      {
+        "itemNo": "42.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "First-coat acrylic emulsion painting on Level 2 offices showed roller lap marks under grazing daylight. Contractor instructed to sand down, apply full skim-coat touch-up, and re-prime.",
+        "actionBy": "Contractor (Finishes)",
+        "dueDate": "Week 43",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "42.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Arc-flash warning labels, insulated rubber floor mats, and CO2 fire extinguishers verified inside all energized electrical rooms.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "42.5",
+        "category": "Commercial & IPC",
+        "discussion": "TIA review of EOT Claim No. 2 confirmed lobby marble procurement carried 14 days of free float and did not impact the contractual Completion Date; claim assessment shared for Clause 3.5 consultation.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Week 43",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Procurement carried 14 days of free float with zero critical path impact.",
+      "Zero tile lippage exceeding 1 mm shall be accepted."
+    ]
+  },
+  {
+    "id": "mom_43",
+    "week": 43,
+    "code": "WPM-043",
+    "phase": "Phase 5: Architectural, MEP & Commercial",
+    "title": "Pre-Commissioning Readiness, BMS Integration & O&M Manual Drafts",
+    "dateLabel": "Week 43 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 86.0% | Actual 85.4% (-0.6%)",
+    "items": [
+      {
+        "itemNo": "43.1",
+        "category": "Progress & Schedule",
+        "discussion": "Architectural finishes reached 86% across all levels. Contractor issued the mandatory 21-day formal Notice of Tests on Completion under Sub-Clause 9.1.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Week 46",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "43.2",
+        "category": "Technical & Submittals",
+        "discussion": "Draft Operation & Maintenance (O&M) Manuals and As-Built Red-Line Markup schedules submitted for Consultant review; missing preventive maintenance intervals and spare parts lists must be added.",
+        "actionBy": "Contractor (Doc Ctrl)",
+        "dueDate": "Week 45",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "43.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Building Management System (BMS) point-to-point sensor verification started on Chillers, AHUs, and Fresh Air Handling Units.",
+        "actionBy": "Contractor (MEP)",
+        "dueDate": "Week 45",
+        "status": "Open"
+      },
+      {
+        "itemNo": "43.4",
+        "category": "HSE & Site Safety",
+        "discussion": "As internal finishing peaks, temporary dust barriers and daily end-of-shift debris removal are strictly enforced to protect newly installed switchgear and ceiling tiles.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Daily",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "43.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 9 certified. All Variations VO-001 through VO-004 are fully reconciled in the updated Financial Statement.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Closed",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Contractor issued mandatory 21-day Notice of Tests on Completion.",
+      "All Variations reconciled in the updated Financial Statement."
+    ]
+  },
+  {
+    "id": "mom_44",
+    "week": 44,
+    "code": "WPM-044",
+    "phase": "Phase 5: Architectural, MEP & Commercial",
+    "title": "Independent TAB Balancing, Fire Alarm Cause-and-Effect & Elevators",
+    "dateLabel": "Week 44 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 88.0% | Actual 87.5% (-0.5%)",
+    "items": [
+      {
+        "itemNo": "44.1",
+        "category": "Progress & Schedule",
+        "discussion": "Passenger and service elevators completed load-drop safety gear testing and received statutory third-party operating certificates.",
+        "actionBy": "Contractor (MEP)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "44.2",
+        "category": "Technical & Submittals",
+        "discussion": "Independent Testing, Adjusting & Balancing (TAB) specialist mobilized to balance HVAC airflows and chilled-water hydronic loops within ±10% design tolerances.",
+        "actionBy": "Contractor (TAB Sub)",
+        "dueDate": "Week 46",
+        "status": "Open"
+      },
+      {
+        "itemNo": "44.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Fire alarm and firefighting Cause-and-Effect Matrix dry-run identified a 12-second delay in staircase pressurization fan startup. Controls logic must be adjusted before Civil Defense witness test.",
+        "actionBy": "Contractor (FLS Sub)",
+        "dueDate": "Week 45",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "44.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Acoustic alarm tests must be announced over site PA system 15 minutes in advance so workers distinguish scheduled tests from real evacuations.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Each Test",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "44.5",
+        "category": "Commercial & IPC",
+        "discussion": "Employer's Representative confirmed readiness to inspect priority snagging zones starting Week 48.",
+        "actionBy": "Employer Rep",
+        "dueDate": "Week 48",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Controls logic must be rectified prior to Civil Defense witness test.",
+      "Airflows and hydronic loops balanced within ±10% design tolerances."
+    ]
+  },
+  {
+    "id": "mom_45",
+    "week": 45,
+    "code": "WPM-045",
+    "phase": "Phase 5: Architectural, MEP & Commercial",
+    "title": "Site External Landscaping, Signage & Final Commercial Reconciliation",
+    "dateLabel": "Week 45 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 90.0% | Actual 89.6% (-0.4%)",
+    "items": [
+      {
+        "itemNo": "45.1",
+        "category": "Progress & Schedule",
+        "discussion": "Project crossed 89.6% physical completion. External hardscaping, tactile paving, and wayfinding signage are 85% complete.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 46",
+        "status": "Open"
+      },
+      {
+        "itemNo": "45.2",
+        "category": "Technical & Submittals",
+        "discussion": "All 10-year structural waterproofing warranties and 5-year MEP chiller compressor warranties must be executed directly in favor of the Employer prior to Taking-Over Certificate issuance.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Week 49",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "45.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "All open NCRs across the entire project (NCR-001 through NCR-006) are now closed! Zero open NCRs remain entering the Commissioning Phase.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "45.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Deep-cleaning and window-washing rope-access technicians submitted IRATA certifications and approved Rescue Plan.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "45.5",
+        "category": "Commercial & IPC",
+        "discussion": "Sub-Clause 3.5 Determination on EOT Claim No. 2 finalized (0 days EOT); Contractor accepted determination without issuing a Notice of Dissatisfaction.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Closed",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Zero open NCRs remain entering the Commissioning Phase.",
+      "Direct Employer warranties are mandatory prior to Taking-Over Certificate."
+    ]
+  },
+  {
+    "id": "mom_46",
+    "week": 46,
+    "code": "WPM-046",
+    "phase": "Phase 6: Commissioning, Handover & Close-Out",
+    "title": "Generator Load Bank Test, Black-Building Test & Civil Defense Audit",
+    "dateLabel": "Week 46 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 92.0% | Actual 91.7% (-0.3%)",
+    "items": [
+      {
+        "itemNo": "46.1",
+        "category": "Progress & Schedule",
+        "discussion": "Integrated Systems Testing (IST) officially kicked off on schedule. 1,500 kVA standby generator passed 4-hour 100% rated load-bank testing and thermal imaging scan with zero hot spots.",
+        "actionBy": "Consultant (MEP)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "46.2",
+        "category": "Technical & Submittals",
+        "discussion": "Full Black-Building power failure simulation succeeded: automatic transfer switch restored life-safety circuits within 9.2 seconds (spec < 10 s), and staircase pressurization fans reached 50 Pa positive pressure.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "46.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Civil Defense pre-inspection noted two missing photoluminescent exit signs in Basement Stair B. Installed immediately ahead of official Civil Defense approval visit next Tuesday.",
+        "actionBy": "Contractor (FLS Sub)",
+        "dueDate": "Week 47",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "46.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Temporary fuel hoses for load-bank testing were routed inside secondary bund trays with zero spills recorded.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "46.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 10 submitted for 91.5% cumulative progress; Consultant QS verifying final re-measured civil BOQ quantities.",
+        "actionBy": "Joint QS",
+        "dueDate": "Week 47",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Black-building power fail test restored life-safety power in 9.2 seconds.",
+      "Consultant QS verifying final re-measured BOQ quantities."
+    ]
+  },
+  {
+    "id": "mom_47",
+    "week": 47,
+    "code": "WPM-047",
+    "phase": "Phase 6: Commissioning, Handover & Close-Out",
+    "title": "Civil Defense Clearance, TAB Sign-Off & FM Operator Training",
+    "dateLabel": "Week 47 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 94.0% | Actual 93.8% (-0.2%)",
+    "items": [
+      {
+        "itemNo": "47.1",
+        "category": "Progress & Schedule",
+        "discussion": "Official Civil Defense Fire & Life Safety Certificate was issued today! Municipal Building Completion inspection scheduled for Week 49.",
+        "actionBy": "All Parties",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "47.2",
+        "category": "Technical & Submittals",
+        "discussion": "Final signed TAB Report accepted with all diffusers, VAV boxes, and chilled-water pumps operating within specification tolerances.",
+        "actionBy": "Consultant (MEP)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "47.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Hands-on Facility Management (FM) operator training conducted for Employer's technicians covering BMS, Fire Panel, Chillers, and Generator with signed attendance logs and HD video recordings archived.",
+        "actionBy": "Contractor (MEP)",
+        "dueDate": "Week 48",
+        "status": "Open"
+      },
+      {
+        "itemNo": "47.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Contractor commenced staged demobilization of temporary laydown yards and tower crane dismantling per approved rigging method statement.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Week 48",
+        "status": "Open"
+      },
+      {
+        "itemNo": "47.5",
+        "category": "Commercial & IPC",
+        "discussion": "Contractor submitted Inventory of 2-Year Operational Spare Parts & Special Tools for Employer warehouse verification and sign-off.",
+        "actionBy": "Employer FM",
+        "dueDate": "Week 48",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Civil Defense Fire & Life Safety Certificate officially issued.",
+      "Hands-on FM training completed with signed logs and video recordings."
+    ]
+  },
+  {
+    "id": "mom_48",
+    "week": 48,
+    "code": "WPM-048",
+    "phase": "Phase 6: Commissioning, Handover & Close-Out",
+    "title": "Joint Snagging Walkdown, Priority A/B Punch List & De-Snagging",
+    "dateLabel": "Week 48 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 96.0% | Actual 95.8% (-0.2%)",
+    "items": [
+      {
+        "itemNo": "48.1",
+        "category": "Progress & Schedule",
+        "discussion": "Joint snagging walkdown across Building Zones A–C and Highway Interchange logged 142 punch items: 6 Priority A (safety/functional), 48 Priority B (major finish), and 88 Priority C (minor cosmetic).",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Week 49",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "48.2",
+        "category": "Technical & Submittals",
+        "discussion": "All Priority A and B snags must be 100% rectified and jointly verified before Taking-Over Certificate (TOC) issuance; minor Priority C items may be listed on the TOC annex with a strict 21-day close-out deadline.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Week 50",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "48.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "As-Built Drawings (Rev 01 CAD + signed PDFs) and Final Indexed O&M Manuals passed Consultant technical audit with 3 minor schematic corrections due Friday.",
+        "actionBy": "Contractor (Doc Ctrl)",
+        "dueDate": "Week 49",
+        "status": "Open"
+      },
+      {
+        "itemNo": "48.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Tower crane dismantling completed cleanly with zero incidents; crane base slab opening permanently sealed and waterproofed.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "48.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 10 certified. Contractor prepared draft Statement at Completion (Clause 14.10) for preliminary QS alignment.",
+        "actionBy": "Joint QS",
+        "dueDate": "Week 50",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "All Priority A & B snags must be closed prior to Taking-Over Certificate.",
+      "Minor Priority C snags annexed with a strict 21-day close-out deadline."
+    ]
+  },
+  {
+    "id": "mom_49",
+    "week": 49,
+    "code": "WPM-049",
+    "phase": "Phase 6: Commissioning, Handover & Close-Out",
+    "title": "De-Snagging Verification, Site Demobilization & Key Handover",
+    "dateLabel": "Week 49 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 98.0% | Actual 97.9% (-0.1%)",
+    "items": [
+      {
+        "itemNo": "49.1",
+        "category": "Progress & Schedule",
+        "discussion": "100% of Priority A snags and 94% of Priority B snags are verified closed! Final Building Completion Certificate inspection by Municipality passed.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "49.2",
+        "category": "Technical & Submittals",
+        "discussion": "Tagged Master Key Schedule, barcode FM asset register (480 equipment assets), and 2-year spare parts crates were jointly verified and signed into the Employer's store.",
+        "actionBy": "Employer FM",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "49.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Final Quality Handover Dossier (12 indexed digital binders containing all lab tests, WIRs, mill certificates, and warranties) approved and archived.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "49.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Temporary site cabins removed, haul roads reinstated, and soil environmental clearance certificate obtained confirming zero hydrocarbon contamination.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "49.5",
+        "category": "Commercial & IPC",
+        "discussion": "Contractor submitted formal application for Taking-Over Certificate under Sub-Clause 10.1 along with remaining 12 minor Priority C cosmetic items schedule.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Week 50",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Environmental clearance confirmed zero hydrocarbon contamination.",
+      "Formal application for Taking-Over Certificate submitted under Clause 10.1."
+    ]
+  },
+  {
+    "id": "mom_50",
+    "week": 50,
+    "code": "WPM-050",
+    "phase": "Phase 6: Commissioning, Handover & Close-Out",
+    "title": "Taking-Over Certificate (TOC) Issuance & Commencement of 365-Day DLP",
+    "dateLabel": "Week 50 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 100.0% | Actual 100.0% (On Time)",
+    "items": [
+      {
+        "itemNo": "50.1",
+        "category": "Progress & Schedule",
+        "discussion": "Substantial Completion achieved on time! Taking-Over Certificate (TOC) is formally issued today, transferring site custody and operational insurance responsibility to the Employer.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Closed",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "50.2",
+        "category": "Technical & Submittals",
+        "discussion": "The 365-day Defects Liability Period (DLP) commences immediately. Contractor shall maintain a dedicated 24/7 emergency call-out contact for urgent MEP or structural defects.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "365 Days",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "50.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "The 12 annexed Priority C cosmetic snags (paint touch-ups and door closer tensioning) shall be completed within 21 calendar days without disrupting Employer operations.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 52",
+        "status": "Open"
+      },
+      {
+        "itemNo": "50.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Project closed construction phase with 238,400 LTI-free man-hours—a benchmark safety record commended by the Employer.",
+        "actionBy": "All Parties",
+        "dueDate": "For Record",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "50.5",
+        "category": "Commercial & IPC",
+        "discussion": "First half (50%) of accumulated Retention Money is certified for release in the Statement at Completion (IPC No. 11) pursuant to Sub-Clause 14.9.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Week 51",
+        "status": "Action Required"
+      }
+    ],
+    "usefulPhrases": [
+      "Taking-Over Certificate transfers site custody and operational risk to Employer.",
+      "First half of Retention Money certified for release under Sub-Clause 14.9."
+    ]
+  },
+  {
+    "id": "mom_51",
+    "week": 51,
+    "code": "WPM-051",
+    "phase": "Phase 6: Commissioning, Handover & Close-Out",
+    "title": "Post-TOC Snag Close-Out, Statement at Completion & FM Transition",
+    "dateLabel": "Week 51 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "DLP Month 1 | Annexed Snags 80% Closed",
+    "items": [
+      {
+        "itemNo": "51.1",
+        "category": "Progress & Schedule",
+        "discussion": "10 of the 12 annexed Priority C snags have been closed and signed off by Employer's FM representative. Final 2 glass-panel scratch replacements scheduled Thursday.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 52",
+        "status": "Open"
+      },
+      {
+        "itemNo": "51.2",
+        "category": "Technical & Submittals",
+        "discussion": "Employer's FM team logged two minor seasonal BMS cooling setpoint adjustments; Contractor's controls specialist tuned PID loops within 24 hours.",
+        "actionBy": "Contractor (MEP)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "51.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Final As-Built BIM model (LOD 500) and GIS underground utility shapefiles uploaded to Employer's digital twin archive and verified clean.",
+        "actionBy": "Consultant (Doc Ctrl)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "51.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Contractor's DLP rectification crew must sign daily Permit-to-Work at Employer's FM security desk prior to entering operational building areas.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Ongoing",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "51.5",
+        "category": "Commercial & IPC",
+        "discussion": "Statement at Completion (IPC No. 11) certified and forwarded to Employer, releasing 50% retention and settling all approved variation quantities.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Closed",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "DLP crews must obtain daily FM Permit-to-Work in operational zones.",
+      "Final As-Built LOD 500 BIM model archived and verified."
+    ]
+  },
+  {
+    "id": "mom_52",
+    "week": 52,
+    "code": "WPM-052",
+    "phase": "Phase 6: Commissioning, Handover & Close-Out",
+    "title": "Seasonal HVAC Performance Review & Latent Defect Inspection",
+    "dateLabel": "Week 52 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "DLP Review | All Annexed Snags 100% Closed",
+    "items": [
+      {
+        "itemNo": "52.1",
+        "category": "Progress & Schedule",
+        "discussion": "All 12 annexed TOC snags are 100% closed! No outstanding construction punch items remain.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "52.2",
+        "category": "Technical & Submittals",
+        "discussion": "Peak-summer seasonal commissioning test verified chiller COP efficiency and indoor thermal comfort (22°C ±1°C) across all zones under full occupancy load.",
+        "actionBy": "Consultant (MEP)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "52.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "DLP joint inspection noted localized hairline sealant debonding at Expansion Joint EJ-02; Contractor notified formally under Sub-Clause 11.1 to rectify within 14 days.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Week 53",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "52.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Zero operational safety defects reported during the first seasonal operating cycle; emergency generator weekly auto-exercise logs verified.",
+        "actionBy": "Employer FM",
+        "dueDate": "For Record",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "52.5",
+        "category": "Commercial & IPC",
+        "discussion": "Contractor confirmed Performance Security bank guarantee remains valid through the end of DLP plus 28 days as required by Sub-Clause 4.2.",
+        "actionBy": "Contractor (QS)",
+        "dueDate": "For Record",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Contractor notified formally under Sub-Clause 11.1 to rectify defect.",
+      "Performance Security remains valid through end of DLP plus 28 days."
+    ]
+  },
+  {
+    "id": "mom_53",
+    "week": 53,
+    "code": "WPM-053",
+    "phase": "Phase 6: Commissioning, Handover & Close-Out",
+    "title": "Final DLP Walkthrough, Defect Sign-Off & Final Account Agreement",
+    "dateLabel": "Week 53 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Pre-Closeout | Final Account Drafted",
+    "items": [
+      {
+        "itemNo": "53.1",
+        "category": "Progress & Schedule",
+        "discussion": "Joint End-of-DLP comprehensive walkthrough covering structure, roof waterproofing, bridge expansion joints, asphalt pavement, and MEP plantrooms completed cleanly.",
+        "actionBy": "All Parties",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "53.2",
+        "category": "Technical & Submittals",
+        "discussion": "Expansion Joint EJ-02 elastomeric resealing passed water-tightness check and was signed off by both Consultant and Employer FM.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "53.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "All statutory decennial structural warranties, elevator maintenance handovers, and environmental permits were audited and confirmed complete.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "53.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Project final safety statistics archived for corporate benchmarking: 242,100 man-hours, 0 LTI, 0 environmental incidents.",
+        "actionBy": "Consultant (HSE)",
+        "dueDate": "For Record",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "53.5",
+        "category": "Commercial & IPC",
+        "discussion": "Draft Final Account & Written Discharge (Sub-Clause 14.12) reviewed by Employer, Consultant, and Contractor QS—full agreement reached with zero unresolved claims or arbitration notices.",
+        "actionBy": "Joint QS",
+        "dueDate": "Week 54",
+        "status": "Action Required"
+      }
+    ],
+    "usefulPhrases": [
+      "Full Final Account agreement reached with zero unresolved claims.",
+      "Written Discharge prepared pursuant to Sub-Clause 14.12."
+    ]
+  },
+  {
+    "id": "mom_54",
+    "week": 54,
+    "code": "WPM-054",
+    "phase": "Phase 6: Commissioning, Handover & Close-Out",
+    "title": "Performance Certificate, Final Payment & Lessons-Learned Close-Out",
+    "dateLabel": "Week 54 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "100% Complete | Contract Administratively Closed",
+    "items": [
+      {
+        "itemNo": "54.1",
+        "category": "Progress & Schedule",
+        "discussion": "The Engineer formally issued the Performance Certificate under Sub-Clause 11.9, confirming that the Contractor has fulfilled all contractual obligations to the Engineer's satisfaction.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "54.2",
+        "category": "Technical & Submittals",
+        "discussion": "Complete digital & physical Project Archive (54 Weekly MoMs, Monthly Reports, WIRs, NCR logs, As-Builts, O&Ms) formally handed over to Employer's Permanent Archive.",
+        "actionBy": "Consultant (Doc Ctrl)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "54.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Lessons-Learned Workshop highlighted three repeatable best practices: (1) mandatory pre-pour Hold Point discipline, (2) early MEP Combined Services coordination, and (3) progressive quality dossier indexing.",
+        "actionBy": "All Parties",
+        "dueDate": "For Record",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "54.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Zero-harm site culture and Stop-Work Authority empowerment were recognized as key drivers behind the project's unblemished safety record.",
+        "actionBy": "All Parties",
+        "dueDate": "For Record",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "54.5",
+        "category": "Commercial & IPC",
+        "discussion": "Final Payment Certificate (FPC) certified releasing the remaining 5% Retention Money alongside Contractor's signed Written Discharge; Employer instructed return of the original Performance Bond within 21 days.",
+        "actionBy": "Employer Rep",
+        "dueDate": "21 Days",
+        "status": "Closed"
+      }
+    ],
+    "usefulPhrases": [
+      "Performance Certificate confirms fulfillment of all contractual obligations.",
+      "Remaining 5% retention released upon receipt of signed Written Discharge."
+    ]
+  }
+]

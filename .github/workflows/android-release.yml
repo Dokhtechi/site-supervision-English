@@ -1,0 +1,164 @@
+name: Android Release Build (APK & AAB)
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-release:
+    name: Test, Sign & Build Release APK / AAB
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Gradle & Cache
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Make Gradle Wrapper executable
+        run: chmod +x gradlew
+
+      - name: Prepare debug.keystore for unit & debug tasks
+        run: |
+          if [ ! -f debug.keystore ]; then
+            if [ -f debug.keystore.base64 ]; then
+              base64 -d debug.keystore.base64 > debug.keystore
+            else
+              keytool -genkeypair -v \
+                -keystore debug.keystore \
+                -storepass android \
+                -alias androiddebugkey \
+                -keypass android \
+                -keyalg RSA \
+                -keysize 2048 \
+                -validity 10000 \
+                -dname "CN=Android Debug,O=Android,C=US"
+            fi
+          fi
+
+      - name: Run Unit Tests (including all 14 offline JSON asset checks)
+        run: ./gradlew testDebugUnitTest --stacktrace
+
+      - name: Configure Release Signing Keystore
+        env:
+          SIGNING_KEYSTORE_BASE64: ${{ secrets.SIGNING_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          KEYSTORE_FILE="${RUNNER_TEMP}/release-upload.jks"
+          if [ -n "$SIGNING_KEYSTORE_BASE64" ]; then
+            echo "Decoding production release keystore from GitHub Secrets..."
+            echo "$SIGNING_KEYSTORE_BASE64" | tr -d '\n\r ' | base64 -d > "$KEYSTORE_FILE"
+
+            STORE_PASS="${KEYSTORE_PASSWORD}"
+            KEY_PASS="${KEY_PASSWORD:-$KEYSTORE_PASSWORD}"
+            ALIAS_NAME="${KEY_ALIAS:-upload}"
+
+            # app/build.gradle.kts uses keyAlias = "upload". If the user supplied a different
+            # KEY_ALIAS secret, re-alias the temporary copy in memory/runner-temp so signing succeeds.
+            if [ "$ALIAS_NAME" != "upload" ]; then
+              echo "Mapping custom key alias to 'upload' on temporary CI keystore copy..."
+              keytool -changealias \
+                -keystore "$KEYSTORE_FILE" \
+                -storepass "$STORE_PASS" \
+                -alias "$ALIAS_NAME" \
+                -keypass "$KEY_PASS" \
+                -destalias "upload"
+            fi
+
+            echo "KEYSTORE_PATH=${KEYSTORE_FILE}" >> "$GITHUB_ENV"
+            echo "STORE_PASSWORD=${STORE_PASS}" >> "$GITHUB_ENV"
+            echo "KEY_PASSWORD=${KEY_PASS}" >> "$GITHUB_ENV"
+            echo "SIGNING_MODE=production" >> "$GITHUB_ENV"
+          else
+            echo "::warning::SIGNING_KEYSTORE_BASE64 secret is not configured. Generating an ephemeral CI test keystore so the build still succeeds. Configure GitHub Secrets before publishing to Google Play!"
+            EPHEMERAL_PASS="ci-temp-siteeng-pass"
+            keytool -genkeypair -v \
+              -keystore "$KEYSTORE_FILE" \
+              -storetype PKCS12 \
+              -storepass "$EPHEMERAL_PASS" \
+              -alias upload \
+              -keypass "$EPHEMERAL_PASS" \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 365 \
+              -dname "CN=SiteEng CI Preview,O=SiteEng,C=US"
+
+            echo "KEYSTORE_PATH=${KEYSTORE_FILE}" >> "$GITHUB_ENV"
+            echo "STORE_PASSWORD=${EPHEMERAL_PASS}" >> "$GITHUB_ENV"
+            echo "KEY_PASSWORD=${EPHEMERAL_PASS}" >> "$GITHUB_ENV"
+            echo "SIGNING_MODE=ephemeral" >> "$GITHUB_ENV"
+          fi
+
+      - name: Build Signed Release APK & AAB (R8 Minified)
+        run: ./gradlew assembleRelease bundleRelease --stacktrace
+
+      - name: Stage Release Artifacts
+        run: |
+          mkdir -p release-artifacts
+          cp app/build/outputs/apk/release/*.apk release-artifacts/SiteEng-release.apk
+          cp app/build/outputs/bundle/release/*.aab release-artifacts/SiteEng-release.aab
+          if [ -f app/build/outputs/mapping/release/mapping.txt ]; then
+            cp app/build/outputs/mapping/release/mapping.txt release-artifacts/mapping.txt
+          fi
+          ls -lh release-artifacts/
+
+      - name: Write Build Summary
+        run: |
+          {
+            echo "## SiteEng Android Release Build"
+            echo ""
+            echo "- **Signing Mode**: \`${SIGNING_MODE}\`"
+            echo "- **Artifacts**: \`SiteEng-release.apk\` (Direct Install) & \`SiteEng-release.aab\` (Google Play)"
+            if [ "${SIGNING_MODE}" = "ephemeral" ]; then
+              echo ""
+              echo "> **Note**: Built with an ephemeral CI signing key because \`SIGNING_KEYSTORE_BASE64\` is not yet set in repository Secrets. See \`README.md\` to add your permanent release keystore."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload Signed Release APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: SiteEng-release-apk
+          path: release-artifacts/SiteEng-release.apk
+          retention-days: 30
+
+      - name: Upload Signed Release AAB
+        uses: actions/upload-artifact@v4
+        with:
+          name: SiteEng-release-aab
+          path: release-artifacts/SiteEng-release.aab
+          retention-days: 30
+
+      - name: Upload R8 ProGuard Mapping
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: SiteEng-r8-mapping
+          path: release-artifacts/mapping.txt
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Publish GitHub Release on Version Tag (v*)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            release-artifacts/SiteEng-release.apk
+            release-artifacts/SiteEng-release.aab

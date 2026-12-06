@@ -1,0 +1,1766 @@
+[
+  {
+    "id": "v085",
+    "month": 4,
+    "lesson": 13,
+    "session": 1,
+    "topic": "Formwork & Falsework",
+    "term": "Formwork / Shuttering",
+    "pronunciation": "FORM-werk / SHUT-er-ing",
+    "persian": "قالب‌بندی بتن",
+    "collocations": [
+      "phenolic plywood shuttering",
+      "tight joints",
+      "strip formwork"
+    ],
+    "example": "Inspect formwork joints carefully to prevent cement paste leakage during vibration.",
+    "collocationPersian": [
+      "قالب‌بندی با تخته پلی‌وود فنولیک",
+      "درزهای کاملاً کیپ و بدون نشت",
+      "بازکردن قالب‌ها"
+    ]
+  },
+  {
+    "id": "v086",
+    "month": 4,
+    "lesson": 13,
+    "session": 1,
+    "topic": "Formwork & Falsework",
+    "term": "Falsework & Shoring Props",
+    "pronunciation": "FAWLS-werk / SHOR-ing props",
+    "persian": "داربست کفراژ و جک‌های سقفی",
+    "collocations": [
+      "falsework design calculation",
+      "sole plates",
+      "diagonal cross-bracing"
+    ],
+    "example": "Falsework for slabs thicker than 300 mm requires signed design calculations and full diagonal bracing.",
+    "collocationPersian": [
+      "محاسبات طراحی داربست و قالب‌بندی",
+      "تخته‌های زیرپایه جک (سول‌پلیت)",
+      "مهاربندی ضربدری قطری"
+    ]
+  },
+  {
+    "id": "v087",
+    "month": 4,
+    "lesson": 13,
+    "session": 2,
+    "topic": "Formwork & Falsework",
+    "term": "Release Agent (Form Oil)",
+    "pronunciation": "ri-LEES AY-junt",
+    "persian": "روغن قالب",
+    "collocations": [
+      "approved release agent",
+      "apply before rebar fixing",
+      "prevent oil on rebar"
+    ],
+    "example": "Apply non-staining release agent cleanly before fixing steel so oil never contaminates rebar.",
+    "collocationPersian": [
+      "روغن قالب تاییدشده",
+      "اجرا پیش از آرماتوربندی",
+      "جلوگیری از آغشته‌شدن میلگرد به روغن"
+    ]
+  },
+  {
+    "id": "v088",
+    "month": 4,
+    "lesson": 13,
+    "session": 2,
+    "topic": "Formwork & Falsework",
+    "term": "Tie Rods & PVC Cones",
+    "pronunciation": "tay rodz / pee-vee-see kohnz",
+    "persian": "بولت‌های قالب‌بندی و مخروطی پلاستیکی",
+    "collocations": [
+      "watertight tie cones",
+      "non-shrink grout plug",
+      "check tie spacing"
+    ],
+    "example": "In water-retaining tanks, use waterstop tie rods and seal every cone hole with non-shrink mortar.",
+    "collocationPersian": [
+      "مخروطی‌های پلاستیکی آب‌بند بلت",
+      "پرکردن با گروت منبسط‌شونده",
+      "کنترل فواصل بلت‌های قالب"
+    ]
+  },
+  {
+    "id": "v089",
+    "month": 4,
+    "lesson": 13,
+    "session": 3,
+    "topic": "Formwork & Falsework",
+    "term": "Soffit & Chamfer Strip",
+    "pronunciation": "SOF-it / SHAM-fer strip",
+    "persian": "زیرسقف/زیرتیر و پخ‌کننده گوشه قالب",
+    "collocations": [
+      "soffit level check",
+      "20 mm chamfer fillet",
+      "clean arris edges"
+    ],
+    "example": "Fix 20 mm triangular chamfer strips at all exposed column corners to prevent edge chipping.",
+    "collocationPersian": [
+      "کنترل تراز زیر دال و تیر",
+      "پخ ۲۰ میلی‌متری گوشه قالب",
+      "لبه‌های تیز و تمیز بتن"
+    ]
+  },
+  {
+    "id": "v090",
+    "month": 4,
+    "lesson": 13,
+    "session": 3,
+    "topic": "Formwork & Falsework",
+    "term": "Striking / Stripping Time",
+    "pronunciation": "STRAY-king taym",
+    "persian": "زمان باز کردن قالب‌ها",
+    "collocations": [
+      "minimum striking period",
+      "back-propping / reshoring",
+      "cube strength verification"
+    ],
+    "example": "Do not strike beam soffit formwork until 7-day cube tests confirm 70% of design strength.",
+    "collocationPersian": [
+      "حداقل زمان مجاز بازکردن قالب",
+      "جک‌گذاری مجدد (Back-propping)",
+      "تایید مقاومت نمونه‌های مکعبی"
+    ]
+  },
+  {
+    "id": "v091",
+    "month": 4,
+    "lesson": 13,
+    "session": 3,
+    "topic": "Formwork & Falsework",
+    "term": "Pre-Camber",
+    "pronunciation": "pree-KAM-ber",
+    "persian": "خیز منفی (پری‌کمبر) قالب تیر یا عرشه",
+    "collocations": [
+      "upward pre-camber",
+      "compensate dead-load deflection",
+      "verify soffit camber"
+    ],
+    "example": "Set a 15 mm upward pre-camber at mid-span of the 12-meter transfer beam soffit.",
+    "collocationPersian": [
+      "خیز منفی رو به بالا (پری‌کمبر)",
+      "جبران خیز ناشی از بار مرده",
+      "کنترل خیز منفی زیر قالب"
+    ]
+  },
+  {
+    "id": "v092",
+    "month": 4,
+    "lesson": 14,
+    "session": 1,
+    "topic": "Reinforcement Fixing & Detailing",
+    "term": "Bar Bending Schedule (BBS)",
+    "pronunciation": "bar BEN-ding SKEJ-ool",
+    "persian": "لیستوفر میلگرد (جدول برش و خم)",
+    "collocations": [
+      "approved BBS",
+      "bar mark & shape code",
+      "verify tonnage against BBS"
+    ],
+    "example": "Check rebar diameters and hook lengths on site directly against the approved Bar Bending Schedule.",
+    "collocationPersian": [
+      "لیست‌وفر تاییدشده (BBS)",
+      "کد شماره و شکل خم میلگرد",
+      "تطبیق تناژ مصرفی با BBS"
+    ]
+  },
+  {
+    "id": "v093",
+    "month": 4,
+    "lesson": 14,
+    "session": 1,
+    "topic": "Reinforcement Fixing & Detailing",
+    "term": "Concrete Cover & Spacers",
+    "pronunciation": "KON-kreet KUV-er / SPAY-serz",
+    "persian": "پوشش بتنی و اسپیسر",
+    "collocations": [
+      "nominal concrete cover",
+      "heavy-duty mortar blocks",
+      "durability requirement"
+    ],
+    "example": "Replace crushed plastic clips with high-strength mortar spacer blocks to maintain 50 mm cover.",
+    "collocationPersian": [
+      "پوشش اسمی بتن روی آرماتور",
+      "اسپیسرهای بتنی سنگین و مقاوم",
+      "الزامات دوام و پایایی سازه"
+    ]
+  },
+  {
+    "id": "v094",
+    "month": 4,
+    "lesson": 14,
+    "session": 2,
+    "topic": "Reinforcement Fixing & Detailing",
+    "term": "Lap Splice & Staggering",
+    "pronunciation": "lap splays / STAG-er-ing",
+    "persian": "وصله پوششی و یک‌درمیان کردن وصله‌ها",
+    "collocations": [
+      "50d tension lap",
+      "stagger splices",
+      "max 50% bars lapped in one zone"
+    ],
+    "example": "Stagger column lap splices so no more than 50% of bars are spliced at the same section.",
+    "collocationPersian": [
+      "اورلپ کششی به طول ۵۰ برابر قطر",
+      "جداکردن محل وصله‌ها (درمیان)",
+      "حداکثر ۵۰ درصد میلگردها در یک مقطع"
+    ]
+  },
+  {
+    "id": "v095",
+    "month": 4,
+    "lesson": 14,
+    "session": 2,
+    "topic": "Reinforcement Fixing & Detailing",
+    "term": "Mechanical Coupler",
+    "pronunciation": "mi-KAN-i-kul KUP-ler",
+    "persian": "کوپلر مکانیکی میلگرد",
+    "collocations": [
+      "threaded rebar coupler",
+      "torque wrench check",
+      "tensile slip test"
+    ],
+    "example": "Verify coupler thread engagement with a calibrated torque wrench and submit tensile test results.",
+    "collocationPersian": [
+      "کوپلر رزوه‌دار میلگرد",
+      "کنترل گشتاور با آچار ترکمتر",
+      "آزمایش کشش و لغزش کوپلر"
+    ]
+  },
+  {
+    "id": "v096",
+    "month": 4,
+    "lesson": 14,
+    "session": 3,
+    "topic": "Reinforcement Fixing & Detailing",
+    "term": "Stirrups / Shear Links",
+    "pronunciation": "STIR-ups / sheer links",
+    "persian": "خاموت (تنگ‌های برشی)",
+    "collocations": [
+      "135-degree seismic hooks",
+      "closed stirrup spacing",
+      "confinement zone"
+    ],
+    "example": "Confirm all column stirrups have 135-degree seismic hooks spaced at 100 mm in the plastic hinge zone.",
+    "collocationPersian": [
+      "قلاب لرزه‌ای ۱۳۵ درجه",
+      "فواصل خاموت‌های بسته",
+      "ناحیه محصورشدگی (بحرانی)"
+    ]
+  },
+  {
+    "id": "v097",
+    "month": 4,
+    "lesson": 14,
+    "session": 3,
+    "topic": "Reinforcement Fixing & Detailing",
+    "term": "Chair Bars & Distribution Steel",
+    "pronunciation": "chair barz",
+    "persian": "خرک میلگرد و آرماتور حرارتی/توزیع",
+    "collocations": [
+      "support top mat",
+      "prevent sagging under workers",
+      "shrinkage reinforcement"
+    ],
+    "example": "Add sturdy chair bars every 1 meter so the top slab mat does not sag when workers walk on it.",
+    "collocationPersian": [
+      "نگهداری شبکه آرماتور بالایی",
+      "جلوگیری از افتادگی زیر پای کارگران",
+      "آرماتور حرارتی و جمع‌شدگی"
+    ]
+  },
+  {
+    "id": "v098",
+    "month": 4,
+    "lesson": 14,
+    "session": 3,
+    "topic": "Reinforcement Fixing & Detailing",
+    "term": "Rebar Congestion",
+    "pronunciation": "REE-bar kon-JES-chun",
+    "persian": "تراکم بیش‌ازحد میلگرد",
+    "collocations": [
+      "beam-column joint congestion",
+      "poker vibrator access",
+      "clear spacing between bars"
+    ],
+    "example": "Flag rebar congestion at the beam-column node early so concrete can flow and consolidate properly.",
+    "collocationPersian": [
+      "تراکم بالای میلگرد در گره تیر-ستون",
+      "فضای دسترسی شلنگ ویبراتور",
+      "فاصله آزاد بین میلگردها"
+    ]
+  },
+  {
+    "id": "v099",
+    "month": 4,
+    "lesson": 15,
+    "session": 1,
+    "topic": "Post-Tensioning & Prestressing",
+    "term": "Post-Tensioning (PT) Tendon",
+    "pronunciation": "pohst-TEN-shun-ing TEN-dun",
+    "persian": "کابل پس‌کشیده (پست‌تنشن)",
+    "collocations": [
+      "7-wire prestressing strand",
+      "corrugated duct",
+      "tendon profile"
+    ],
+    "example": "Verify PT duct profile heights every meter against the approved shop drawing coordinates.",
+    "collocationPersian": [
+      "کابل پیش‌تنیدگی ۷ رشته‌ای",
+      "غلاف فلزی موج‌دار کابل",
+      "پروفیل و مسیر قرارگیری کابل"
+    ]
+  },
+  {
+    "id": "v100",
+    "month": 4,
+    "lesson": 15,
+    "session": 1,
+    "topic": "Post-Tensioning & Prestressing",
+    "term": "Stressing Jack & Elongation",
+    "pronunciation": "STRES-ing jak / ee-long-GAY-shun",
+    "persian": "جک کشش کابل و میزان ازدیاد طول",
+    "collocations": [
+      "calibrated hydraulic jack",
+      "theoretical vs measured elongation",
+      "±5% tolerance"
+    ],
+    "example": "Record gauge pressure and strand elongation at every stage; stop if deviation exceeds 5%.",
+    "collocationPersian": [
+      "جک هیدرولیک کالیبره‌شده",
+      "مقایسه ازدیاد طول تئوری و واقعی",
+      "تلرانس مجاز ۵± درصد"
+    ]
+  },
+  {
+    "id": "v101",
+    "month": 4,
+    "lesson": 15,
+    "session": 2,
+    "topic": "Post-Tensioning & Prestressing",
+    "term": "Anchorage & Bursting Steel",
+    "pronunciation": "ANG-ker-ij / BER-sting steel",
+    "persian": "مهاری انتهایی کابل و آرماتور ضدگسیختگی",
+    "collocations": [
+      "live end & dead end",
+      "spiral bursting links",
+      "recess pocket"
+    ],
+    "example": "Check that spiral anti-bursting reinforcement is positioned tightly behind every PT live-end anchor.",
+    "collocationPersian": [
+      "انتهای فعال (کشش) و انتهای مرده",
+      "آرماتور مارپیچ مهار ترکیدگی",
+      "حفره مهاری سر کابل"
+    ]
+  },
+  {
+    "id": "v102",
+    "month": 4,
+    "lesson": 15,
+    "session": 2,
+    "topic": "Post-Tensioning & Prestressing",
+    "term": "Duct Grouting & Bleed Test",
+    "pronunciation": "dukt GROWT-ing",
+    "persian": "تزریق دوغاب داخل غلاف کابل‌ها",
+    "collocations": [
+      "grout fluidity cone",
+      "vent tube exit",
+      "prevent strand corrosion"
+    ],
+    "example": "Grout stressed PT ducts within 48 hours and witness grout flow from every high-point vent tube.",
+    "collocationPersian": [
+      "قیف آزمایش روانی دوغاب گروت",
+      "خروجی لوله هواگیری گروت",
+      "جلوگیری از خوردگی کابل‌ها"
+    ]
+  },
+  {
+    "id": "v103",
+    "month": 4,
+    "lesson": 15,
+    "session": 3,
+    "topic": "Post-Tensioning & Prestressing",
+    "term": "Transfer Strength",
+    "pronunciation": "TRANS-fer strength",
+    "persian": "مقاومت بتنی لازم برای کشش کابل",
+    "collocations": [
+      "minimum 25 MPa at transfer",
+      "field-cured cubes",
+      "clear for stressing"
+    ],
+    "example": "Initial stressing cannot proceed until field-cured cubes reach the 25 MPa transfer strength.",
+    "collocationPersian": [
+      "حداقل مقاومت ۲۵ مگاپاسکال هنگام کشش",
+      "مکعب‌های عمل‌آوری‌شده در کارگاه",
+      "مجوز شروع عملیات کشش کابل"
+    ]
+  },
+  {
+    "id": "v104",
+    "month": 4,
+    "lesson": 15,
+    "session": 3,
+    "topic": "Post-Tensioning & Prestressing",
+    "term": "Wedge Draw-In / Seating Loss",
+    "pronunciation": "wej DRAW-in",
+    "persian": "سرخوردگی گوه هنگام قفل‌کردن کابل",
+    "collocations": [
+      "lock-off loss",
+      "verify wedge alignment",
+      "strand tail trimming"
+    ],
+    "example": "Measure wedge draw-in immediately after release and confirm it stays within the 6 mm design allowance.",
+    "collocationPersian": [
+      "افت تنش هنگام قفل‌کردن گوه",
+      "کنترل هم‌ترازی گوه‌های مهاری",
+      "بریدن اضافی سر کابل‌ها"
+    ]
+  },
+  {
+    "id": "v105",
+    "month": 4,
+    "lesson": 15,
+    "session": 3,
+    "topic": "Post-Tensioning & Prestressing",
+    "term": "Pour Strip / Delay Strip",
+    "pronunciation": "por strip",
+    "persian": "نوار تاخیری بتن‌ریزی (جلوگیری از ترک جمع‌شدگی)",
+    "collocations": [
+      "leave open 28 days",
+      "relieve elastic shortening",
+      "lap bars inside strip"
+    ],
+    "example": "Keep the 1-meter delay pour strip open for 28 days after stressing to relieve slab shortening.",
+    "collocationPersian": [
+      "باز گذاشتن نوار به مدت ۲۸ روز",
+      "تخلیه کرنش کوتاه‌شدگی الاستیک",
+      "اورلپ میلگردها درون نوار تاخیری"
+    ]
+  },
+  {
+    "id": "v106",
+    "month": 4,
+    "lesson": 16,
+    "session": 1,
+    "topic": "Pre-Pour Inspection & Embedded Items",
+    "term": "Pre-Pour Clearance / Pour Card",
+    "pronunciation": "pree-por KLEER-uns",
+    "persian": "برگه مجوز بتن‌ریزی",
+    "collocations": [
+      "sign off pour permit",
+      "joint pre-pour checklist",
+      "mandatory hold point"
+    ],
+    "example": "Every discipline—structural, MEP, and survey—must sign the pour card before batching starts.",
+    "collocationPersian": [
+      "امضای مجوز شروع بتن‌ریزی",
+      "چک‌لیست مشترک پیش از بتن‌ریزی",
+      "نقطه توقف الزامی (Hold Point)"
+    ]
+  },
+  {
+    "id": "v107",
+    "month": 4,
+    "lesson": 16,
+    "session": 1,
+    "topic": "Pre-Pour Inspection & Embedded Items",
+    "term": "Embedded Plates & Sleeves",
+    "pronunciation": "im-BED-id playts / sleevz",
+    "persian": "صفحات مدفون (بیس‌پلیت) و غلاف‌های عبوری",
+    "collocations": [
+      "MEP pipe sleeves",
+      "puddle flange",
+      "box-out opening"
+    ],
+    "example": "Double-check all MEP sleeves and steel embed plates before closing the wall shuttering.",
+    "collocationPersian": [
+      "غلاف‌های عبوری لوله‌های تاسیساتی",
+      "فلنج آب‌بند وسط غلاف (پادل فلنج)",
+      "بازشوی تعبیه‌شده در قالب"
+    ]
+  },
+  {
+    "id": "v108",
+    "month": 4,
+    "lesson": 16,
+    "session": 2,
+    "topic": "Pre-Pour Inspection & Embedded Items",
+    "term": "Anchor Bolts & Template",
+    "pronunciation": "ANG-ker bohlts / TEM-plit",
+    "persian": "انکربولت‌ها و شابلون نصب",
+    "collocations": [
+      "rigid steel template",
+      "bolt projection & threads",
+      "wrap threads with tape"
+    ],
+    "example": "Secure anchor bolts with a rigid steel template and tape the threads to protect them from concrete splash.",
+    "collocationPersian": [
+      "شابلون فولادی صلب انکربولت",
+      "بیرون‌زدگی و رزوه بلت‌ها",
+      "پوشاندن رزوه‌ها با نوار محافظ"
+    ]
+  },
+  {
+    "id": "v109",
+    "month": 4,
+    "lesson": 16,
+    "session": 2,
+    "topic": "Pre-Pour Inspection & Embedded Items",
+    "term": "Waterstop (PVC / Hydrophilic)",
+    "pronunciation": "WAW-ter-stop",
+    "persian": "واتراستاپ (نوار آب‌بند درز بتن)",
+    "collocations": [
+      "center-bulb PVC waterstop",
+      "heat-welded splice",
+      "prevent folding during pour"
+    ],
+    "example": "Tie the PVC waterstop straight to the rebar with wire rings so concrete pressure does not fold it.",
+    "collocationPersian": [
+      "واتراستاپ PVC حباب‌دار میانی",
+      "جوش حرارتی اتصال واتراستاپ",
+      "جلوگیری از تاخوردن حین بتن‌ریزی"
+    ]
+  },
+  {
+    "id": "v110",
+    "month": 4,
+    "lesson": 16,
+    "session": 3,
+    "topic": "Pre-Pour Inspection & Embedded Items",
+    "term": "Formwork Cleanliness & Blow-Out",
+    "pronunciation": "KLEN-li-nes / bloh-owt",
+    "persian": "تمیزکاری قالب و بادگرفتن پیش از بتن‌ریزی",
+    "collocations": [
+      "remove tie-wire clippings",
+      "compressed air blow-out",
+      "wash-out trap"
+    ],
+    "example": "Blow out all sawdust, tie-wire offcuts, and standing water from the column base before closing the trap.",
+    "collocationPersian": [
+      "جمع‌آوری خرده‌های سیم آرماتوربندی",
+      "دمیدن هوای فشرده برای تمیزکاری",
+      "دریچه شستشو در کف قالب"
+    ]
+  },
+  {
+    "id": "v111",
+    "month": 4,
+    "lesson": 16,
+    "session": 3,
+    "topic": "Pre-Pour Inspection & Embedded Items",
+    "term": "MEP Clash Clearance",
+    "pronunciation": "em-ee-pee klash",
+    "persian": "رفع تداخل تاسیسات با سازه",
+    "collocations": [
+      "conduit spacing",
+      "no pipes through shear zone",
+      "co-ordinated drawing"
+    ],
+    "example": "Relocate the electrical conduit bundle away from the column core to maintain structural section.",
+    "collocationPersian": [
+      "فاصله استاندارد بین لوله‌های برق",
+      "ممنوعیت عبور لوله از ناحیه برشی",
+      "نقشه هماهنگ‌شده تاسیسات و سازه"
+    ]
+  },
+  {
+    "id": "v112",
+    "month": 4,
+    "lesson": 16,
+    "session": 3,
+    "topic": "Pre-Pour Inspection & Embedded Items",
+    "term": "Pour Sequence Plan",
+    "pronunciation": "por SEE-kwuns plan",
+    "persian": "طرح توالی بتن‌ریزی",
+    "collocations": [
+      "prevent cold joints",
+      "backup concrete pump",
+      "pour rate m³/hour"
+    ],
+    "example": "Submit a pour sequence plan showing pump positions and delivery intervals before large pours.",
+    "collocationPersian": [
+      "جلوگیری از تشکیل درز سرد",
+      "پمپ بتن رزرو آماده به کار",
+      "نرخ بتن‌ریزی بر حسب مترمکعب در ساعت"
+    ]
+  },
+  {
+    "id": "v113",
+    "month": 5,
+    "lesson": 17,
+    "session": 1,
+    "topic": "Concrete Mix Design & Delivery",
+    "term": "Mix Design & Trial Mix",
+    "pronunciation": "miks di-ZAYN / TRAY-ul miks",
+    "persian": "طرح اختلاط بتن و بچ آزمایشی",
+    "collocations": [
+      "approved C40 mix design",
+      "water-cement ratio",
+      "28-day trial strength"
+    ],
+    "example": "Approve the batching plant's C40/50 mix design only after passing 28-day trial mix results.",
+    "collocationPersian": [
+      "طرح اختلاط تاییدشده C40",
+      "نسبت آب به سیمان",
+      "مقاومت آزمایشی ۲۸ روزه"
+    ]
+  },
+  {
+    "id": "v114",
+    "month": 5,
+    "lesson": 17,
+    "session": 1,
+    "topic": "Concrete Mix Design & Delivery",
+    "term": "Water-Cement (W/C) Ratio",
+    "pronunciation": "WAW-ter si-MENT RAY-shoh",
+    "persian": "نسبت آب به سیمان",
+    "collocations": [
+      "maximum 0.42 w/c ratio",
+      "prohibit adding water on site",
+      "durability exposure class"
+    ],
+    "example": "Adding water to the transit mixer on site ruins the w/c ratio and is strictly prohibited.",
+    "collocationPersian": [
+      "حداکثر نسبت آب به سیمان ۰.۴۲",
+      "ممنوعیت افزودن آب در کارگاه",
+      "رده محیطی و دوام بتن"
+    ]
+  },
+  {
+    "id": "v115",
+    "month": 5,
+    "lesson": 17,
+    "session": 2,
+    "topic": "Concrete Mix Design & Delivery",
+    "term": "Batching Ticket / Delivery Docket",
+    "pronunciation": "BACH-ing TIK-it",
+    "persian": "قبض بچینگ (برگه ارسال بتن)",
+    "collocations": [
+      "batching timestamp",
+      "mix code & volume",
+      "admixture dosage"
+    ],
+    "example": "Check the batching timestamp on every ticket; reject any truck exceeding 90 minutes from mixing.",
+    "collocationPersian": [
+      "ساعت دقیق بارگیری در بچینگ",
+      "کد طرح اختلاط و حجم بتن",
+      "دوز دقیق مواد افزودنی"
+    ]
+  },
+  {
+    "id": "v116",
+    "month": 5,
+    "lesson": 17,
+    "session": 2,
+    "topic": "Concrete Mix Design & Delivery",
+    "term": "Slump Test & Workability",
+    "pronunciation": "slump test / wer-ka-BIL-i-tee",
+    "persian": "آزمایش اسلامپ و روانی بتن",
+    "collocations": [
+      "target slump 120±25 mm",
+      "slump flow (SCC)",
+      "collapsed slump"
+    ],
+    "example": "The slump measured 195 mm against the 150 mm upper limit—reject the load immediately.",
+    "collocationPersian": [
+      "اسلامپ هدف ۱۲۰ با تلرانس ۲۵± میلی‌متر",
+      "جریان اسلامپ برای بتن خودتراکم (SCC)",
+      "اسلامپ فروریخته (مردود)"
+    ]
+  },
+  {
+    "id": "v117",
+    "month": 5,
+    "lesson": 17,
+    "session": 3,
+    "topic": "Concrete Mix Design & Delivery",
+    "term": "Concrete Temperature (Hot/Cold Weather)",
+    "pronunciation": "KON-kreet TEM-pra-cher",
+    "persian": "دمای بتن تازه (بتن‌ریزی هوای گرم/سرد)",
+    "collocations": [
+      "maximum 32°C at placement",
+      "chilled water / flake ice",
+      "night concreting"
+    ],
+    "example": "Measure concrete temperature at the chute; reject any truck exceeding 32°C in hot weather.",
+    "collocationPersian": [
+      "حداکثر دمای ۳۲ درجه هنگام ریختن",
+      "استفاده از آب سرد یا یخ پولکی",
+      "بتن‌ریزی شبانه در هوای گرم"
+    ]
+  },
+  {
+    "id": "v118",
+    "month": 5,
+    "lesson": 17,
+    "session": 3,
+    "topic": "Concrete Mix Design & Delivery",
+    "term": "Superplasticizer & Retarder",
+    "pronunciation": "soo-per-PLAS-ti-say-zer",
+    "persian": "فوق‌روان‌کننده و کندگیرکننده بتن",
+    "collocations": [
+      "approved admixture dosage",
+      "maintain slump retention",
+      "prevent flash set"
+    ],
+    "example": "Re-dosing superplasticizer on site is allowed only per the approved method statement under supervision.",
+    "collocationPersian": [
+      "دوز مصوب ماده افزودنی",
+      "حفظ کارایی و اسلامپ بتن",
+      "جلوگیری از گیرش آنی بتن"
+    ]
+  },
+  {
+    "id": "v119",
+    "month": 5,
+    "lesson": 17,
+    "session": 3,
+    "topic": "Concrete Mix Design & Delivery",
+    "term": "SRC / GGBS / Microsilica",
+    "pronunciation": "es-ar-see / jee-jee-bee-es",
+    "persian": "سیمان ضدسولفات، سرباره و میکروسیلیس",
+    "collocations": [
+      "sulfate-resistant cement",
+      "chloride ingress resistance",
+      "supplementary cementitious materials"
+    ],
+    "example": "Foundation concrete in aggressive soil must contain 50% GGBS to resist sulfate and chloride attack.",
+    "collocationPersian": [
+      "سیمان مقاوم در برابر سولفات (تیپ ۵)",
+      "مقاومت در برابر نفوذ یون کلر",
+      "مواد پوزولانی و جایگزین سیمان"
+    ]
+  },
+  {
+    "id": "v120",
+    "month": 5,
+    "lesson": 18,
+    "session": 1,
+    "topic": "Placement, Vibration & Finishing",
+    "term": "Poker / Immersion Vibrator",
+    "pronunciation": "POH-ker VAY-bray-ter",
+    "persian": "ویبراتور شلنگی بتن",
+    "collocations": [
+      "standby backup vibrator",
+      "vertical insertion",
+      "avoid touching rebar"
+    ],
+    "example": "Keep at least one working standby poker vibrator on deck before commencing the slab pour.",
+    "collocationPersian": [
+      "ویبراتور رزرو آماده در محل",
+      "ورود عمودی شلنگ ویبراتور",
+      "پرهیز از تماس با میلگردها"
+    ]
+  },
+  {
+    "id": "v121",
+    "month": 5,
+    "lesson": 18,
+    "session": 1,
+    "topic": "Placement, Vibration & Finishing",
+    "term": "Segregation & Free-Fall Height",
+    "pronunciation": "seg-ri-GAY-shun",
+    "persian": "جداشدگی سنگدانه‌ها و ارتفاع سقوط آزاد بتن",
+    "collocations": [
+      "maximum 1.5m drop height",
+      "use tremie trunking",
+      "prevent coarse aggregate separation"
+    ],
+    "example": "Do not drop concrete from 4 meters inside the column—use a flexible elephant trunk to stop segregation.",
+    "collocationPersian": [
+      "حداکثر ارتفاع سقوط آزاد ۱.۵ متر",
+      "استفاده از لوله ترمی یا خرطومی",
+      "جلوگیری از جداشدگی سنگدانه‌ها"
+    ]
+  },
+  {
+    "id": "v122",
+    "month": 5,
+    "lesson": 18,
+    "session": 2,
+    "topic": "Placement, Vibration & Finishing",
+    "term": "Bleeding & Plastic Shrinkage",
+    "pronunciation": "BLEE-ding / PLAS-tik SHRING-kij",
+    "persian": "آب‌انداختگی و ترک جمع‌شدگی پلاستیک",
+    "collocations": [
+      "evaporation rate",
+      "windbreaks & fogging",
+      "avoid troweling bleed water"
+    ],
+    "example": "Never power-trowel standing bleed water back into the slab surface, or dusting and scaling will follow.",
+    "collocationPersian": [
+      "نرخ تبخیر آب سطحی",
+      "بادشکن و مه‌پاش رطوبتی",
+      "پرهیز از ماله کشیدن روی آب‌انداختگی"
+    ]
+  },
+  {
+    "id": "v123",
+    "month": 5,
+    "lesson": 18,
+    "session": 2,
+    "topic": "Placement, Vibration & Finishing",
+    "term": "Cold Joint",
+    "pronunciation": "kohld joynt",
+    "persian": "درز سرد بتن‌ریزی",
+    "collocations": [
+      "initial setting time",
+      "layer-by-layer consolidation",
+      "truck supply interruption"
+    ],
+    "example": "A 2-hour batching breakdown risked creating a cold joint across the bridge girder.",
+    "collocationPersian": [
+      "زمان گیرش اولیه بتن",
+      "تراکم لایه‌به‌لایه پیوسته",
+      "وقفه در رسیدن میکسرهای بتن"
+    ]
+  },
+  {
+    "id": "v124",
+    "month": 5,
+    "lesson": 18,
+    "session": 3,
+    "topic": "Placement, Vibration & Finishing",
+    "term": "Power Trowel & Broom Finish",
+    "pronunciation": "POW-er TROW-ul / broom FIN-ish",
+    "persian": "ماله پروانه‌ای و پرداخت جارویی (ضدلغزش)",
+    "collocations": [
+      "flatness tolerance FF/FL",
+      "non-slip ramp texture",
+      "bull float"
+    ],
+    "example": "Apply a transverse broom finish on the parking ramp for wet-weather skid resistance.",
+    "collocationPersian": [
+      "تلرانس تسطیح و همواری FF/FL",
+      "بافت ضدلغزش سطح رمپ",
+      "ماله پروانه‌ای یا تخته ماله بزرگ"
+    ]
+  },
+  {
+    "id": "v125",
+    "month": 5,
+    "lesson": 18,
+    "session": 3,
+    "topic": "Placement, Vibration & Finishing",
+    "term": "Curing Regime (Wet Hessian)",
+    "pronunciation": "KYOO-ring ri-ZHEEM",
+    "persian": "برنامه عمل‌آوری بتن (گونی خیس)",
+    "collocations": [
+      "7-day continuous wet curing",
+      "polythene sheeting",
+      "ponding on slabs"
+    ],
+    "example": "Start wet hessian curing immediately after final set and keep it continuously damp for 7 days.",
+    "collocationPersian": [
+      "۷ روز عمل‌آوری مرطوب پیوسته",
+      "پوشاندن با نایلون و گونی خیس",
+      "آب‌بندی و غرقاب‌کردن دال‌ها"
+    ]
+  },
+  {
+    "id": "v126",
+    "month": 5,
+    "lesson": 18,
+    "session": 3,
+    "topic": "Placement, Vibration & Finishing",
+    "term": "Curing Compound",
+    "pronunciation": "KYOO-ring KOM-pownd",
+    "persian": "ماده کیورینگ (غشای عمل‌آوری)",
+    "collocations": [
+      "spray-applied membrane",
+      "check bond with future tiles",
+      "application rate"
+    ],
+    "example": "Do not spray wax-based curing compound on floors that will later receive epoxy coating or tiles.",
+    "collocationPersian": [
+      "غشای کیورینگ پاششی",
+      "کنترل چسبندگی با کاشی و ملات بعدی",
+      "نرخ پاشش بر مترمربع"
+    ]
+  },
+  {
+    "id": "v127",
+    "month": 5,
+    "lesson": 19,
+    "session": 1,
+    "topic": "Concrete Testing & Defects",
+    "term": "Compressive Strength Cube / Cylinder",
+    "pronunciation": "kom-PRES-iv strength kyoob",
+    "persian": "نمونه مکعبی/استوانه‌ای مقاومت فشاری",
+    "collocations": [
+      "7-day & 28-day crushing",
+      "curing tank temperature",
+      "sample batch ID"
+    ],
+    "example": "Cast six cubes per 50 m³ poured, mark them clearly, and store them in the site curing tank.",
+    "collocationPersian": [
+      "آزمایش شکست ۷ و ۲۸ روزه",
+      "دمای استاندارد حوضچه عمل‌آوری",
+      "شماره شناسایی بچ نمونه‌گیری"
+    ]
+  },
+  {
+    "id": "v128",
+    "month": 5,
+    "lesson": 19,
+    "session": 1,
+    "topic": "Concrete Testing & Defects",
+    "term": "Honeycombing & Rock Pockets",
+    "pronunciation": "HUN-ee-kom-ing",
+    "persian": "کرموشدگی و شن‌نمود بتن",
+    "collocations": [
+      "inadequate vibration",
+      "exposed reinforcement",
+      "approved repair mortar"
+    ],
+    "example": "Strip the formwork in our presence; unauthorized patching of honeycombing is a serious violation.",
+    "collocationPersian": [
+      "ویبره ناکافی هنگام اجرا",
+      "نمایان‌شدن میلگرد (لخت‌شدن)",
+      "ملات ترمیمی تاییدشده"
+    ]
+  },
+  {
+    "id": "v129",
+    "month": 5,
+    "lesson": 19,
+    "session": 2,
+    "topic": "Concrete Testing & Defects",
+    "term": "Blowholes / Bug Holes",
+    "pronunciation": "BLOH-hohlz",
+    "persian": "حفره‌های ریز هوا روی سطح بتن",
+    "collocations": [
+      "architectural fair-faced concrete",
+      "excessive release agent",
+      "cosmetic skim coat"
+    ],
+    "example": "Reduce blowholes on fair-faced walls by optimizing vibration duration and form-oil thickness.",
+    "collocationPersian": [
+      "بتن اکسپوز نما (معماری)",
+      "مصرف بیش از حد روغن قالب",
+      "بتونه و پرداخت ظاهری سطح"
+    ]
+  },
+  {
+    "id": "v130",
+    "month": 5,
+    "lesson": 19,
+    "session": 2,
+    "topic": "Concrete Testing & Defects",
+    "term": "Core Testing (Coring)",
+    "pronunciation": "kor TES-ting",
+    "persian": "مغزه‌گیری بتن",
+    "collocations": [
+      "rebar covermeter scan before coring",
+      "equivalent cube strength",
+      "fill core holes with non-shrink grout"
+    ],
+    "example": "When 28-day cubes fail, instruct independent core extraction after scanning to avoid cutting rebar.",
+    "collocationPersian": [
+      "اسکن آرماتوریاب پیش از مغزه‌گیری",
+      "مقاومت مکعبی معادل",
+      "پرکردن جای مغزه با گروت غیرمنقبض"
+    ]
+  },
+  {
+    "id": "v131",
+    "month": 5,
+    "lesson": 19,
+    "session": 3,
+    "topic": "Concrete Testing & Defects",
+    "term": "NDT (Schmidt Hammer & UPV)",
+    "pronunciation": "shmit HAM-er / yoo-pee-vee",
+    "persian": "آزمایش غیرمخرب چکش اشمیت و اولتراسونیک",
+    "collocations": [
+      "rebound number",
+      "ultrasonic pulse velocity",
+      "assess uniformity"
+    ],
+    "example": "Use UPV testing to assess internal concrete uniformity behind the honeycombed shear wall.",
+    "collocationPersian": [
+      "عدد بازگشت چکش اشمیت",
+      "سرعت پالس فراصوت (UPV)",
+      "ارزیابی یکنواختی کیفیت بتن"
+    ]
+  },
+  {
+    "id": "v132",
+    "month": 5,
+    "lesson": 19,
+    "session": 3,
+    "topic": "Concrete Testing & Defects",
+    "term": "Non-Shrink Grout Repair",
+    "pronunciation": "non-shringk growt",
+    "persian": "ترمیم با گروت منبسط‌شونده (بدون جمع‌شدگی)",
+    "collocations": [
+      "saw-cut feather edges",
+      "expose sound substrate",
+      "bonding primer"
+    ],
+    "example": "Saw-cut the defective perimeter squarely to 15 mm depth before applying approved non-shrink repair mortar.",
+    "collocationPersian": [
+      "برش عمود با کاتر (بدون لبه نازک)",
+      "رسیدن به بستر بتن سالم",
+      "پرایمر چسبندگی پیش از ترمیم"
+    ]
+  },
+  {
+    "id": "v133",
+    "month": 5,
+    "lesson": 19,
+    "session": 3,
+    "topic": "Concrete Testing & Defects",
+    "term": "Epoxy Crack Injection",
+    "pronunciation": "i-POK-see krak in-JEK-shun",
+    "persian": "تزریق رزین اپوکسی در ترک‌های سازه‌ای",
+    "collocations": [
+      "crack width gauge",
+      "low-viscosity epoxy",
+      "structural vs dormant crack"
+    ],
+    "example": "Measure crack width with a crack microscope before deciding between epoxy injection or flexible sealing.",
+    "collocationPersian": [
+      "گیج اندازه‌گیری عرض ترک",
+      "رزین اپوکسی با ویسکوزیته پایین",
+      "ترک سازه‌ای در برابر ترک غیرفعال"
+    ]
+  },
+  {
+    "id": "v134",
+    "month": 5,
+    "lesson": 20,
+    "session": 1,
+    "topic": "Batching Plant & Quality Audits",
+    "term": "Batching Plant Calibration",
+    "pronunciation": "BACH-ing plant kal-i-BRAY-shun",
+    "persian": "کالیبراسیون بچینگ‌پلانت",
+    "collocations": [
+      "weigh-hopper calibration certificate",
+      "moisture probe",
+      "quarterly audit"
+    ],
+    "example": "Audit the ready-mix supplier's weigh-scale calibration certificates before certifying concrete supply.",
+    "collocationPersian": [
+      "گواهی کالیبراسیون باسکول مصالح",
+      "سنسور رطوبت‌سنج سنگدانه",
+      "ممیزی فصلی کارخانه بچینگ"
+    ]
+  },
+  {
+    "id": "v135",
+    "month": 5,
+    "lesson": 20,
+    "session": 1,
+    "topic": "Batching Plant & Quality Audits",
+    "term": "Aggregate Moisture Correction",
+    "pronunciation": "AG-ri-git MOYS-cher",
+    "persian": "اصلاح رطوبت سنگدانه‌ها در بچینگ",
+    "collocations": [
+      "saturated surface dry (SSD)",
+      "free surface moisture",
+      "adjust batch water"
+    ],
+    "example": "Check that the plant adjusts batch water daily based on stockpile sand moisture content.",
+    "collocationPersian": [
+      "حالت اشباع با سطح خشک (SSD)",
+      "رطوبت آزاد سطحی سنگدانه",
+      "تنظیم آب طرح اختلاط"
+    ]
+  },
+  {
+    "id": "v136",
+    "month": 5,
+    "lesson": 20,
+    "session": 2,
+    "topic": "Batching Plant & Quality Audits",
+    "term": "Alkali-Silica Reaction (ASR)",
+    "pronunciation": "AL-ka-lay SIL-i-ka",
+    "persian": "واکنش قلیایی-سیلیسی سنگدانه‌ها",
+    "collocations": [
+      "petrographic analysis",
+      "non-reactive aggregate",
+      "long-term expansion cracking"
+    ],
+    "example": "Require annual petrographic and ASR test reports from the quarry supplying coarse aggregate.",
+    "collocationPersian": [
+      "آزمایش پتروگرافی سنگدانه",
+      "سنگدانه غیرواکنش‌زا",
+      "ترک‌خوردگی انبساطی بلندمدت"
+    ]
+  },
+  {
+    "id": "v137",
+    "month": 5,
+    "lesson": 20,
+    "session": 2,
+    "topic": "Batching Plant & Quality Audits",
+    "term": "Chloride & Sulfate Content",
+    "pronunciation": "KLOR-ayd / SUL-fayt",
+    "persian": "میزان کلرید و سولفات آب و مصالح",
+    "collocations": [
+      "potable mixing water",
+      "prevent rebar corrosion",
+      "chemical analysis report"
+    ],
+    "example": "Verify chloride and sulfate test certificates for both aggregates and mixing water.",
+    "collocationPersian": [
+      "آب آشامیدنی برای ساخت بتن",
+      "جلوگیری از خوردگی آرماتور",
+      "گزارش آنالیز شیمیایی آب"
+    ]
+  },
+  {
+    "id": "v138",
+    "month": 5,
+    "lesson": 20,
+    "session": 3,
+    "topic": "Batching Plant & Quality Audits",
+    "term": "RCPT (Chloride Permeability)",
+    "pronunciation": "ar-see-pee-tee",
+    "persian": "آزمایش نفوذپذیری یون کلرید بتن",
+    "collocations": [
+      "under 1000 coulombs",
+      "marine durability",
+      "water absorption test"
+    ],
+    "example": "Coastal bridge piers must pass RCPT below 1,000 coulombs at 56 days.",
+    "collocationPersian": [
+      "زیر ۱۰۰۰ کولن (نفوذپذیری بسیار کم)",
+      "دوام در محیط دریایی و خورنده",
+      "آزمایش جذب آب بتن"
+    ]
+  },
+  {
+    "id": "v139",
+    "month": 5,
+    "lesson": 20,
+    "session": 3,
+    "topic": "Batching Plant & Quality Audits",
+    "term": "Self-Compacting Concrete (SCC)",
+    "pronunciation": "self-kom-PAK-ting KON-kreet",
+    "persian": "بتن خودمتراکم (SCC)",
+    "collocations": [
+      "slump-flow & J-ring test",
+      "heavily congested rebar",
+      "zero segregation"
+    ],
+    "example": "For the densely reinforced transfer wall, approve an SCC mix verified by J-ring and T500 tests.",
+    "collocationPersian": [
+      "آزمایش اسلامپ-فلو و حلقه J",
+      "آرماتوربندی بسیار متراکم",
+      "عدم جداشدگی کامل سنگدانه‌ها"
+    ]
+  },
+  {
+    "id": "v140",
+    "month": 5,
+    "lesson": 20,
+    "session": 3,
+    "topic": "Batching Plant & Quality Audits",
+    "term": "Cube Crushing Witness",
+    "pronunciation": "kyoob KRUSH-ing WIT-nes",
+    "persian": "نظارت بر شکست نمونه‌های بتن در آزمایشگاه",
+    "collocations": [
+      "third-party accredited lab",
+      "loading rate check",
+      "fracture pattern"
+    ],
+    "example": "Our QA inspector will witness 28-day cube crushing for Pier P4 at the independent lab tomorrow.",
+    "collocationPersian": [
+      "آزمایشگاه معتبر شخص ثالث",
+      "کنترل نرخ بارگذاری دستگاه جک",
+      "الگوی شکست صحیح نمونه مکعبی"
+    ]
+  },
+  {
+    "id": "v141",
+    "month": 6,
+    "lesson": 21,
+    "session": 1,
+    "topic": "Structural Steelwork & Welding",
+    "term": "Mill Test Certificate (MTC)",
+    "pronunciation": "mil test ser-TIF-i-kit",
+    "persian": "گواهی آزمایش کارخانه فولاد (شماره ذوب)",
+    "collocations": [
+      "EN 10204 3.1 certificate",
+      "heat number traceability",
+      "yield & tensile strength"
+    ],
+    "example": "Cross-check stamped heat numbers on the steel plates against the EN 10204 3.1 Mill Test Certificate.",
+    "collocationPersian": [
+      "گواهینامه کیفی EN 10204 3.1",
+      "قابلیت ردیابی شماره ذوب (Heat No)",
+      "تنش تسلیم و مقاومت کششی"
+    ]
+  },
+  {
+    "id": "v142",
+    "month": 6,
+    "lesson": 21,
+    "session": 1,
+    "topic": "Structural Steelwork & Welding",
+    "term": "WPS & Welder Qualification",
+    "pronunciation": "dub-ul-yoo pee es / WEL-der",
+    "persian": "دستورالعمل جوشکاری (WPS) و گواهینامه جوشکار",
+    "collocations": [
+      "approved WPS & PQR",
+      "valid welder ID card",
+      "welding consumable storage"
+    ],
+    "example": "Verify every welder's qualification badge matches the approved WPS before welding starts.",
+    "collocationPersian": [
+      "دستورالعمل جوش مصوب (WPS و PQR)",
+      "کارت صلاحیت معتبر جوشکار",
+      "نگهداری استاندارد الکترود در آون"
+    ]
+  },
+  {
+    "id": "v143",
+    "month": 6,
+    "lesson": 21,
+    "session": 2,
+    "topic": "Structural Steelwork & Welding",
+    "term": "Weld NDT (UT / MPI / RT)",
+    "pronunciation": "weld en-dee-tee",
+    "persian": "آزمایش‌های غیرمخرب جوش (التراسونیک/ذرات مغناطیسی)",
+    "collocations": [
+      "100% visual inspection",
+      "ultrasonic testing (UT)",
+      "magnetic particle inspection (MPI)"
+    ],
+    "example": "All full-penetration butt welds require 100% ultrasonic testing by an ASNT Level II inspector.",
+    "collocationPersian": [
+      "۱۰۰ درصد بازرسی چشمی جوش (VT)",
+      "تست التراسونیک جوش (UT)",
+      "تست ذرات مغناطیسی (MPI)"
+    ]
+  },
+  {
+    "id": "v144",
+    "month": 6,
+    "lesson": 21,
+    "session": 2,
+    "topic": "Structural Steelwork & Welding",
+    "term": "HSFG Bolts & Torque Wrench",
+    "pronunciation": "aych-es-ef-jee bohlts / tork rench",
+    "persian": "پیچ‌های پرمقاومت و آچار ترک‌متر",
+    "collocations": [
+      "snug-tight & turn-of-nut",
+      "direct tension indicator (DTI)",
+      "calibrated torque wrench"
+    ],
+    "example": "Witness bolt tensioning with a calibrated torque wrench and mark verified bolts with paint.",
+    "collocationPersian": [
+      "سفت‌کردن اولیه و روش چرخش مهره",
+      "واشر نشانگر کشش مستقیم (DTI)",
+      "آچار ترکمتر کالیبره‌شده"
+    ]
+  },
+  {
+    "id": "v145",
+    "month": 6,
+    "lesson": 21,
+    "session": 3,
+    "topic": "Structural Steelwork & Welding",
+    "term": "Blast Cleaning & DFT Coating",
+    "pronunciation": "blast KLEE-ning / dee-ef-tee",
+    "persian": "سندبلاست و ضخامت فیلم خشک رنگ (DFT)",
+    "collocations": [
+      "Sa 2.5 blast profile",
+      "dry film thickness gauge",
+      "intumescent fireproofing"
+    ],
+    "example": "Verify Sa 2.5 surface blast cleanliness before primer application and measure final DFT.",
+    "collocationPersian": [
+      "پروفیل سندبلاست استاندارد Sa 2.5",
+      "ضخامت‌سنج رنگ خشک (DFT)",
+      "پوشش منبسط‌شونده ضدحریق"
+    ]
+  },
+  {
+    "id": "v146",
+    "month": 6,
+    "lesson": 21,
+    "session": 3,
+    "topic": "Structural Steelwork & Welding",
+    "term": "Baseplate Grouting",
+    "pronunciation": "BAYS-playt GROWT-ing",
+    "persian": "گروت‌ریزی زیر بیس‌پلیت ستون",
+    "collocations": [
+      "leveling nuts & shims",
+      "non-shrink high-strength grout",
+      "full contact bearing"
+    ],
+    "example": "After confirming steel column plumbness, pack non-shrink grout completely under the baseplate.",
+    "collocationPersian": [
+      "مهره‌های تراز و ورق‌های شیم",
+      "گروت پرمقاومت بدون انقباض",
+      "تماس کامل و یکنواخت صفحه ستون"
+    ]
+  },
+  {
+    "id": "v147",
+    "month": 6,
+    "lesson": 21,
+    "session": 3,
+    "topic": "Structural Steelwork & Welding",
+    "term": "Intumescent Paint",
+    "pronunciation": "in-too-MES-unt paynt",
+    "persian": "رنگ ضدحریق منبسط‌شونده",
+    "collocations": [
+      "2-hour fire rating",
+      "pin-gauge thickness check",
+      "damage touch-up"
+    ],
+    "example": "Confirm the intumescent fireproofing DFT meets the 120-minute structural fire-resistance rating.",
+    "collocationPersian": [
+      "مقاومت ۲ ساعته در برابر حریق",
+      "کنترل ضخامت پوشش با گیج سوزنی",
+      "لکه‌گیری نواحی آسیب‌دیده"
+    ]
+  },
+  {
+    "id": "v148",
+    "month": 6,
+    "lesson": 22,
+    "session": 1,
+    "topic": "Precast & Bridge Superstructure",
+    "term": "Precast Prestressed Girder",
+    "pronunciation": "pree-KAST GER-der",
+    "persian": "تیر پیش‌ساخته پیش‌تنیده پل",
+    "collocations": [
+      "precast yard audit",
+      "girder camber check",
+      "lifting hooks & spreader beam"
+    ],
+    "example": "Inspect precast girders at the factory yard for cracks, camber, and cube strength prior to delivery.",
+    "collocationPersian": [
+      "ممیزی کارگاه پیش‌ساخته",
+      "کنترل خیز منفی تیرهای پل",
+      "قلاب‌های بلندکردن و تیر تعادل"
+    ]
+  },
+  {
+    "id": "v149",
+    "month": 6,
+    "lesson": 22,
+    "session": 1,
+    "topic": "Precast & Bridge Superstructure",
+    "term": "Elastomeric / Pot Bearing",
+    "pronunciation": "i-las-to-MER-ik BAIR-ing",
+    "persian": "نئوپرن و تکیه‌گاه الاستومری پل",
+    "collocations": [
+      "bearing pedestal level",
+      "shear test certificate",
+      "preset thermal offset"
+    ],
+    "example": "Check bearing plinth elevation to ±2 mm tolerance before setting the elastomeric bridge bearings.",
+    "collocationPersian": [
+      "تراز دقیق پد نئوپرن تکیه‌گاه",
+      "گواهی تست برشی نئوپرن",
+      "پیش‌تنظیم جابه‌جایی حرارتی"
+    ]
+  },
+  {
+    "id": "v150",
+    "month": 6,
+    "lesson": 22,
+    "session": 2,
+    "topic": "Precast & Bridge Superstructure",
+    "term": "Bridge Expansion Joint",
+    "pronunciation": "ik-SPAN-shun joynt",
+    "persian": "درز انبساط عرشه پل",
+    "collocations": [
+      "modular expansion joint",
+      "gap width at ambient temp",
+      "watertight neoprene seal"
+    ],
+    "example": "Adjust the expansion joint installation gap strictly according to bridge deck temperature.",
+    "collocationPersian": [
+      "درز انبساط ماژولار پل",
+      "عرض درز در دمای محیط",
+      "نوار آب‌بند نئوپرن درز انبساط"
+    ]
+  },
+  {
+    "id": "v151",
+    "month": 6,
+    "lesson": 22,
+    "session": 2,
+    "topic": "Precast & Bridge Superstructure",
+    "term": "Launching Gantry / Tandem Lift",
+    "pronunciation": "LAWN-ching GAN-tree",
+    "persian": "خرپای پرتاب تیر پل و باربرداری هم‌زمان دو جرثقیل",
+    "collocations": [
+      "critical lifting plan",
+      "ground bearing mats",
+      "wind speed cutoff"
+    ],
+    "example": "Tandem crane lifting of the 45-ton girder requires an engineered crane mat check and signed PTW.",
+    "collocationPersian": [
+      "طرح باربرداری بحرانی (Critical Lift)",
+      "پدهای توزیع فشار زیر جک جرثقیل",
+      "حد مجاز سرعت باد برای توقف کار"
+    ]
+  },
+  {
+    "id": "v152",
+    "month": 6,
+    "lesson": 22,
+    "session": 3,
+    "topic": "Precast & Bridge Superstructure",
+    "term": "Diaphragm & Deck Stitching",
+    "pronunciation": "DAY-uh-fram / dek STICH-ing",
+    "persian": "تیر دیافراگم عرضی و دال عرشه",
+    "collocations": [
+      "composite deck slab",
+      "shear studs",
+      "continuity reinforcement"
+    ],
+    "example": "Inspect shear connectors and diaphragm continuity rebar before releasing the bridge deck pour.",
+    "collocationPersian": [
+      "دال عرشه کامپوزیت",
+      "گل‌میخ‌های برشی (Shear Studs)",
+      "آرماتور پیوستگی روی تکیه‌گاه"
+    ]
+  },
+  {
+    "id": "v153",
+    "month": 6,
+    "lesson": 22,
+    "session": 3,
+    "topic": "Precast & Bridge Superstructure",
+    "term": "Parapet & Crash Barrier",
+    "pronunciation": "PAIR-uh-pit / krash BAIR-ee-er",
+    "persian": "جان‌پناه و گاردریل بتنی نیوجرسی پل",
+    "collocations": [
+      "slip-form barrier",
+      "alignment stringline",
+      "expansion gap alignment"
+    ],
+    "example": "Ensure parapet expansion gaps line up directly over the main bridge deck movement joints.",
+    "collocationPersian": [
+      "نیوجرسی اجراشده با قالب لغزنده",
+      "ریسمان راهنمای تراز و مسیر",
+      "هم‌راستایی درز انبساط با عرشه"
+    ]
+  },
+  {
+    "id": "v154",
+    "month": 6,
+    "lesson": 22,
+    "session": 3,
+    "topic": "Precast & Bridge Superstructure",
+    "term": "Bridge Deck Waterproofing",
+    "pronunciation": "dek WAW-ter-proo-fing",
+    "persian": "عایق‌کاری رطوبتی عرشه پل",
+    "collocations": [
+      "torch-on membrane",
+      "pull-off adhesion test",
+      "protect before asphalt"
+    ],
+    "example": "Perform pull-off adhesion tests on the deck waterproofing membrane before laying the binder course.",
+    "collocationPersian": [
+      "عایق رطوبتی مشعلی (ایزوگام مهندسی)",
+      "تست چسبندگی کششی (Pull-off)",
+      "لایه محافظ پیش از آسفالت"
+    ]
+  },
+  {
+    "id": "v155",
+    "month": 6,
+    "lesson": 23,
+    "session": 1,
+    "topic": "Roadworks & Asphalt Paving",
+    "term": "Prime Coat & Tack Coat",
+    "pronunciation": "praym koht / tak koht",
+    "persian": "اندود نفوذی (پرایم‌کت) و اندود سطحی (تک‌کت)",
+    "collocations": [
+      "MC-70 prime coat",
+      "cure 24–48 hours",
+      "application rate L/m²"
+    ],
+    "example": "Verify prime coat penetration and 24-hour curing before allowing asphalt delivery trucks onto the base.",
+    "collocationPersian": [
+      "پرایم‌کت MC-70",
+      "۲۴ تا ۴۸ ساعت زمان عمل‌آوری",
+      "نرخ قیرپاشی بر لیتر در مترمربع"
+    ]
+  },
+  {
+    "id": "v156",
+    "month": 6,
+    "lesson": 23,
+    "session": 1,
+    "topic": "Roadworks & Asphalt Paving",
+    "term": "Job Mix Formula (JMF)",
+    "pronunciation": "job miks FOR-myoo-luh",
+    "persian": "طرح اختلاط آسفالت (JMF)",
+    "collocations": [
+      "Marshall stability & flow",
+      "bitumen content %",
+      "air voids ratio"
+    ],
+    "example": "Approve the asphalt Job Mix Formula only after a full-scale paving trial strip passes lab tests.",
+    "collocationPersian": [
+      "استحکام و روانی مارشال",
+      "درصد قیر مخلوط آسفالتی",
+      "نسبت فضای خالی آسفالت"
+    ]
+  },
+  {
+    "id": "v157",
+    "month": 6,
+    "lesson": 23,
+    "session": 2,
+    "topic": "Roadworks & Asphalt Paving",
+    "term": "Laydown & Rolling Temperature",
+    "pronunciation": "LAY-down TEM-pra-cher",
+    "persian": "دمای پخش و کوبش آسفالت",
+    "collocations": [
+      "infrared thermometer",
+      "minimum 135°C laydown",
+      "breakdown rolling"
+    ],
+    "example": "Check asphalt temperature inside the paver hopper; reject loads arriving below 135°C.",
+    "collocationPersian": [
+      "دماسنج لیزری (مادون قرمز)",
+      "حداقل دمای پخش ۱۳۵ درجه سانتی‌گراد",
+      "کوبش اولیه با غلطک"
+    ]
+  },
+  {
+    "id": "v158",
+    "month": 6,
+    "lesson": 23,
+    "session": 2,
+    "topic": "Roadworks & Asphalt Paving",
+    "term": "Wearing Course & Binder Course",
+    "pronunciation": "WAIR-ing kors / BAYN-der kors",
+    "persian": "لایه توپکا (رویه) و لایه بیندر (آستر آسفالت)",
+    "collocations": [
+      "compacted layer thickness",
+      "asphalt core extraction",
+      "97% Marshall density"
+    ],
+    "example": "Extract asphalt cores every 500 m² to verify both thickness and 97% Marshall compaction density.",
+    "collocationPersian": [
+      "ضخامت لایه آسفالت کوبیده‌شده",
+      "مغزه‌گیری از آسفالت اجراشده",
+      "۹۷ درصد تراکم مارشال"
+    ]
+  },
+  {
+    "id": "v159",
+    "month": 6,
+    "lesson": 23,
+    "session": 3,
+    "topic": "Roadworks & Asphalt Paving",
+    "term": "Longitudinal & Transverse Joint",
+    "pronunciation": "lon-ji-TOO-di-nul joynt",
+    "persian": "درز طولی و عرضی پخش آسفالت",
+    "collocations": [
+      "hot echelon paving",
+      "cut vertical cold edge",
+      "apply tack coat to joint"
+    ],
+    "example": "Saw-cut the cold longitudinal joint vertically and brush tack coat evenly before paving the next lane.",
+    "collocationPersian": [
+      "پخش هم‌زمان آسفالت گرم (اشلون)",
+      "برش عمودی لبه سرد آسفالت",
+      "اجرای تک‌کت روی درز اتصال"
+    ]
+  },
+  {
+    "id": "v160",
+    "month": 6,
+    "lesson": 23,
+    "session": 3,
+    "topic": "Roadworks & Asphalt Paving",
+    "term": "IRI (Surface Roughness)",
+    "pronunciation": "ay-ar-ay / RUF-nes",
+    "persian": "شاخص ناهمواری سطح آسفالت (IRI)",
+    "collocations": [
+      "3-meter straightedge",
+      "bump integrator",
+      "riding quality"
+    ],
+    "example": "Check finished wearing course smoothness with a 3-meter straightedge; max allowable deviation is 3 mm.",
+    "collocationPersian": [
+      "شمشه ۳ متری کنترل ناهمواری",
+      "دستگاه اندازه‌گیری ناهمواری (IRI)",
+      "کیفیت سواری روسازی"
+    ]
+  },
+  {
+    "id": "v161",
+    "month": 6,
+    "lesson": 23,
+    "session": 3,
+    "topic": "Roadworks & Asphalt Paving",
+    "term": "Kerbstone & Interlock Paving",
+    "pronunciation": "KERB-stohn / IN-ter-lok",
+    "persian": "جدول‌گذاری خیابان و کفپوش بتنی",
+    "collocations": [
+      "concrete haunching",
+      "expansion joint every 10m",
+      "bedding sand leveling"
+    ],
+    "example": "Ensure concrete haunching behind the kerbstones is compacted properly before backfilling the footpath.",
+    "collocationPersian": [
+      "بتن پشت‌بند جدول (هانچینگ)",
+      "درز انبساط هر ۱۰ متر",
+      "تراز کردن بستر ماسه‌ای زیر جدول"
+    ]
+  },
+  {
+    "id": "v162",
+    "month": 6,
+    "lesson": 24,
+    "session": 1,
+    "topic": "Temporary Traffic & Logistics",
+    "term": "Traffic Management Plan (TMP)",
+    "pronunciation": "TRAF-ik MAN-ij-ment plan",
+    "persian": "طرح مدیریت ترافیک موقت کارگاه",
+    "collocations": [
+      "approved detour signage",
+      "flagman / banksman",
+      "jersey barrier delineation"
+    ],
+    "example": "No lane closure may proceed without an approved Traffic Management Plan and police permit.",
+    "collocationPersian": [
+      "تابلوهای مصوب انحراف مسیر",
+      "پرچم‌دار و راهنمای ترافیک",
+      "جداسازی مسیر با نیوجرسی"
+    ]
+  },
+  {
+    "id": "v163",
+    "month": 6,
+    "lesson": 24,
+    "session": 1,
+    "topic": "Temporary Traffic & Logistics",
+    "term": "Trial Section / Mock-Up",
+    "pronunciation": "TRAY-ul SEK-shun / MOK-up",
+    "persian": "اجرای نمونه آزمایشی (ماکاپ)",
+    "collocations": [
+      "benchmark quality standard",
+      "approve before mass production",
+      "sign-off mock-up"
+    ],
+    "example": "Construct a 100-meter asphalt paving trial section to calibrate roller passes before full works.",
+    "collocationPersian": [
+      "استاندارد مرجع کیفیت اجرا",
+      "تایید پیش از تولید انبوه",
+      "تاییدیه رسمی نمونه ماکاپ"
+    ]
+  },
+  {
+    "id": "v164",
+    "month": 6,
+    "lesson": 24,
+    "session": 2,
+    "topic": "Temporary Traffic & Logistics",
+    "term": "Material Reconciliation",
+    "pronunciation": "ma-TEER-ee-ul ree-kon-sil-ee-AY-shun",
+    "persian": "تطبیق و کنترل مصرف مصالح",
+    "collocations": [
+      "theoretical vs actual usage",
+      "weighbridge tickets",
+      "wastage allowance"
+    ],
+    "example": "Reconcile asphalt weighbridge tickets against paved area and thickness at the end of every shift.",
+    "collocationPersian": [
+      "مقایسه مصرف تئوری و واقعی",
+      "قبض‌های باسکول حمل مصالح",
+      "درصد مجاز پرت مصالح"
+    ]
+  },
+  {
+    "id": "v165",
+    "month": 6,
+    "lesson": 24,
+    "session": 2,
+    "topic": "Temporary Traffic & Logistics",
+    "term": "Pavement Marking & Signage",
+    "pronunciation": "PAYV-ment MAR-king",
+    "persian": "خط‌کشی معابر و تابلوهای ترافیکی",
+    "collocations": [
+      "thermoplastic paint",
+      "glass beads retroreflectivity",
+      "cat's eyes road studs"
+    ],
+    "example": "Test retroreflectivity and film thickness of the thermoplastic lane markings prior to traffic opening.",
+    "collocationPersian": [
+      "رنگ ترافیکی ترموپلاستیک",
+      "دانه‌های شیشه‌ای بازتابنده نور",
+      "چشم‌گربه‌ای‌های کف جاده"
+    ]
+  },
+  {
+    "id": "v166",
+    "month": 6,
+    "lesson": 24,
+    "session": 3,
+    "topic": "Temporary Traffic & Logistics",
+    "term": "Slip-Forming",
+    "pronunciation": "slip-FOR-ming",
+    "persian": "بتن‌ریزی با قالب لغزنده",
+    "collocations": [
+      "low-slump slip-form mix",
+      "stringline sensor",
+      "contraction saw-cut joints"
+    ],
+    "example": "Saw-cut contraction joints into the slip-formed barrier within 12 hours to control shrinkage cracking.",
+    "collocationPersian": [
+      "بتن کم‌اسلامپ مخصوص قالب لغزنده",
+      "سنسور دنبال‌کننده سیم راهنما",
+      "برش کاتر درزهای انقباضی"
+    ]
+  },
+  {
+    "id": "v167",
+    "month": 6,
+    "lesson": 24,
+    "session": 3,
+    "topic": "Temporary Traffic & Logistics",
+    "term": "Sub-Base Tolerance",
+    "pronunciation": "sub-bays TOL-er-uns",
+    "persian": "تلرانس تراز لایه زیر اساس",
+    "collocations": [
+      "+0 / -15 mm level tolerance",
+      "blue-top survey pegs",
+      "trim with motor grader"
+    ],
+    "example": "Trim high spots on the road base so finished levels stay strictly within +0 / -10 mm tolerance.",
+    "collocationPersian": [
+      "تلرانس تراز صفر تا ۱۵- میلی‌متر",
+      "میخ‌های تراز نهایی بیس (Blue-top)",
+      "تسطیح دقیق با گریدر"
+    ]
+  },
+  {
+    "id": "v168",
+    "month": 6,
+    "lesson": 24,
+    "session": 3,
+    "topic": "Temporary Traffic & Logistics",
+    "term": "Skid Resistance & Texture Depth",
+    "pronunciation": "skid ri-ZIS-tuns",
+    "persian": "مقاومت لغزشی و عمق بافت سطح آسفالت",
+    "collocations": [
+      "sand patch test",
+      "British pendulum tester",
+      "polished stone value"
+    ],
+    "example": "Perform sand-patch texture depth checks along the highway curves prior to handover.",
+    "collocationPersian": [
+      "آزمایش لکه ماسه (زبری سطح)",
+      "دستگاه آونگ بریتانیا (اصطکاک)",
+      "ارزش صیقل‌پذیری سنگدانه"
+    ]
+  }
+]

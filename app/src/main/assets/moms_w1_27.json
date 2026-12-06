@@ -1,0 +1,1784 @@
+[
+  {
+    "id": "mom_01",
+    "week": 1,
+    "code": "WPM-001",
+    "phase": "Phase 1: Mobilization & Earthworks",
+    "title": "Project Kick-Off, Site Handover & Communication Protocol",
+    "dateLabel": "Week 01 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 1.5% | Actual 1.2% (-0.3%)",
+    "items": [
+      {
+        "itemNo": "1.1",
+        "category": "Progress & Schedule",
+        "discussion": "The Resident Engineer opened the kick-off meeting and confirmed the official Commencement Date. The Contractor shall submit the detailed Clause 8.3 Baseline Program in native Primavera P6 format within 21 days.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Week 03",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "1.2",
+        "category": "Technical & Submittals",
+        "discussion": "All formal project correspondence, RFIs, Material Submittals, and Shop Drawings must be routed exclusively through the approved EDMS portal. Verbal site directives shall carry no contractual weight unless confirmed in writing.",
+        "actionBy": "All Parties",
+        "dueDate": "Immediate",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "1.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "The Contractor's Project Quality Plan (PQP) and Master Inspection & Test Plan (ITP) index are currently under review. Hold Points shall require a minimum 24-hour written Request for Inspection (WIR).",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 02",
+        "status": "Open"
+      },
+      {
+        "itemNo": "1.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Perimeter hoarding, controlled access gates, security lighting, and mandatory site safety induction cabins must be fully commissioned before bulk excavation machinery is mobilized.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Week 02",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "1.5",
+        "category": "Commercial & IPC",
+        "discussion": "The Contractor confirmed submission of the Performance Security and Advance Payment Guarantee. Mobilization advance certification will proceed upon Employer verification of original bank bonds.",
+        "actionBy": "Contractor (QS)",
+        "dueDate": "Week 02",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Verbal site directives shall carry no contractual weight unless confirmed in writing.",
+      "Hold Points shall require a minimum 24-hour written WIR."
+    ]
+  },
+  {
+    "id": "mom_02",
+    "week": 2,
+    "code": "WPM-002",
+    "phase": "Phase 1: Mobilization & Earthworks",
+    "title": "Temporary Site Offices, Utilities Scan & Benchmark Verification",
+    "dateLabel": "Week 02 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 3.0% | Actual 2.6% (-0.4%)",
+    "items": [
+      {
+        "itemNo": "2.1",
+        "category": "Progress & Schedule",
+        "discussion": "Temporary site office cabins are 75% erected; however, permanent generator hookup and potable water tank installation are lagging by 4 days. The Contractor committed to completing Consultant offices by Thursday.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 03",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "2.2",
+        "category": "Technical & Submittals",
+        "discussion": "Joint survey verification of Primary Benchmarks BM-01 and BM-02 was completed within ±2 mm tolerance. The Contractor shall establish four protected Temporary Benchmarks (TBMs) across Zones A and B.",
+        "actionBy": "Contractor (Survey)",
+        "dueDate": "Week 03",
+        "status": "Open"
+      },
+      {
+        "itemNo": "2.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "No machine trenching or bulk excavation is permitted until CAT & Genny utility scans and hand-dug trial pits confirm the exact alignment of existing 11 kV power cables and municipal water mains.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Before Digging",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "2.4",
+        "category": "HSE & Site Safety",
+        "discussion": "The Construction HSE Plan Rev 00 was returned with comments regarding emergency evacuation muster points and heat stress monitoring procedures. Resubmittal is required within 5 calendar days.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Week 03",
+        "status": "Overdue"
+      },
+      {
+        "itemNo": "2.5",
+        "category": "Commercial & IPC",
+        "discussion": "The Contractor's Insurances (CAR and Third-Party Liability) were reviewed; endorsement adding the Employer and Consultant as joint insureds remains outstanding.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Week 03",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Joint survey verification was completed within allowable tolerance.",
+      "Resubmittal is required within 5 calendar days."
+    ]
+  },
+  {
+    "id": "mom_03",
+    "week": 3,
+    "code": "WPM-003",
+    "phase": "Phase 1: Mobilization & Earthworks",
+    "title": "Baseline Program Review, IFC Drawings & Trial Pit Findings",
+    "dateLabel": "Week 03 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 4.8% | Actual 4.2% (-0.6%)",
+    "items": [
+      {
+        "itemNo": "3.1",
+        "category": "Progress & Schedule",
+        "discussion": "The Baseline Program Rev 00 was reviewed and returned 'Revise and Resubmit' due to missing procurement lead times for bridge bearings and unrealistic float paths. Revised P6 schedule due next Monday.",
+        "actionBy": "Contractor (Planning)",
+        "dueDate": "Week 04",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "3.2",
+        "category": "Technical & Submittals",
+        "discussion": "Trial Pit TP-04 exposed an uncharted 300 mm ductile iron water line at Chainage 0+620. The Contractor has raised RFI-005 requesting diversion details from the utility authority.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Week 04",
+        "status": "Open"
+      },
+      {
+        "itemNo": "3.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Two superseded Rev 00 structural drawings were found in the site engineer's shack during audit. All outdated sheets must be stamped 'SUPERSEDED' in red and immediately withdrawn.",
+        "actionBy": "Contractor (Doc Ctrl)",
+        "dueDate": "Immediate",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "3.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Zero LTI recorded to date (4,850 safe man-hours). Dedicated pedestrian walkways separated by rigid barriers must be extended from Gate 1 to the main laydown area.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Week 04",
+        "status": "Open"
+      },
+      {
+        "itemNo": "3.5",
+        "category": "Commercial & IPC",
+        "discussion": "Mobilization Advance Payment Certificate (IPC-00) was certified and forwarded to the Employer for release subject to approved site office handover.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Week 04",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Returned 'Revise and Resubmit' due to missing procurement lead times.",
+      "All outdated sheets must be stamped 'SUPERSEDED' and withdrawn."
+    ]
+  },
+  {
+    "id": "mom_04",
+    "week": 4,
+    "code": "WPM-004",
+    "phase": "Phase 1: Mobilization & Earthworks",
+    "title": "Topsoil Stripping, Geotechnical Verification & Borrow Pit Approval",
+    "dateLabel": "Week 04 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 6.5% | Actual 5.9% (-0.6%)",
+    "items": [
+      {
+        "itemNo": "4.1",
+        "category": "Progress & Schedule",
+        "discussion": "Clearing, grubbing, and 300 mm organic topsoil stripping reached 60% in Zone A. An additional D8 dozer and two dump trucks will be mobilized tomorrow to recover the 3-day earthworks lag.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 05",
+        "status": "Open"
+      },
+      {
+        "itemNo": "4.2",
+        "category": "Technical & Submittals",
+        "discussion": "Borrow Pit Source B-02 laboratory gradation, Atterberg limits (PI = 4%), and soaked CBR (36%) passed specification limits. Conditional Material Submittal MS-011 approved subject to stockpile sampling.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Week 05",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "4.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Independent third-party laboratory accreditation (ISO/IEC 17025) was verified. The Contractor shall issue a weekly testing log showing sample IDs and chain-of-custody records.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Weekly",
+        "status": "Open"
+      },
+      {
+        "itemNo": "4.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Haul road dust emissions exceeded site limits near the public boundary. The Contractor must operate two water bowsers continuously and enforce a strict 15 km/h internal speed limit.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Immediate",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "4.5",
+        "category": "Commercial & IPC",
+        "discussion": "The Contractor submitted a pre-construction joint original ground level (OGL) topographic survey. Both Quantity Surveyors will sign off the OGL mesh before bulk cut measurement starts.",
+        "actionBy": "Joint QS",
+        "dueDate": "Week 05",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Conditional approval granted subject to ongoing stockpile sampling.",
+      "Both Quantity Surveyors will sign off the OGL mesh prior to measurement."
+    ]
+  },
+  {
+    "id": "mom_05",
+    "week": 5,
+    "code": "WPM-005",
+    "phase": "Phase 1: Mobilization & Earthworks",
+    "title": "Bulk Excavation, Unsuitable Soil Pockets & Haul Road Safety",
+    "dateLabel": "Week 05 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 8.4% | Actual 7.5% (-0.9%)",
+    "items": [
+      {
+        "itemNo": "5.1",
+        "category": "Progress & Schedule",
+        "discussion": "Bulk excavation in Zone A reached 18,500 m³. Progress slowed after encountering saturated organic clay between Chainage 0+400 and 0+480 requiring undercut and replacement.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 06",
+        "status": "Open"
+      },
+      {
+        "itemNo": "5.2",
+        "category": "Technical & Submittals",
+        "discussion": "Site Instruction SI-002 was issued instructing the Contractor to undercut unsuitable clay by 1.2 m, lay non-woven geotextile with 300 mm overlaps, and backfill with approved crushed rock.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Week 06",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "5.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Over-excavation of 250 mm was observed at Grid D4 due to toothed excavator buckets digging to final formation. Remediation using C15 lean concrete shall be entirely at the Contractor's cost.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 06",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "5.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Excavated spoil heaps were found within 0.5 m of trench edges. All spoil must be stockpiled at least 1.5 m clear of excavation crests to prevent surcharge-induced edge collapse.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Immediate",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "5.5",
+        "category": "Commercial & IPC",
+        "discussion": "Draft IPC No. 1 joint measurement sheets are due on the 25th of the month. The Contractor was reminded that unverified truck-load counts will not be accepted in lieu of joint cross-section surveys.",
+        "actionBy": "Contractor (QS)",
+        "dueDate": "Week 06",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Remediation shall be carried out entirely at the Contractor's cost.",
+      "Unverified truck-load counts will not be accepted in lieu of joint surveys."
+    ]
+  },
+  {
+    "id": "mom_06",
+    "week": 6,
+    "code": "WPM-006",
+    "phase": "Phase 1: Mobilization & Earthworks",
+    "title": "Embankment Compaction Failures, FDT Retesting & IPC No. 1 Review",
+    "dateLabel": "Week 06 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 10.2% | Actual 9.1% (-1.1%)",
+    "items": [
+      {
+        "itemNo": "6.1",
+        "category": "Progress & Schedule",
+        "discussion": "Embankment Layer 2 in Zone B was delayed by 2 days following failed Field Density Tests (91.4% vs required 95% MDD). Contractor agreed to add a second 12-ton vibratory roller.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 07",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "6.2",
+        "category": "Technical & Submittals",
+        "discussion": "The Method Statement for Deep Excavation Shoring and Dewatering (MS-018) was approved with Code B comments; Contractor must submit stamped temporary works design calculations prior to sheet piling.",
+        "actionBy": "Contractor (Tech)",
+        "dueDate": "Week 07",
+        "status": "Open"
+      },
+      {
+        "itemNo": "6.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "NCR-001 was issued after the Contractor placed Layer 3 fill over Lot 14 without awaiting WIR release for Layer 2. Full removal of unauthorized fill, scarification to 200 mm, and witnessed FDT retesting are mandatory.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 07",
+        "status": "Overdue"
+      },
+      {
+        "itemNo": "6.4",
+        "category": "HSE & Site Safety",
+        "discussion": "A near-miss occurred when a reversing dump truck lacked a dedicated banksman. Effective immediately, all heavy plant reversing maneuvers require a certified banksman with high-visibility vest and whistle.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Immediate",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "6.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 1 was received for review. Certification will withhold quantities associated with open NCR-001 until remedial retesting is signed off.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Week 07",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Certification will withhold quantities associated with open NCRs until close-out.",
+      "Effective immediately, all reversing maneuvers require a certified banksman."
+    ]
+  },
+  {
+    "id": "mom_07",
+    "week": 7,
+    "code": "WPM-007",
+    "phase": "Phase 1: Mobilization & Earthworks",
+    "title": "Proof Rolling, Subgrade Acceptance & Shoring Mobilization",
+    "dateLabel": "Week 07 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 12.0% | Actual 10.9% (-1.1%)",
+    "items": [
+      {
+        "itemNo": "7.1",
+        "category": "Progress & Schedule",
+        "discussion": "Overall physical progress stands at 10.9% against 12.0% planned. The 2-week rolling look-ahead confirms rotary piling rig mobilization next Tuesday.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Week 08",
+        "status": "Open"
+      },
+      {
+        "itemNo": "7.2",
+        "category": "Technical & Submittals",
+        "discussion": "Proof rolling along Main Access Road Section 1 using a 20-ton loaded dump truck revealed soft pumping at Chainage 0+810. Contractor shall undercut 400 mm and install compacted granular capping.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 08",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "7.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "NCR-001 was officially closed out following satisfactory 96.8% MDD retest results witnessed by the Consultant QA Engineer and backed by third-party lab certificates.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "7.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Third-party inspection certificates and operator competency cards for the arriving 80-ton piling crane must be submitted and verified 48 hours before lifting operations commence.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Week 08",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "7.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 1 was certified within the 28-day contractual window and transmitted to the Employer with a 10% retention deduction and pro-rata advance amortization.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Closed",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Overall physical progress stands at 10.9% against 12.0% planned.",
+      "Third-party certificates must be verified 48 hours prior to lifting."
+    ]
+  },
+  {
+    "id": "mom_08",
+    "week": 8,
+    "code": "WPM-008",
+    "phase": "Phase 1: Mobilization & Earthworks",
+    "title": "Dewatering System Launch, Piezometer Readings & Slope Benching",
+    "dateLabel": "Week 08 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 13.8% | Actual 12.8% (-1.0%)",
+    "items": [
+      {
+        "itemNo": "8.1",
+        "category": "Progress & Schedule",
+        "discussion": "Perimeter wellpoint dewatering headers are 100% installed and drawdown pumping commenced yesterday. Groundwater level dropped 1.4 m toward the target elevation (-6.5 m).",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 09",
+        "status": "Open"
+      },
+      {
+        "itemNo": "8.2",
+        "category": "Technical & Submittals",
+        "discussion": "The Resident Engineer instructed the Contractor to cut 1.5 m horizontal benches into the existing hillside slope at Zone C before placing new embankment lifts to ensure proper keying.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 09",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "8.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Discharge water from dewatering sumps showed high turbidity (>80 NTU). A three-stage silt settlement tank must be installed immediately to protect municipal storm drains.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Immediate",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "8.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Daily inclinometer and adjacent building settlement readings must be submitted every morning by 08:30 AM. Trigger alarm threshold is set at 15 mm lateral wall movement.",
+        "actionBy": "Contractor (Survey)",
+        "dueDate": "Daily",
+        "status": "Open"
+      },
+      {
+        "itemNo": "8.5",
+        "category": "Commercial & IPC",
+        "discussion": "Contractor submitted Notice of Potential Claim (Ref: CLM-001) regarding unexpected higher groundwater table. Consultant noted receipt 'for record only' without admission of liability, pending Clause 20.1 particulars.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "For Record",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Consultant noted receipt for record only without admission of liability.",
+      "Trigger alarm threshold is set at 15 mm lateral wall movement."
+    ]
+  },
+  {
+    "id": "mom_09",
+    "week": 9,
+    "code": "WPM-009",
+    "phase": "Phase 1: Mobilization & Earthworks",
+    "title": "Secant Pile Shoring Start, Blinding Concrete & Phase 1 Audit",
+    "dateLabel": "Week 09 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 15.6% | Actual 14.7% (-0.9%)",
+    "items": [
+      {
+        "itemNo": "9.1",
+        "category": "Progress & Schedule",
+        "discussion": "Bulk earthworks in Zone A reached 92% completion. Guide wall construction for the secant pile shoring wall started along the North perimeter.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 10",
+        "status": "Open"
+      },
+      {
+        "itemNo": "9.2",
+        "category": "Technical & Submittals",
+        "discussion": "Trial Concrete Mix C40 (w/c = 0.39, 30% GGBS) passed 28-day trial crushing at 51.4 MPa average. Mix Design Submittal MS-024 is hereby approved for structural foundations.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "9.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Blinding concrete (75 mm C15) in Sector A1 shall be poured within 4 hours of formation approval to prevent desiccation or softening of the bearing clay stratum.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Ongoing",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "9.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Weekly management HSE walkdown recorded 94% compliance. Two minor housekeeping observations (un-nailed timber planks and uncovered cable trenches) were closed on site.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "9.5",
+        "category": "Commercial & IPC",
+        "discussion": "Draft Variation Order VO-001 for the Zone A unsuitable soil undercut (SI-002) is being evaluated against BOQ Clause 12.3 rates.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Week 10",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Blinding concrete shall be poured within 4 hours of formation approval.",
+      "Variation Order is being evaluated against BOQ unit rates."
+    ]
+  },
+  {
+    "id": "mom_10",
+    "week": 10,
+    "code": "WPM-010",
+    "phase": "Phase 2: Shoring, Piling & Foundations",
+    "title": "Bored Piling Production, Bentonite Slurry Control & Rock Socket",
+    "dateLabel": "Week 10 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 17.5% | Actual 16.4% (-1.1%)",
+    "items": [
+      {
+        "itemNo": "10.1",
+        "category": "Progress & Schedule",
+        "discussion": "14 of 96 working bored piles (1000 mm diameter) have been cast. Average production is 2.3 piles/day against the planned 3.0 piles/day due to harder limestone bedrock.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 11",
+        "status": "Open"
+      },
+      {
+        "itemNo": "10.2",
+        "category": "Technical & Submittals",
+        "discussion": "Pile rock socket depth of 2.5 m into fresh limestone must be witnessed jointly by the Consultant Geotechnical Engineer using core sample recovery logs before rebar cage lowering.",
+        "actionBy": "Consultant (Geotech)",
+        "dueDate": "Each Pile",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "10.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Slurry sand content on Pile P-09 measured 3.8% (exceeding the 2% max limit). Desanding circulation was ordered prior to tremie concreting; Contractor must verify Marsh funnel viscosity on every pile.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Ongoing",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "10.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Open bored pile excavations must be covered immediately with heavy-duty steel grating plates and ringed with rigid barricades whenever the drilling rig moves away.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Immediate",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "10.5",
+        "category": "Commercial & IPC",
+        "discussion": "Concrete over-consumption on Pile P-07 exceeded theoretical volume by 18%. Per BOQ preamble, excess concrete resulting from borehole over-break is not separately payable.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "For Record",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Excess concrete resulting from borehole over-break is not separately payable.",
+      "Rock socket depth must be witnessed jointly prior to cage lowering."
+    ]
+  },
+  {
+    "id": "mom_11",
+    "week": 11,
+    "code": "WPM-011",
+    "phase": "Phase 2: Shoring, Piling & Foundations",
+    "title": "Tremie Concreting Discipline, Pile Eccentricity & Tieback Anchors",
+    "dateLabel": "Week 11 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 19.4% | Actual 18.0% (-1.4%)",
+    "items": [
+      {
+        "itemNo": "11.1",
+        "category": "Progress & Schedule",
+        "discussion": "32 working piles completed. Delay of 4 days caused by a hydraulic hose failure on Rig #2. Contractor confirmed Rig #3 will mobilize by Friday at no additional cost to the Employer.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Week 12",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "11.2",
+        "category": "Technical & Submittals",
+        "discussion": "As-built survey of Pile P-18 showed a 110 mm eccentricity exceeding the ±75 mm specification tolerance. Contractor shall submit designer-stamped pile cap redesign calculations within 7 days.",
+        "actionBy": "Contractor (Design)",
+        "dueDate": "Week 12",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "11.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "During tremie pouring of Pile P-24, tremie pipe embedment dropped near 1.2 m. The Resident Engineer emphasized that a minimum 2.0 m continuous embedment must be maintained at all times to avoid concrete washout.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Ongoing",
+        "status": "Open"
+      },
+      {
+        "itemNo": "11.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Ground anchor post-tensioning behind the shoring wall begins Monday. Establish a 10 m exclusion zone directly behind the stressing jack and ensure no personnel stand in line with the tendon.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Week 12",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "11.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 2 joint measurement is scheduled for Thursday. Only piles with passed sonic integrity tests will be certified at 100%; untested piles are capped at 70% interim value.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Week 12",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Contractor confirmed additional rig mobilization at no cost to the Employer.",
+      "Untested piles are capped at 70% interim certification value."
+    ]
+  },
+  {
+    "id": "mom_12",
+    "week": 12,
+    "code": "WPM-012",
+    "phase": "Phase 2: Shoring, Piling & Foundations",
+    "title": "Static Pile Load Test, CSL Integrity Testing & Laitance Trimming",
+    "dateLabel": "Week 12 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 21.3% | Actual 20.1% (-1.2%)",
+    "items": [
+      {
+        "itemNo": "12.1",
+        "category": "Progress & Schedule",
+        "discussion": "54 working piles cast (56% complete). Kentledge reaction frame erection for the 1.5x working load Static Pile Load Test on TP-01 is complete.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 13",
+        "status": "Open"
+      },
+      {
+        "itemNo": "12.2",
+        "category": "Technical & Submittals",
+        "discussion": "Cross-Hole Sonic Logging (CSL) on Pile P-21 indicated a low-velocity concrete anomaly at -11.5 m depth. NCR-002 has been raised; Contractor must propose remedial core drilling and pressure grouting.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 13",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "12.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Pile head trimming must stop 100 mm above cut-off level using hydraulic breakers, and the final 100 mm shall be hand-chipped to avoid micro-cracking the sound pile head.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Ongoing",
+        "status": "Open"
+      },
+      {
+        "itemNo": "12.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Exposed starter bars projecting from trimmed piles must be fitted with heavy-duty mushroom safety caps immediately to eliminate impalement hazards.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Immediate",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "12.5",
+        "category": "Commercial & IPC",
+        "discussion": "Contractor's Material-on-Site claim for 240 tons of deformed rebar was verified against mill certificates, delivery notes, and paid invoices; 80% invoice value recommended for IPC No. 2.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Week 13",
+        "status": "Closed"
+      }
+    ],
+    "usefulPhrases": [
+      "Final 100 mm shall be hand-chipped to prevent micro-cracking.",
+      "80% invoice value recommended subject to verified proof of ownership."
+    ]
+  },
+  {
+    "id": "mom_13",
+    "week": 13,
+    "code": "WPM-013",
+    "phase": "Phase 2: Shoring, Piling & Foundations",
+    "title": "Waterproofing Substructure, Blinding Protection & BBS Approval",
+    "dateLabel": "Week 13 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 23.2% | Actual 22.0% (-1.2%)",
+    "items": [
+      {
+        "itemNo": "13.1",
+        "category": "Progress & Schedule",
+        "discussion": "Working piling reached 82% completion. Static load test TP-01 passed with 6.2 mm peak settlement and 1.4 mm residual settlement (well below the 12 mm allowance).",
+        "actionBy": "Consultant (Geotech)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "13.2",
+        "category": "Technical & Submittals",
+        "discussion": "Raft Foundation Rebar Shop Drawings & Bar Bending Schedules (SD-041 Rev 01) are approved Code B; Contractor must stagger tension lap splices so no more than 50% of bars lap in any single cross-section.",
+        "actionBy": "Contractor (Tech)",
+        "dueDate": "Week 14",
+        "status": "Open"
+      },
+      {
+        "itemNo": "13.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Two-layer 4 mm SBS torch-on waterproofing membrane over Zone A blinding must receive 50 mm sand-cement protection screed within 24 hours of flood-test sign-off to prevent rebar puncture.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 14",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "13.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Hot-work permits, dry-powder fire extinguishers, and a dedicated 30-minute fire watch are mandatory during all torch-on waterproofing works inside the deep excavation pit.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Ongoing",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "13.5",
+        "category": "Commercial & IPC",
+        "discussion": "Variation Order VO-001 was approved by the Employer and will be incorporated into IPC No. 3.",
+        "actionBy": "Employer Rep",
+        "dueDate": "Closed",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "No more than 50% of bars shall be lapped in any single cross-section.",
+      "Protection screed must follow within 24 hours of flood-test sign-off."
+    ]
+  },
+  {
+    "id": "mom_14",
+    "week": 14,
+    "code": "WPM-014",
+    "phase": "Phase 2: Shoring, Piling & Foundations",
+    "title": "Mass Concrete Raft Pour Readiness, Thermal Control & Night Pour Plan",
+    "dateLabel": "Week 14 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 25.0% | Actual 23.9% (-1.1%)",
+    "items": [
+      {
+        "itemNo": "14.1",
+        "category": "Progress & Schedule",
+        "discussion": "Zone A1 Raft Foundation (1,450 m³ continuous mass concrete pour) is scheduled for Friday 18:00 PM night pour to maintain placement temperature below 32°C.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Friday",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "14.2",
+        "category": "Technical & Submittals",
+        "discussion": "Thermal monitoring plan approved: 12 thermocouple probes (core and surface) shall log temperatures every 2 hours for 7 days. Core-to-surface differential must strictly remain under 20°C.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "During Pour",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "14.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Pre-pour WIR Hold Point inspection requires: (a) 75 mm heavy-duty mortar cover blocks, (b) compressed-air blow-out of tie-wire debris, (c) two active + one standby concrete pumps, and (d) backup batching plant nomination.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Before Pour",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "14.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Night pour tower lights (min 100 lux), dedicated traffic marshals for 180 transit mixers, and fatigue-rotation rosters for vibrator crews were reviewed and accepted.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Friday",
+        "status": "Open"
+      },
+      {
+        "itemNo": "14.5",
+        "category": "Commercial & IPC",
+        "discussion": "Contractor confirmed all night-shift overtime and chilled-water/flake-ice costs are included in the contract concrete rate per specifications.",
+        "actionBy": "Contractor (QS)",
+        "dueDate": "For Record",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Core-to-surface temperature differential must strictly remain under 20°C.",
+      "Two active plus one standby concrete pump are mandatory for continuous pour."
+    ]
+  },
+  {
+    "id": "mom_15",
+    "week": 15,
+    "code": "WPM-015",
+    "phase": "Phase 2: Shoring, Piling & Foundations",
+    "title": "Post-Pour Raft Curing, Cube Sampling & Basement Wall Kickers",
+    "dateLabel": "Week 15 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 27.0% | Actual 26.2% (-0.8%)",
+    "items": [
+      {
+        "itemNo": "15.1",
+        "category": "Progress & Schedule",
+        "discussion": "Zone A1 Raft Foundation pour completed smoothly in 19 hours with zero cold joints and max concrete placement temperature of 29.8°C. Overall delay narrowed to -0.8%.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "15.2",
+        "category": "Technical & Submittals",
+        "discussion": "Peak core-to-surface thermal differential reached 16.4°C under insulated curing blankets (within the 20°C limit). Blankets shall remain in place until core temperature drops within 15°C of ambient.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 16",
+        "status": "Open"
+      },
+      {
+        "itemNo": "15.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "NCR-002 (Pile P-21 anomaly) remedial pressure grouting and verification coring passed 44 MPa crushing strength; NCR-002 is officially closed.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "15.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Retaining wall rebar fixing requires compliant working scaffolds with full 1.1 m top guardrails, mid-rails, and toe-boards—standing on rebar cages is strictly prohibited.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Immediate",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "15.5",
+        "category": "Commercial & IPC",
+        "discussion": "Dewatering pumps must remain continuously operational until superstructure dead load exceeds hydrostatic uplift (anti-flotation check confirmed by designer). Unplanned pump shutdown is solely at Contractor's risk.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Ongoing",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Standing on rebar cages is strictly prohibited.",
+      "Blankets shall remain until core temperature is within 15°C of ambient."
+    ]
+  },
+  {
+    "id": "mom_16",
+    "week": 16,
+    "code": "WPM-016",
+    "phase": "Phase 2: Shoring, Piling & Foundations",
+    "title": "Water-Retaining Walls, PVC Waterstops & Puddle Flanges",
+    "dateLabel": "Week 16 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 29.0% | Actual 28.1% (-0.9%)",
+    "items": [
+      {
+        "itemNo": "16.1",
+        "category": "Progress & Schedule",
+        "discussion": "Basement perimeter retaining walls (Segments W1–W4) formwork and reinforcement reached 65% completion. First wall pour scheduled for Wednesday.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 17",
+        "status": "Open"
+      },
+      {
+        "itemNo": "16.2",
+        "category": "Technical & Submittals",
+        "discussion": "Center-bulb PVC waterstops (250 mm) at construction joints must be heat-welded using a calibrated thermostatic heater blade and secured with hog-rings every 300 mm to prevent folding during pour.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Before Pour",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "16.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Inspection of Wall W2 revealed two MEP sleeve pipes lacking puddle flanges. Casting is placed on hold until certified puddle-flanged steel sleeves are installed per coordinated MEP drawings.",
+        "actionBy": "Contractor (MEP)",
+        "dueDate": "Week 17",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "16.4",
+        "category": "HSE & Site Safety",
+        "discussion": "All pneumatic tie-rod form panels exceeding 200 kg must be lifted strictly via certified lifting eyes and spreader beams—never hooked through tie-rod holes.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Ongoing",
+        "status": "Open"
+      },
+      {
+        "itemNo": "16.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 3 submission scheduled next week. Contractor requested early review of Zone A1 raft volume backup sheets to expedite payment turnaround.",
+        "actionBy": "Joint QS",
+        "dueDate": "Week 17",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Casting is placed on hold until certified puddle-flanged sleeves are installed.",
+      "Waterstop splices must be heat-welded using a thermostatic heater blade."
+    ]
+  },
+  {
+    "id": "mom_17",
+    "week": 17,
+    "code": "WPM-017",
+    "phase": "Phase 2: Shoring, Piling & Foundations",
+    "title": "Concrete Slump Rejection, Formwork Tie Cones & Backfilling Sequence",
+    "dateLabel": "Week 17 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 31.0% | Actual 29.8% (-1.2%)",
+    "items": [
+      {
+        "itemNo": "17.1",
+        "category": "Progress & Schedule",
+        "discussion": "Retaining walls W1–W3 cast successfully. Wall W4 was postponed by 24 hours after two transit mixers arrived with collapsed slump (205 mm vs 120±25 mm target) and were rejected off-site.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "For Record",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "17.2",
+        "category": "Technical & Submittals",
+        "discussion": "Adding water to concrete mixer drums on site is strictly forbidden. Any transit mixer exceeding 90 minutes from batching timestamp or violating w/c ratio will be automatically rejected.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Ongoing",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "17.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Formwork tie-rod holes in water-retaining walls must be plugged using watertight PVC cones and recessed non-shrink epoxy mortar prior to exterior membrane application.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 18",
+        "status": "Open"
+      },
+      {
+        "itemNo": "17.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Confined space entry permits and continuous 4-gas atmospheric monitoring are mandatory before workers enter the underground fire-water tank compartment for formwork stripping.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Week 18",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "17.5",
+        "category": "Commercial & IPC",
+        "discussion": "Contractor notified potential supply delay for structural steel plates due to port congestion. Consultant requested documentary port logs and alternate mill quotations under Clause 8.4.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Week 18",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Adding water to concrete mixer drums on site is strictly forbidden.",
+      "Any transit mixer exceeding 90 minutes from batching will be rejected."
+    ]
+  },
+  {
+    "id": "mom_18",
+    "week": 18,
+    "code": "WPM-018",
+    "phase": "Phase 2: Shoring, Piling & Foundations",
+    "title": "Basement Slab Transfer, Back-Propping Plan & Quarterly Batching Audit",
+    "dateLabel": "Week 18 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 33.0% | Actual 32.0% (-1.0%)",
+    "items": [
+      {
+        "itemNo": "18.1",
+        "category": "Progress & Schedule",
+        "discussion": "Substructure works reached 94% completion. Ground Floor Transfer Slab falsework erection commenced in Zone A.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 19",
+        "status": "Open"
+      },
+      {
+        "itemNo": "18.2",
+        "category": "Technical & Submittals",
+        "discussion": "Falsework and shoring design calculations for the 650 mm transfer slab were approved; Contractor must verify timber sole plates, plumb vertical standards, and diagonal cross-bracing prior to deck loading.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 19",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "18.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Quarterly audit of the Ready-Mix Batching Plant confirmed valid weigh-hopper calibration certificates and moisture probes; however, coarse aggregate bins require shade canopies to control mix temperature.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 19",
+        "status": "Open"
+      },
+      {
+        "itemNo": "18.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Scaffold Green Tags signed by a certified independent scaffold inspector are required on all transfer-slab falsework bays before steel fixers are granted access.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Before Access",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "18.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 3 certified. Consultant reminded Contractor that sub-contractor prequalification dossiers for Post-Tensioning (PT) specialist must be approved prior to mobilization.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Week 19",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Scaffold Green Tags signed by a certified inspector are required before access.",
+      "Sub-contractor prequalification dossiers must be approved prior to mobilization."
+    ]
+  },
+  {
+    "id": "mom_19",
+    "week": 19,
+    "code": "WPM-019",
+    "phase": "Phase 3: Superstructure, PT & Steel",
+    "title": "Column Plumbness, Honeycombing NCR & Rebar Coupler Testing",
+    "dateLabel": "Week 19 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 35.2% | Actual 34.0% (-1.2%)",
+    "items": [
+      {
+        "itemNo": "19.1",
+        "category": "Progress & Schedule",
+        "discussion": "Ground-to-Level 1 columns are 80% cast. Rebar fixing for Transfer Slab Sector 1 is on track for Friday inspection.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 20",
+        "status": "Open"
+      },
+      {
+        "itemNo": "19.2",
+        "category": "Technical & Submittals",
+        "discussion": "Threaded mechanical rebar couplers (32 mm) for main transfer girders passed third-party tensile and slip tests. Torque wrench calibration certificates were placed on file.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "19.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "NCR-003 was issued for localized honeycombing exposing stirrups at the base of Column C-12 due to inadequate poker vibration. Contractor shall submit an approved non-shrink repair mortar method statement before patching—unauthorized cosmetic plastering is forbidden.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 20",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "19.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Perimeter edge protection guardrails (1.1 m height) and safety catch nets must advance floor-by-floor immediately ahead of deck shuttering works.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Ongoing",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "19.5",
+        "category": "Commercial & IPC",
+        "discussion": "Consultant rejected Contractor's Daywork sheets for extra crane standby during column pouring as no written Engineer's Instruction authorized daywork rates.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Closed",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Unauthorized cosmetic plastering of honeycombing is strictly forbidden.",
+      "Daywork sheets without prior written Engineer's Instruction cannot be certified."
+    ]
+  },
+  {
+    "id": "mom_20",
+    "week": 20,
+    "code": "WPM-020",
+    "phase": "Phase 3: Superstructure, PT & Steel",
+    "title": "Post-Tensioning Tendon Profile, Transfer Strength & Stressing Hold Point",
+    "dateLabel": "Week 20 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 37.4% | Actual 36.3% (-1.1%)",
+    "items": [
+      {
+        "itemNo": "20.1",
+        "category": "Progress & Schedule",
+        "discussion": "Transfer Slab Sector 1 (520 m³) poured successfully. Early-age field-cured cubes are scheduled for crushing on Day 4 to verify 25 MPa minimum stressing transfer strength.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 21",
+        "status": "Open"
+      },
+      {
+        "itemNo": "20.2",
+        "category": "Technical & Submittals",
+        "discussion": "Pre-pour PT tendon profile check caught two ducts deviating by 25 mm from design drape heights at Grid E3. All duct supports were corrected and signed off before concrete release.",
+        "actionBy": "Consultant (Struct)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "20.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Tendon stressing is a mandatory Hold Point. Calibrated hydraulic jack charts must be on site, and measured elongations must match theoretical values within ±5% tolerance; discrepancies require immediate structural designer review.",
+        "actionBy": "Contractor (PT Sub)",
+        "dueDate": "Before Stressing",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "20.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Heavy steel barrier screens and red warning beacons must be placed behind all live stressing anchor pockets; zero workers permitted behind the jack during tensioning.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "During Stressing",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "20.5",
+        "category": "Commercial & IPC",
+        "discussion": "Quarterly cash-flow forecast update is overdue by 5 days. Contractor shall submit revised Q2–Q3 projection aligned with the current schedule by Wednesday.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Week 21",
+        "status": "Overdue"
+      }
+    ],
+    "usefulPhrases": [
+      "Measured elongations must match theoretical values within ±5% tolerance.",
+      "Tendon stressing is a mandatory Hold Point requiring calibrated jack charts."
+    ]
+  },
+  {
+    "id": "mom_21",
+    "week": 21,
+    "code": "WPM-021",
+    "phase": "Phase 3: Superstructure, PT & Steel",
+    "title": "PT Duct Grouting, Formwork Striking & Pour Strip Management",
+    "dateLabel": "Week 21 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 39.6% | Actual 38.7% (-0.9%)",
+    "items": [
+      {
+        "itemNo": "21.1",
+        "category": "Progress & Schedule",
+        "discussion": "Sector 1 PT tendons were successfully stressed within +2.1% average elongation variance. Overall schedule lag reduced to -0.9%.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "21.2",
+        "category": "Technical & Submittals",
+        "discussion": "Cementitious PT duct grouting shall be completed within 48 hours of stressing approval using fluidity-cone tested non-bleed grout until continuous air-free grout exits every vent tube.",
+        "actionBy": "Contractor (PT Sub)",
+        "dueDate": "Week 22",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "21.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Soffit formwork striking on Level 1 requires written approval verifying 75% design cube strength AND installation of back-propping (reshoring) across two floors below to distribute construction loads.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Week 22",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "21.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Housekeeping audit noted stripped plywood panels stacked near open slab edges without wind lashings. All loose formwork must be bundled and strapped against wind uplift.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Immediate",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "21.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 4 reviewed; retention reached 50% of the contractual 5% limit. Contractor's variation claim for architectural fair-faced finish was rejected as clearly specified in Tender Drawings.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Closed",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Soffit striking requires verified cube strength and engineered back-propping.",
+      "All loose formwork must be bundled and strapped against wind uplift."
+    ]
+  },
+  {
+    "id": "mom_22",
+    "week": 22,
+    "code": "WPM-022",
+    "phase": "Phase 3: Superstructure, PT & Steel",
+    "title": "Schedule Slippage Warning (Clause 8.6), Recovery Plan & Core Testing",
+    "dateLabel": "Week 22 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 42.0% | Actual 39.9% (-2.1%)",
+    "items": [
+      {
+        "itemNo": "22.1",
+        "category": "Progress & Schedule",
+        "discussion": "Actual progress slipped to 39.9% vs 42.0% planned (-2.1%, SPI = 0.95) due to steel-fixer manpower shortfall (42 actual vs 65 planned). Pursuant to Sub-Clause 8.6, the Engineer formally instructed a resource-loaded Recovery Program within 7 days.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Week 23",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "22.2",
+        "category": "Technical & Submittals",
+        "discussion": "28-day cubes from Wall W6 averaged 36.2 MPa against the 40 MPa C40 requirement (NCR-004). Three 100 mm concrete cores shall be extracted following rebar covermeter scanning and tested by an independent lab.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 23",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "22.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Pour Strip PS-01 across the 75 m podium slab shall remain open for a minimum of 28 days after adjacent pours to relieve elastic shortening and shrinkage stresses.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Ongoing",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "22.4",
+        "category": "HSE & Site Safety",
+        "discussion": "100% tie-off with double shock-absorbing lanyards is enforced for all work above 2.0 m. One subcontractor rigger was issued a final written warning for unhooked harness violation.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Ongoing",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "22.5",
+        "category": "Commercial & IPC",
+        "discussion": "Payment for Wall W6 (48 m³) is withheld in IPC No. 4 pending core test verification and structural designer acceptance of NCR-004.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Week 23",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Pursuant to Sub-Clause 8.6, submit a resource-loaded Recovery Program within 7 days.",
+      "Payment for non-conforming works is withheld pending core verification."
+    ]
+  },
+  {
+    "id": "mom_23",
+    "week": 23,
+    "code": "WPM-023",
+    "phase": "Phase 3: Superstructure, PT & Steel",
+    "title": "Structural Steel Fabrication FAT, WPS Approval & Mill Traceability",
+    "dateLabel": "Week 23 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 44.2% | Actual 42.4% (-1.8%)",
+    "items": [
+      {
+        "itemNo": "23.1",
+        "category": "Progress & Schedule",
+        "discussion": "Contractor submitted the Recovery Program committing 25 additional steel fixers and extended double-shift formwork crews at Contractor's cost. Consultant accepted the plan subject to weekly productivity KPIs.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Weekly",
+        "status": "Open"
+      },
+      {
+        "itemNo": "23.2",
+        "category": "Technical & Submittals",
+        "discussion": "Factory Acceptance Inspection (FAT) at the structural steel fabrication yard verified EN 10204 3.1 mill certificates, heat-number traceability, and approved WPS/PQR welding procedures.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "23.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Non-Destructive Testing (NDT) of full-penetration butt welds on main roof trusses requires 100% Visual Inspection, 100% Ultrasonic Testing (UT), and 20% Magnetic Particle Inspection (MPI) before blast-cleaning.",
+        "actionBy": "Contractor (Steel Sub)",
+        "dueDate": "Before Coating",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "23.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Critical Lifting Plan for the 18-ton roof truss erection (using dual 250-ton mobile cranes) must include ground-bearing pressure calculations, spreader mats, and a 32 km/h wind-speed cutoff limit.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Week 24",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "23.5",
+        "category": "Commercial & IPC",
+        "discussion": "Core tests from Wall W6 achieved 42.8 MPa equivalent cube strength; structural designer confirmed structural adequacy. NCR-004 is closed and withheld payment released in next IPC.",
+        "actionBy": "Consultant (RE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      }
+    ],
+    "usefulPhrases": [
+      "Accepted subject to weekly productivity KPIs at Contractor's cost.",
+      "Wind-speed cutoff limit of 32 km/h shall be strictly enforced during lifts."
+    ]
+  },
+  {
+    "id": "mom_24",
+    "week": 24,
+    "code": "WPM-024",
+    "phase": "Phase 3: Superstructure, PT & Steel",
+    "title": "Anchor Bolt Templates, High-Strength Bolting & Intumescent Coating",
+    "dateLabel": "Week 24 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 46.4% | Actual 44.9% (-1.5%)",
+    "items": [
+      {
+        "itemNo": "24.1",
+        "category": "Progress & Schedule",
+        "discussion": "Double-shift recovery recovered 0.3% this week; Level 3 deck casting completed. First delivery of fabricated steel columns arrived on site.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 25",
+        "status": "Open"
+      },
+      {
+        "itemNo": "24.2",
+        "category": "Technical & Submittals",
+        "discussion": "Pre-erection survey of cast-in anchor bolt groups confirmed ±3 mm center-to-center accuracy using rigid steel templates. Threads were cleaned and protected prior to baseplate landing.",
+        "actionBy": "Contractor (Survey)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "24.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "High-strength friction-grip (HSFG) M24 bolts shall be tightened via snug-tight followed by calibrated turn-of-nut and verified using Direct Tension Indicator (DTI) feeler gauges.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Ongoing",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "24.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Dedicated exclusion barriers must be maintained directly beneath overhead steel erection bays; all wrenches and spud-bars must be tool-tethered to prevent dropped-object injuries.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Immediate",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "24.5",
+        "category": "Commercial & IPC",
+        "discussion": "Contractor proposed Value Engineering (VE-002) substituting composite steel deck slabs on the mezzanine. Consultant requested full life-cycle cost and fire-rating compliance analysis prior to Employer review.",
+        "actionBy": "Contractor (Tech)",
+        "dueDate": "Week 26",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "All hand tools at height must be tethered to prevent dropped objects.",
+      "Value Engineering requires full life-cycle and fire-rating compliance analysis."
+    ]
+  },
+  {
+    "id": "mom_25",
+    "week": 25,
+    "code": "WPM-025",
+    "phase": "Phase 3: Superstructure, PT & Steel",
+    "title": "Baseplate Grouting, Fireproofing DFT & Concrete Crack Repair",
+    "dateLabel": "Week 25 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 48.6% | Actual 47.4% (-1.2%)",
+    "items": [
+      {
+        "itemNo": "25.1",
+        "category": "Progress & Schedule",
+        "discussion": "Roof steel erection reached 55% (6 of 11 main trusses erected safely). Level 4 slab formwork is 90% complete.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 26",
+        "status": "Open"
+      },
+      {
+        "itemNo": "25.2",
+        "category": "Technical & Submittals",
+        "discussion": "Steel column baseplates shall be plumbed on leveling nuts/shims and grouted using flowable 65 MPa non-shrink grout poured from one side only to prevent air entrapment.",
+        "actionBy": "Contractor (CM)",
+        "dueDate": "Week 26",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "25.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Intumescent fireproofing coating (2-hour rating) Dry Film Thickness (DFT) audit found 14% of readings below target microns on Beam B-08. Contractor shall apply an additional touch-up coat and re-measure.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 26",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "25.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Midday heat-stress protocol activated (12:00–15:00 outdoor sun ban) as ambient temperatures crossed 40°C. Shaded rest cabins and cold electrolyte stations verified at all active work zones.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Daily",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "25.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 5 received. Discrepancy noted between daily site log manpower counts and monthly report summary; Contractor shall reconcile figures before certification.",
+        "actionBy": "Contractor (QS)",
+        "dueDate": "Week 26",
+        "status": "Action Required"
+      }
+    ],
+    "usefulPhrases": [
+      "Grout shall be poured from one side only to prevent air entrapment.",
+      "Reconcile daily site logs against monthly report figures prior to certification."
+    ]
+  },
+  {
+    "id": "mom_26",
+    "week": 26,
+    "code": "WPM-026",
+    "phase": "Phase 3: Superstructure, PT & Steel",
+    "title": "Composite Deck Shear Studs, MEP Builderswork & Mid-Year Audit",
+    "dateLabel": "Week 26 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 50.8% | Actual 49.8% (-1.0%)",
+    "items": [
+      {
+        "itemNo": "26.1",
+        "category": "Progress & Schedule",
+        "discussion": "Project reached the 50% physical completion milestone! Roof steel erection is 95% complete and composite metal decking started.",
+        "actionBy": "All Parties",
+        "dueDate": "For Record",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "26.2",
+        "category": "Technical & Submittals",
+        "discussion": "Through-deck welded shear studs (19 mm x 125 mm) passed 30-degree hammer bend tests at 1-in-20 frequency with zero weld cracking.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "26.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "All MEP slab openings and shaft box-outs on Level 4 must match latest Combined Services Drawings (CSD Rev 03) before rebar sign-off—post-pour core drilling through PT tendons will not be tolerated.",
+        "actionBy": "Contractor (MEP)",
+        "dueDate": "Before Pour",
+        "status": "Action Required"
+      },
+      {
+        "itemNo": "26.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Mid-Year Independent HSE Audit scored 92% with 115,000 LTI-free man-hours. Two action items regarding welding cable insulation and oxygen/acetylene cylinder chaining were closed within 24 hours.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "26.5",
+        "category": "Commercial & IPC",
+        "discussion": "Employer approved VE-002 with a 50/50 cost-saving sharing ratio under FIDIC Sub-Clause 13.2. Formal Variation Order VO-002 drafted for signature.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Week 27",
+        "status": "Open"
+      }
+    ],
+    "usefulPhrases": [
+      "Post-pour core drilling through PT zones will not be tolerated.",
+      "Value Engineering savings shared 50/50 per FIDIC Sub-Clause 13.2."
+    ]
+  },
+  {
+    "id": "mom_27",
+    "week": 27,
+    "code": "WPM-027",
+    "phase": "Phase 3: Superstructure, PT & Steel",
+    "title": "Superstructure Topping-Out, Precast Bridge Yard Audit & Q3 Look-Ahead",
+    "dateLabel": "Week 27 · Weekly Site Progress Meeting",
+    "venue": "Main Site Office – Conference Room A",
+    "chairperson": "Resident Engineer (Consultant)",
+    "attendees": [
+      "Employer's Representative (Client)",
+      "Resident Engineer (Consultant – Chair)",
+      "Senior QA/QC Engineer (Consultant)",
+      "Senior Quantity Surveyor (Consultant)",
+      "Contractor Project Manager",
+      "Contractor Construction Manager",
+      "Contractor HSE Manager"
+    ],
+    "summary": "Planned 53.0% | Actual 52.3% (-0.7%)",
+    "items": [
+      {
+        "itemNo": "27.1",
+        "category": "Progress & Schedule",
+        "discussion": "Main building roof slab topping-out pour completed! Focus now transitions heavily to Bridge Interchange Girders, Roadworks, and Underground Utilities.",
+        "actionBy": "Contractor (PM)",
+        "dueDate": "Week 28",
+        "status": "For Record"
+      },
+      {
+        "itemNo": "27.2",
+        "category": "Technical & Submittals",
+        "discussion": "Precast yard inspection of 16 post-tensioned AASHTO bridge girders confirmed dimensional tolerances, upward pre-camber within ±6 mm, and approved curing logs. Release Notes issued for Girder Lot 1.",
+        "actionBy": "Consultant (QA/QC)",
+        "dueDate": "Closed",
+        "status": "Closed"
+      },
+      {
+        "itemNo": "27.3",
+        "category": "QA/QC & Inspections",
+        "discussion": "Two dormant 0.35 mm plastic shrinkage cracks on Level 3 podium slab were mapped with crack width gauges and approved for low-viscosity epoxy injection per Method Statement MS-044.",
+        "actionBy": "Contractor (QA/QC)",
+        "dueDate": "Week 28",
+        "status": "Open"
+      },
+      {
+        "itemNo": "27.4",
+        "category": "HSE & Site Safety",
+        "discussion": "Traffic Management Plan (TMP Rev 02) for night-time heavy girder transport along the main highway received municipal police endorsement. Flagmen and illuminated detour signage mandatory.",
+        "actionBy": "Contractor (HSE)",
+        "dueDate": "Week 28",
+        "status": "Open"
+      },
+      {
+        "itemNo": "27.5",
+        "category": "Commercial & IPC",
+        "discussion": "IPC No. 5 certified and issued. Contractor confirmed all specialist subcontractor insurances for bridge erection and asphalt paving are active.",
+        "actionBy": "Consultant (QS)",
+        "dueDate": "Closed",
+        "status": "For Record"
+      }
+    ],
+    "usefulPhrases": [
+      "Precast yard release notes issued following camber and curing verification.",
+      "Night-time girder transport requires municipal police endorsement and flagmen."
+    ]
+  }
+]

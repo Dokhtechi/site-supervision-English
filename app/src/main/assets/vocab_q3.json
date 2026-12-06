@@ -1,0 +1,1766 @@
+[
+  {
+    "id": "v169",
+    "month": 7,
+    "lesson": 25,
+    "session": 1,
+    "topic": "Utilities, Drainage & Pipelines",
+    "term": "Stormwater Culvert",
+    "pronunciation": "STORM-waw-ter KUL-vert",
+    "persian": "آبروی سیلاب / کالورت بتنی",
+    "collocations": [
+      "precast box culvert",
+      "wingwall & headwall",
+      "hydraulic gradient"
+    ],
+    "example": "Verify box culvert rubber gaskets and joint sealing before commencing structural backfill.",
+    "collocationPersian": [
+      "کالورت باکس پیش‌ساخته",
+      "دیوار بالی و سرکالورت",
+      "شیب هیدرولیکی جریان"
+    ]
+  },
+  {
+    "id": "v170",
+    "month": 7,
+    "lesson": 25,
+    "session": 1,
+    "topic": "Utilities, Drainage & Pipelines",
+    "term": "Pipe Bedding & Haunching",
+    "pronunciation": "payp BED-ing / HAWN-ching",
+    "persian": "بسترسازی و اطراف‌چینی لوله",
+    "collocations": [
+      "granular pea gravel bedding",
+      "hand-tamp under haunches",
+      "minimum cover depth"
+    ],
+    "example": "Compact the granular bedding carefully under the pipe haunches so the pipe is uniformly supported.",
+    "collocationPersian": [
+      "بسترسازی با شن نخودی دانه‌ای",
+      "کوبیدن دستی زیر بغل لوله",
+      "حداقل عمق پوشش روی لوله"
+    ]
+  },
+  {
+    "id": "v171",
+    "month": 7,
+    "lesson": 25,
+    "session": 2,
+    "topic": "Utilities, Drainage & Pipelines",
+    "term": "Hydrostatic Pressure Test",
+    "pronunciation": "hay-dro-STAT-ik PRESH-er test",
+    "persian": "آزمایش فشار هیدرواستاتیک لوله",
+    "collocations": [
+      "1.5x operating pressure",
+      "calibrated pressure gauge",
+      "zero pressure drop"
+    ],
+    "example": "Hold the potable water pipeline at 1.5 times working pressure for 2 hours with zero leaks.",
+    "collocationPersian": [
+      "۱.۵ برابر فشار کاری خط",
+      "گیج فشار کالیبره‌شده",
+      "افت فشار صفر (عدم نشتی)"
+    ]
+  },
+  {
+    "id": "v172",
+    "month": 7,
+    "lesson": 25,
+    "session": 2,
+    "topic": "Utilities, Drainage & Pipelines",
+    "term": "Gravity Sewer Air / Water Test",
+    "pronunciation": "GRAV-i-tee SOO-er test",
+    "persian": "تست آب‌بندی و هوای شبکه فاضلاب ثقلی",
+    "collocations": [
+      "manhole exfiltration test",
+      "CCTV pipe camera inspection",
+      "mirror & laser alignment"
+    ],
+    "example": "Conduct CCTV camera inspection and manhole water tightness tests before final road surfacing.",
+    "collocationPersian": [
+      "تست نشت آب منهول فاضلاب",
+      "بازرسی داخل لوله با دوربین CCTV",
+      "کنترل هم‌محوری با آینه و لیزر"
+    ]
+  },
+  {
+    "id": "v173",
+    "month": 7,
+    "lesson": 25,
+    "session": 3,
+    "topic": "Utilities, Drainage & Pipelines",
+    "term": "Thrust Block",
+    "pronunciation": "thrust blok",
+    "persian": "بلوک مهاری (تراست بلوک) زانویی لوله",
+    "collocations": [
+      "cast against undisturbed soil",
+      "pipe bend restraint",
+      "anchor pipeline tees"
+    ],
+    "example": "Cast concrete thrust blocks directly against undisturbed trench soil at every 90-degree elbow.",
+    "collocationPersian": [
+      "بتن‌ریزی چسبیده به خاک دست‌نخورده",
+      "مهار زانویی خط لوله",
+      "مهاربندی سه‌راهی‌های لوله"
+    ]
+  },
+  {
+    "id": "v174",
+    "month": 7,
+    "lesson": 25,
+    "session": 3,
+    "topic": "Utilities, Drainage & Pipelines",
+    "term": "Warning Tape & Marker Post",
+    "pronunciation": "WOR-ning tayp",
+    "persian": "نوار اخطار زیرزمینی و تابلوی مسیر خط لوله",
+    "collocations": [
+      "300 mm above pipe crown",
+      "color-coded utility tape",
+      "as-built utility coordinates"
+    ],
+    "example": "Lay detectable warning tape 300 mm above the buried cable duct before final trench backfilling.",
+    "collocationPersian": [
+      "۳۰۰ میلی‌متر بالای تاج لوله",
+      "نوار هشدار رنگی تاسیسات",
+      "مختصات ازبیلت خطوط زیرزمینی"
+    ]
+  },
+  {
+    "id": "v175",
+    "month": 7,
+    "lesson": 25,
+    "session": 3,
+    "topic": "Utilities, Drainage & Pipelines",
+    "term": "Manhole Benchings & Step Irons",
+    "pronunciation": "MAN-hohl BEN-chingz",
+    "persian": "ماهیچه‌کشی کف منهول و پله‌های دسترسی",
+    "collocations": [
+      "GRP laminated lining",
+      "sulfate-resistant mortar",
+      "heavy-duty ductile iron cover"
+    ],
+    "example": "Inspect manhole benching slopes and epoxy lining thickness before approving sewer connection.",
+    "collocationPersian": [
+      "آستر لمینت فایبرگلاس (GRP)",
+      "ملات مقاوم در برابر سولفات",
+      "دریچه چدن داکتیل سنگین ترافیکی"
+    ]
+  },
+  {
+    "id": "v176",
+    "month": 7,
+    "lesson": 26,
+    "session": 1,
+    "topic": "Waterproofing & Tanking",
+    "term": "Bituminous Membrane (Torch-On)",
+    "pronunciation": "bi-TOO-mi-nus MEM-brayn",
+    "persian": "عایق رطوبتی قیری (ایزوگام/ممبرین)",
+    "collocations": [
+      "4 mm SBS membrane",
+      "100 mm side lap",
+      "bituminous primer coat"
+    ],
+    "example": "Check that all torch-on membrane overlaps are at least 100 mm with a continuous bitumen bead.",
+    "collocationPersian": [
+      "غشای عایق ۴ میلی‌متری SBS",
+      "همپوشانی جانبی ۱۰۰ میلی‌متری",
+      "لایه پرایمر قیری زیرکار"
+    ]
+  },
+  {
+    "id": "v177",
+    "month": 7,
+    "lesson": 26,
+    "session": 1,
+    "topic": "Waterproofing & Tanking",
+    "term": "Flood Test (Ponding Test)",
+    "pronunciation": "flud test / PON-ding test",
+    "persian": "تست آب‌گیری (آزمون غرقابی عایق)",
+    "collocations": [
+      "48-hour water ponding",
+      "check soffit below for dampness",
+      "witness before screed"
+    ],
+    "example": "Maintain 50 mm standing water on the roof waterproofing for 48 hours and inspect the slab soffit below.",
+    "collocationPersian": [
+      "تست آب‌بندی ۴۸ ساعته غرقاب",
+      "بررسی نم و رطوبت زیر سقف پایین",
+      "نظارت پیش از اجرای ملات محافظ"
+    ]
+  },
+  {
+    "id": "v178",
+    "month": 7,
+    "lesson": 26,
+    "session": 2,
+    "topic": "Waterproofing & Tanking",
+    "term": "Protection Board / Protection Screed",
+    "pronunciation": "pro-TEK-shun bord / skreed",
+    "persian": "لایه محافظ عایق (تخته محافظ یا ملات محافظ)",
+    "collocations": [
+      "prevent puncture by rebar",
+      "50 mm sand-cement screed",
+      "install promptly after test"
+    ],
+    "example": "Install protection boards over the basement tanking immediately after flood-test approval.",
+    "collocationPersian": [
+      "جلوگیری از سوراخ‌شدن با میلگرد",
+      "لایه محافظ ۵۰ میلی‌متری ماسه-سیمان",
+      "اجرای فوری پس از قبولی تست"
+    ]
+  },
+  {
+    "id": "v179",
+    "month": 7,
+    "lesson": 26,
+    "session": 2,
+    "topic": "Waterproofing & Tanking",
+    "term": "Angle Fillet (Coving)",
+    "pronunciation": "ANG-gul FIL-it",
+    "persian": "ماهیچه گوشه دیوار و کف برای عایق‌کاری",
+    "collocations": [
+      "50x50 mm mortar fillet",
+      "avoid sharp 90° bend",
+      "prevent membrane tearing"
+    ],
+    "example": "Form 50x50 mm mortar angle fillets at all wall-to-slab junctions before priming for membrane.",
+    "collocationPersian": [
+      "ماهیچه ملاتی ۵۰×۵۰ میلی‌متر",
+      "پرهیز از خم تیز ۹۰ درجه",
+      "جلوگیری از پارگی عایق رطوبتی"
+    ]
+  },
+  {
+    "id": "v180",
+    "month": 7,
+    "lesson": 26,
+    "session": 3,
+    "topic": "Waterproofing & Tanking",
+    "term": "Crystalline Waterproofing Admixture",
+    "pronunciation": "KRIS-ta-layn AD-miks-cher",
+    "persian": "افزودنی آب‌بندکننده کریستالی بتن",
+    "collocations": [
+      "integral waterproofing",
+      "self-healing microcracks",
+      "water tank concrete"
+    ],
+    "example": "Verify batching plant dosing logs for the crystalline waterproofing admixture on the water reservoir.",
+    "collocationPersian": [
+      "آب‌بندی نفوذی در عمق بتن",
+      "خودترمیمی ریزترک‌های بتن",
+      "بتن مخازن ذخیره آب"
+    ]
+  },
+  {
+    "id": "v181",
+    "month": 7,
+    "lesson": 26,
+    "session": 3,
+    "topic": "Waterproofing & Tanking",
+    "term": "Puddle Flange",
+    "pronunciation": "PUD-ul flanj",
+    "persian": "پادل فلنج (فلنج آب‌بند عبور لوله از دیوار بتنی)",
+    "collocations": [
+      "cast inside water-retaining wall",
+      "stop seepage around pipe",
+      "non-shrink grout seal"
+    ],
+    "example": "Never cast a plain pipe through a basement wall without a welded puddle flange and hydrophilic ring.",
+    "collocationPersian": [
+      "مدفون در دیوار مخزن آب",
+      "جلوگیری از نشت آب دور لوله",
+      "درزگیری با گروت غیرمنقبض"
+    ]
+  },
+  {
+    "id": "v182",
+    "month": 7,
+    "lesson": 26,
+    "session": 3,
+    "topic": "Waterproofing & Tanking",
+    "term": "Thermal Insulation Board",
+    "pronunciation": "THER-mul in-soo-LAY-shun",
+    "persian": "عایق حرارتی سقف و نما (اکسترودد پلی‌استایرن)",
+    "collocations": [
+      "extruded polystyrene (XPS)",
+      "staggered joints",
+      "U-value specification"
+    ],
+    "example": "Lay 75 mm XPS roof insulation boards tightly with staggered joints over the approved membrane.",
+    "collocationPersian": [
+      "عایق حرارتی پلی‌استایرن اکسترود (XPS)",
+      "درزهای اجراشده به‌صورت درمیان",
+      "مشخصات فنی ضریب انتقال حرارت U"
+    ]
+  },
+  {
+    "id": "v183",
+    "month": 7,
+    "lesson": 27,
+    "session": 1,
+    "topic": "Masonry, Plastering & Architectural Finishes",
+    "term": "Blockwork & Wall Ties",
+    "pronunciation": "BLOK-werk / wawl tayz",
+    "persian": "دیوارچینی بلوکی و بست‌های اتصال به ستون",
+    "collocations": [
+      "galvanized wall ties",
+      "10 mm mortar bed joint",
+      "top movement gap"
+    ],
+    "example": "Fix galvanized wall ties into concrete columns every second course and leave a 20 mm top soft joint.",
+    "collocationPersian": [
+      "بست‌های فلزی گالوانیزه دیوار",
+      "بند ملات ۱۰ میلی‌متری افقی",
+      "درز انقطاع بالای دیوار تا سقف"
+    ]
+  },
+  {
+    "id": "v184",
+    "month": 7,
+    "lesson": 27,
+    "session": 1,
+    "topic": "Masonry, Plastering & Architectural Finishes",
+    "term": "Lintel & Sill Beam",
+    "pronunciation": "LIN-tul / sil beem",
+    "persian": "نعل‌درگاه بالای در و پنجره",
+    "collocations": [
+      "minimum 200 mm bearing",
+      "precast concrete lintel",
+      "prevent corner diagonal cracks"
+    ],
+    "example": "Ensure precast lintels have at least 200 mm solid bearing on both sides of the door opening.",
+    "collocationPersian": [
+      "حداقل ۲۰۰ میلی‌متر نشیمن روی دیوار",
+      "نعل‌درگاه بتنی پیش‌ساخته",
+      "جلوگیری از ترک مورب گوشه بازشو"
+    ]
+  },
+  {
+    "id": "v185",
+    "month": 7,
+    "lesson": 27,
+    "session": 2,
+    "topic": "Masonry, Plastering & Architectural Finishes",
+    "term": "Rush Coat (Spatterdash) & Mesh",
+    "pronunciation": "rush koht / SPAT-er-dash",
+    "persian": "دوغاب پاششی زیرکار اندود و توری رابیتس/فایبرگلاس",
+    "collocations": [
+      "key coat for plaster bond",
+      "expanded metal lath",
+      "dissimilar material junction"
+    ],
+    "example": "Apply spatterdash and 200 mm fiberglass mesh across all concrete-to-blockwork joints before plastering.",
+    "collocationPersian": [
+      "ملات تگرگی برای چسبندگی اندود",
+      "توری رابیتس یا مش فلزی",
+      "محل اتصال دو مصالح غیرهم‌جنس"
+    ]
+  },
+  {
+    "id": "v186",
+    "month": 7,
+    "lesson": 27,
+    "session": 2,
+    "topic": "Masonry, Plastering & Architectural Finishes",
+    "term": "Hollowness & Tap Test",
+    "pronunciation": "HOL-oh-nes / tap test",
+    "persian": "تست طبله‌کردن و پوکی کاشی و اندود",
+    "collocations": [
+      "sound with rubber mallet",
+      "de-bonded render",
+      "hack and redo"
+    ],
+    "example": "Tap-test plastered walls and floor tiles; hack out and replace any area sounding hollow.",
+    "collocationPersian": [
+      "تست صدای توخالی با چکش لاستیکی",
+      "اندود جداشده از دیوار (طبله)",
+      "تخریب و اجرای مجدد"
+    ]
+  },
+  {
+    "id": "v187",
+    "month": 7,
+    "lesson": 27,
+    "session": 3,
+    "topic": "Masonry, Plastering & Architectural Finishes",
+    "term": "Floor Screed & Slope to Drain",
+    "pronunciation": "flor skreed / slohp too drayn",
+    "persian": "شیب‌بندی و کف‌سازی (اسکرید)",
+    "collocations": [
+      "1:100 fall toward floor gully",
+      "prevent water ponding",
+      "laser level datum"
+    ],
+    "example": "Verify wet-area screed falls cleanly toward every floor drain with zero reverse slopes.",
+    "collocationPersian": [
+      "شیب ۱ به ۱۰۰ به سمت کف‌شور",
+      "جلوگیری از جمع‌شدن آب روی کف",
+      "تراز مبنا با دوربین لیزری"
+    ]
+  },
+  {
+    "id": "v188",
+    "month": 7,
+    "lesson": 27,
+    "session": 3,
+    "topic": "Masonry, Plastering & Architectural Finishes",
+    "term": "Curtain Wall & Glazing Sealant",
+    "pronunciation": "KER-tin wawl / GLAY-zing",
+    "persian": "نمای شیشه‌ای کرتین‌وال و درزگیر سیلیکونی",
+    "collocations": [
+      "water hose test",
+      "structural silicone",
+      "thermal break aluminum"
+    ],
+    "example": "Witness a pressurized water hose spray test on facade curtain wall joints to verify weather tightness.",
+    "collocationPersian": [
+      "تست پاشش آب با شلنگ (آب‌بندی)",
+      "چسب سیلیکون سازه‌ای نما",
+      "پروفیل آلومینیوم ترمال‌بریک"
+    ]
+  },
+  {
+    "id": "v189",
+    "month": 7,
+    "lesson": 27,
+    "session": 3,
+    "topic": "Masonry, Plastering & Architectural Finishes",
+    "term": "Fire-Stopping Sealant",
+    "pronunciation": "fayr-STOP-ing SEE-lunt",
+    "persian": "عایق دودبند و حریق‌بند محل عبور تاسیسات",
+    "collocations": [
+      "UL-listed firestop",
+      "seal MEP shaft penetrations",
+      "compartmentation"
+    ],
+    "example": "Seal every cable tray and pipe penetration through fire-rated walls with UL-listed firestopping.",
+    "collocationPersian": [
+      "مواد ضدحریق دارای تاییدیه UL",
+      "درزگیری عبور لوله‌ها در شفت تاسیسات",
+      "بخش‌بندی حریق بین طبقات"
+    ]
+  },
+  {
+    "id": "v190",
+    "month": 7,
+    "lesson": 28,
+    "session": 1,
+    "topic": "MEP & Civil Interface Coordination",
+    "term": "Builder's Work Drawings (BWD)",
+    "pronunciation": "BIL-derz werk DRAW-ingz",
+    "persian": "نقشه‌های بازشوها و کارهای ساختمانی تاسیسات",
+    "collocations": [
+      "approved slab openings",
+      "plinths & inertia bases",
+      "avoid core drilling later"
+    ],
+    "example": "Finalize Builder's Work Drawings before slab pouring so we avoid costly post-pour core drilling.",
+    "collocationPersian": [
+      "بازشوهای مصوب دال سازه‌ای",
+      "سکوها و پایه‌های ضدلرزش دستگاه‌ها",
+      "جلوگیری از کرگیری بعدی دال"
+    ]
+  },
+  {
+    "id": "v191",
+    "month": 7,
+    "lesson": 28,
+    "session": 1,
+    "topic": "MEP & Civil Interface Coordination",
+    "term": "Reflected Ceiling Plan (RCP)",
+    "pronunciation": "ri-FLEK-tid SEE-ling plan",
+    "persian": "پلان سقف کاذب (هماهنگی چراغ، دریچه و اسپرینکلر)",
+    "collocations": [
+      "ceiling void clearance",
+      "sprinkler & diffuser alignment",
+      "access panel location"
+    ],
+    "example": "Check ceiling void clearances on the coordinated RCP before installing main HVAC ducts.",
+    "collocationPersian": [
+      "فضای آزاد بالای سقف کاذب",
+      "هم‌ترازی اسپرینکلر و دریچه هوا",
+      "محل دریچه بازدید تاسیسات"
+    ]
+  },
+  {
+    "id": "v192",
+    "month": 7,
+    "lesson": 28,
+    "session": 2,
+    "topic": "MEP & Civil Interface Coordination",
+    "term": "First Fix / Second Fix / Final Fix",
+    "pronunciation": "ferst fiks / SEK-und fiks",
+    "persian": "اجرای زیرکار، میانی و نصب نهایی تاسیسات",
+    "collocations": [
+      "concealed conduits (1st fix)",
+      "cabling & fixtures (2nd fix)",
+      "close-up inspection"
+    ],
+    "example": "Never allow gypsum ceiling closure until First Fix MEP testing and close-up inspection are signed off.",
+    "collocationPersian": [
+      "لوله‌گذاری توکار (مرحله اول)",
+      "سیم‌کشی و نصب تجهیزات (مرحله دوم)",
+      "بازرسی پیش از پوشاندن (Close-up)"
+    ]
+  },
+  {
+    "id": "v193",
+    "month": 7,
+    "lesson": 28,
+    "session": 2,
+    "topic": "MEP & Civil Interface Coordination",
+    "term": "Pressure & Flushing Test",
+    "pronunciation": "PRESH-er and FLUSH-ing test",
+    "persian": "تست فشار و شستشوی لوله‌های تاسیساتی",
+    "collocations": [
+      "chilled water flushing",
+      "chemical cleaning",
+      "signed test sheet"
+    ],
+    "example": "Witness chilled-water pipe flushing until water clarity meets specification before connecting chillers.",
+    "collocationPersian": [
+      "شستشوی خط لوله آب سرد چیلر",
+      "اسیدشویی و پاکسازی شیمیایی",
+      "برگه امضاشده تایید آزمایش"
+    ]
+  },
+  {
+    "id": "v194",
+    "month": 7,
+    "lesson": 28,
+    "session": 3,
+    "topic": "MEP & Civil Interface Coordination",
+    "term": "Megger (Insulation Resistance) Test",
+    "pronunciation": "MEG-er test",
+    "persian": "آزمایش عایقی کابل‌ها (مگر)",
+    "collocations": [
+      "continuity & earth test",
+      "prior to energization",
+      "certified electrical engineer"
+    ],
+    "example": "Require signed Megger insulation resistance reports for all main feeder cables before energization.",
+    "collocationPersian": [
+      "آزمایش پیوستگی و سیستم ارت",
+      "پیش از برقدار کردن تابلو",
+      "مهندس برق دارای صلاحیت"
+    ]
+  },
+  {
+    "id": "v195",
+    "month": 7,
+    "lesson": 28,
+    "session": 3,
+    "topic": "MEP & Civil Interface Coordination",
+    "term": "Earthing & Lightning Protection",
+    "pronunciation": "ER-thing / LAYT-ning",
+    "persian": "سیستم ارتینگ و صاعقه‌گیر",
+    "collocations": [
+      "earth pit resistance < 1 ohm",
+      "copper tape bonding",
+      "foundation earthing grid"
+    ],
+    "example": "Inspect the foundation earthing copper grid welds before pouring the mat concrete.",
+    "collocationPersian": [
+      "مقاومت چاه ارت کمتر از ۱ اهم",
+      "هم‌بندی با تسمه مسی",
+      "شبکه ارتینگ فونداسیون"
+    ]
+  },
+  {
+    "id": "v196",
+    "month": 7,
+    "lesson": 28,
+    "session": 3,
+    "topic": "MEP & Civil Interface Coordination",
+    "term": "Equipment Plinth / Housekeeping Pad",
+    "pronunciation": "i-KWIP-ment plinth",
+    "persian": "سکوی بتنی تجهیزات (پمپ، چیلر، ژنراتور)",
+    "collocations": [
+      "150 mm concrete plinth",
+      "vibration isolators",
+      "bolt layout verification"
+    ],
+    "example": "Check pump plinth anchor bolt dimensions directly against the approved vendor equipment drawing.",
+    "collocationPersian": [
+      "فونداسیون بتنی ۱۵۰ میلی‌متری تجهیز",
+      "لرزه‌گیرهای زیر دستگاه",
+      "کنترل موقعیت انکربولت‌ها"
+    ]
+  },
+  {
+    "id": "v197",
+    "month": 8,
+    "lesson": 29,
+    "session": 1,
+    "topic": "QA/QC Management & ITPs",
+    "term": "Inspection & Test Plan (ITP)",
+    "pronunciation": "in-SPEK-shun and test plan",
+    "persian": "برنامه بازرسی و آزمایش (ITP)",
+    "collocations": [
+      "project quality plan",
+      "hold / witness / review points",
+      "approved ITP matrix"
+    ],
+    "example": "Follow the approved ITP matrix strictly for every trade so no mandatory inspection stage is skipped.",
+    "collocationPersian": [
+      "برنامه کنترل کیفیت پروژه (PQP)",
+      "نقاط توقف، نظارت و بازبینی (H/W/R)",
+      "ماتریس مصوب ITP"
+    ]
+  },
+  {
+    "id": "v198",
+    "month": 8,
+    "lesson": 29,
+    "session": 1,
+    "topic": "QA/QC Management & ITPs",
+    "term": "Hold Point vs. Witness Point",
+    "pronunciation": "hohld poynt / WIT-nes poynt",
+    "persian": "نقطه توقف (الزامی) در برابر نقطه شاهد",
+    "collocations": [
+      "mandatory written release",
+      "24-hour advance notice",
+      "do not proceed past Hold Point"
+    ],
+    "example": "A Witness Point allows work to proceed after proper notice; a Hold Point strictly stops work until signed.",
+    "collocationPersian": [
+      "مجوز کتبی الزامی ادامه کار",
+      "اطلاع‌رسانی ۲۴ ساعت پیش‌تر",
+      "ممنوعیت عبور از نقطه توقف"
+    ]
+  },
+  {
+    "id": "v199",
+    "month": 8,
+    "lesson": 29,
+    "session": 2,
+    "topic": "QA/QC Management & ITPs",
+    "term": "Work Inspection Request (WIR / IR)",
+    "pronunciation": "werk in-SPEK-shun ri-KWEST",
+    "persian": "درخواست بازرسی کارگاهی (WIR / IR)",
+    "collocations": [
+      "raise WIR 24 hours ahead",
+      "Code 1 Approved / Code 3 Rejected",
+      "attach survey checklist"
+    ],
+    "example": "Submit WIRs at least 24 hours in advance with internal contractor QA checklists already signed.",
+    "collocationPersian": [
+      "ثبت درخواست بازرسی ۲۴ ساعت زودتر",
+      "کد ۱ تاییدشده / کد ۳ مردود",
+      "پیوست‌کردن چک‌لیست نقشه‌برداری"
+    ]
+  },
+  {
+    "id": "v200",
+    "month": 8,
+    "lesson": 29,
+    "session": 2,
+    "topic": "QA/QC Management & ITPs",
+    "term": "Material Inspection Request (MIR)",
+    "pronunciation": "ma-TEER-ee-ul in-SPEK-shun",
+    "persian": "درخواست بازرسی مصالح وارده به کارگاه (MIR)",
+    "collocations": [
+      "verify delivery note",
+      "match approved submittal",
+      "quarantine rejected batch"
+    ],
+    "example": "Do not incorporate any delivered material into permanent works until its MIR is approved.",
+    "collocationPersian": [
+      "بررسی بارنامه و رسید تحویل",
+      "تطابق با سابمیتال مصوب",
+      "قرنطینه محموله مردودشده"
+    ]
+  },
+  {
+    "id": "v201",
+    "month": 8,
+    "lesson": 29,
+    "session": 3,
+    "topic": "QA/QC Management & ITPs",
+    "term": "Quality Assurance vs. Quality Control",
+    "pronunciation": "KWOL-i-tee uh-SHOR-uns",
+    "persian": "تضمین کیفیت (فرآیند) در برابر کنترل کیفیت (آزمون)",
+    "collocations": [
+      "preventive QA system",
+      "inspection-based QC",
+      "audit compliance"
+    ],
+    "example": "QA prevents defects through approved procedures; QC detects defects through testing and inspection.",
+    "collocationPersian": [
+      "سیستم پیشگیرانه تضمین کیفیت (QA)",
+      "کنترل کیفیت مبتنی بر بازرسی (QC)",
+      "انطباق در ممیزی کیفیت"
+    ]
+  },
+  {
+    "id": "v202",
+    "month": 8,
+    "lesson": 29,
+    "session": 3,
+    "topic": "QA/QC Management & ITPs",
+    "term": "Traceability & Lot Numbering",
+    "pronunciation": "tray-suh-BIL-i-tee",
+    "persian": "قابلیت ردیابی مصالح و کدگذاری قطعات",
+    "collocations": [
+      "heat number / batch ID",
+      "concrete pour log traceability",
+      "quality dossier"
+    ],
+    "example": "Maintain full traceability linking every bridge column pour to its concrete tickets and cube test IDs.",
+    "collocationPersian": [
+      "ردیابی شماره ذوب و شماره بچ",
+      "ثبت ردیابی بتن‌ریزی در دفترچه",
+      "پرونده کامل کیفی (Quality Dossier)"
+    ]
+  },
+  {
+    "id": "v203",
+    "month": 8,
+    "lesson": 29,
+    "session": 3,
+    "topic": "QA/QC Management & ITPs",
+    "term": "Third-Party Accredited Lab",
+    "pronunciation": "therd-PAR-tee uh-KRED-i-tid lab",
+    "persian": "آزمایشگاه مستقل دارای تاییدیه (ISO 17025)",
+    "collocations": [
+      "ISO/IEC 17025 accreditation",
+      "independent verification",
+      "blind sample"
+    ],
+    "example": "Use only an ISO 17025 accredited third-party laboratory approved by the Employer for compliance tests.",
+    "collocationPersian": [
+      "گواهی صلاحیت ISO/IEC 17025",
+      "تایید و آزمایش مستقل",
+      "نمونه کنترل کور (Blind Sample)"
+    ]
+  },
+  {
+    "id": "v204",
+    "month": 8,
+    "lesson": 30,
+    "session": 1,
+    "topic": "Non-Conformance Reports (NCR)",
+    "term": "Non-Conformance Report (NCR)",
+    "pronunciation": "non-kon-FOR-mans ri-PORT",
+    "persian": "گزارش عدم انطباق (NCR)",
+    "collocations": [
+      "open an NCR",
+      "NCR register",
+      "close out NCR"
+    ],
+    "example": "Issue a formal NCR whenever permanent works deviate from the approved drawings or specifications.",
+    "collocationPersian": [
+      "صدور گزارش عدم انطباق (NCR)",
+      "فهرست ثبت NCRها",
+      "بستن گزارش عدم انطباق"
+    ]
+  },
+  {
+    "id": "v205",
+    "month": 8,
+    "lesson": 30,
+    "session": 1,
+    "topic": "Non-Conformance Reports (NCR)",
+    "term": "Root-Cause Analysis (RCA)",
+    "pronunciation": "root-kawz uh-NAL-i-sis",
+    "persian": "تحلیل علت ریشه‌ای خطا",
+    "collocations": [
+      "5-Why analysis",
+      "identify systemic cause",
+      "prevent recurrence"
+    ],
+    "example": "We cannot close NCR-027 until your Root-Cause Analysis explains why curing failed three times.",
+    "collocationPersian": [
+      "تحلیل ریشه‌ای ۵ چرا (5-Why)",
+      "شناسایی علت سیستمی خطا",
+      "جلوگیری از تکرار مجدد خطا"
+    ]
+  },
+  {
+    "id": "v206",
+    "month": 8,
+    "lesson": 30,
+    "session": 2,
+    "topic": "Non-Conformance Reports (NCR)",
+    "term": "Corrective & Preventive Action (CAPA)",
+    "pronunciation": "ko-REK-tiv and pri-VEN-tiv",
+    "persian": "اقدام اصلاحی و پیشگیرانه",
+    "collocations": [
+      "proposed disposition",
+      "rework / repair / reject",
+      "preventive retraining"
+    ],
+    "example": "Your NCR response must detail both the immediate corrective repair and long-term preventive action.",
+    "collocationPersian": [
+      "پیشنهاد نحوه تعیین تکلیف (تعمیر/تخریب)",
+      "دوباره‌کاری، ترمیم یا رد کامل",
+      "آموزش مجدد پیشگیرانه تیم"
+    ]
+  },
+  {
+    "id": "v207",
+    "month": 8,
+    "lesson": 30,
+    "session": 2,
+    "topic": "Non-Conformance Reports (NCR)",
+    "term": "Material Quarantine",
+    "pronunciation": "ma-TEER-ee-ul KWOR-un-teen",
+    "persian": "قرنطینه کردن مصالح ردشده",
+    "collocations": [
+      "quarantine red tag",
+      "segregate rejected steel",
+      "remove off-site within 48h"
+    ],
+    "example": "Tag the rejected rebar bundles clearly in the quarantine zone and remove them off-site by Thursday.",
+    "collocationPersian": [
+      "برچسب قرمز قرنطینه مصالح",
+      "جداسازی فولاد مردودشده",
+      "خروج از کارگاه ظرف ۴۸ ساعت"
+    ]
+  },
+  {
+    "id": "v208",
+    "month": 8,
+    "lesson": 30,
+    "session": 3,
+    "topic": "Non-Conformance Reports (NCR)",
+    "term": "Site Observation Report (SOR)",
+    "pronunciation": "sayt ob-zer-VAY-shun",
+    "persian": "گزارش مشاهده کارگاهی (تذکر پیش از NCR)",
+    "collocations": [
+      "minor quality observation",
+      "escalate to NCR if unclosed",
+      "48-hour rectification"
+    ],
+    "example": "Issue a Site Observation Report for minor housekeeping defects; escalate to an NCR if ignored.",
+    "collocationPersian": [
+      "تذکر کیفی جزئی (Observation)",
+      "ارتقا به NCR در صورت رفع‌نشدن",
+      "مهلت ۴۸ ساعته برای اصلاح"
+    ]
+  },
+  {
+    "id": "v209",
+    "month": 8,
+    "lesson": 30,
+    "session": 3,
+    "topic": "Non-Conformance Reports (NCR)",
+    "term": "Concession / Use-As-Is",
+    "pronunciation": "kon-SESH-un / yooz-az-iz",
+    "persian": "پذیرش مشروط (کانسشن) با تایید طراح و کارفرما",
+    "collocations": [
+      "engineering justification",
+      "Employer written approval",
+      "commercial credit deduction"
+    ],
+    "example": "Only the Design Engineer and Employer—never the Site Inspector alone—can approve a Use-As-Is concession.",
+    "collocationPersian": [
+      "توجیه فنی مهندسی",
+      "تاییدیه کتبی کارفرما",
+      "کسر مبلغ تجاری از صورت‌وضعیت"
+    ]
+  },
+  {
+    "id": "v210",
+    "month": 8,
+    "lesson": 30,
+    "session": 3,
+    "topic": "Non-Conformance Reports (NCR)",
+    "term": "Calibration Certificate",
+    "pronunciation": "kal-i-BRAY-shun ser-TIF-i-kit",
+    "persian": "گواهی کالیبراسیون ابزار و تجهیزات آزمایش",
+    "collocations": [
+      "valid calibration sticker",
+      "expired survey equipment",
+      "out-of-calibration risk"
+    ],
+    "example": "Stop the test immediately—the compression machine's calibration certificate expired two weeks ago.",
+    "collocationPersian": [
+      "برچسب کالیبراسیون معتبر",
+      "دوربین نقشه‌برداری تاریخ‌گذشته",
+      "ریسک خطای ابزار کالیبره‌نشده"
+    ]
+  },
+  {
+    "id": "v211",
+    "month": 8,
+    "lesson": 31,
+    "session": 1,
+    "topic": "Audits, Mock-Ups & Documentation",
+    "term": "Technical Quality Audit",
+    "pronunciation": "TEK-ni-kul KWOL-i-tee AW-dit",
+    "persian": "ممیزی فنی و کنترل کیفیت",
+    "collocations": [
+      "audit findings",
+      "major vs minor non-conformity",
+      "close audit observations"
+    ],
+    "example": "We will conduct a quarterly quality audit of the Contractor's document control and testing logs.",
+    "collocationPersian": [
+      "یافته‌های ممیزی کیفیت",
+      "عدم انطباق عمده در برابر جزئی",
+      "بستن ملاحظات ممیزی"
+    ]
+  },
+  {
+    "id": "v212",
+    "month": 8,
+    "lesson": 31,
+    "session": 1,
+    "topic": "Audits, Mock-Ups & Documentation",
+    "term": "Document Control & Transmittal",
+    "pronunciation": "DOK-yoo-ment kon-TROHL",
+    "persian": "کنترل مدارک و برگه ارسال رسمی (ترنسمیتال)",
+    "collocations": [
+      "formal transmittal sheet",
+      "EDMS / Aconex register",
+      "controlled copy"
+    ],
+    "example": "All official drawings and test reports must be transmitted formally through the Document Control system.",
+    "collocationPersian": [
+      "برگه رسمی ارسال مدارک (Transmittal)",
+      "ثبت در سامانه اسناد EDMS / Aconex",
+      "نسخه کنترل‌شده مدرک"
+    ]
+  },
+  {
+    "id": "v213",
+    "month": 8,
+    "lesson": 31,
+    "session": 2,
+    "topic": "Audits, Mock-Ups & Documentation",
+    "term": "Superseded Document",
+    "pronunciation": "soo-per-SEE-did",
+    "persian": "مدرک یا نقشه منسوخ‌شده",
+    "collocations": [
+      "stamp 'SUPERSEDED' in red",
+      "withdraw outdated drawings",
+      "prevent rework errors"
+    ],
+    "example": "Stamp all superseded drawings in red and remove them from site cabins to prevent costly rework.",
+    "collocationPersian": [
+      "مهر قرمز «باطل‌شده / منسوخ»",
+      "جمع‌آوری نقشه‌های قدیمی از کارگاه",
+      "جلوگیری از خطای دوباره‌کاری"
+    ]
+  },
+  {
+    "id": "v214",
+    "month": 8,
+    "lesson": 31,
+    "session": 2,
+    "topic": "Audits, Mock-Ups & Documentation",
+    "term": "Factory Acceptance Test (FAT)",
+    "pronunciation": "FAK-to-ree ak-SEP-tuns test",
+    "persian": "آزمایش پذیرش کارخانه‌ای پیش از حمل (FAT)",
+    "collocations": [
+      "witness FAT at factory",
+      "punch items before shipment",
+      "release note"
+    ],
+    "example": "Do not ship the bridge expansion joints until our specialist witnesses and signs the FAT report.",
+    "collocationPersian": [
+      "نظارت بر تست کارخانه‌ای (FAT)",
+      "لیست نواقص پیش از حمل",
+      "مجوز حمل از کارخانه"
+    ]
+  },
+  {
+    "id": "v215",
+    "month": 8,
+    "lesson": 31,
+    "session": 3,
+    "topic": "Audits, Mock-Ups & Documentation",
+    "term": "Site Acceptance Test (SAT)",
+    "pronunciation": "sayt ak-SEP-tuns test",
+    "persian": "آزمایش پذیرش در کارگاه پس از نصب (SAT)",
+    "collocations": [
+      "post-installation verification",
+      "integrated systems test",
+      "commissioning dossier"
+    ],
+    "example": "Following installation of the pumping station, complete full Site Acceptance Testing under load.",
+    "collocationPersian": [
+      "تایید عملکرد پس از نصب (SAT)",
+      "تست یکپارچه سیستم‌ها (IST)",
+      "پرونده کامل راه‌اندازی"
+    ]
+  },
+  {
+    "id": "v216",
+    "month": 8,
+    "lesson": 31,
+    "session": 3,
+    "topic": "Audits, Mock-Ups & Documentation",
+    "term": "Benchmark Sample Room",
+    "pronunciation": "BENCH-mark SAM-pul room",
+    "persian": "اتاق نمونه تاییدشده (معیار کیفیت کل پروژه)",
+    "collocations": [
+      "approved mock-up unit",
+      "match workmanship quality",
+      "reference standard"
+    ],
+    "example": "All subsequent tiling and painting workmanship must match the signed-off Benchmark Sample Room.",
+    "collocationPersian": [
+      "واحد نمونه مصوب (Mock-up)",
+      "تطابق کیفیت اجرای کار",
+      "استاندارد مرجع تاییدشده"
+    ]
+  },
+  {
+    "id": "v217",
+    "month": 8,
+    "lesson": 31,
+    "session": 3,
+    "topic": "Audits, Mock-Ups & Documentation",
+    "term": "Quality Dossier / Turnover Package",
+    "pronunciation": "KWOL-i-tee DOS-ee-ay",
+    "persian": "پرونده نهایی کنترل کیفیت (کیو‌ای دوسیه)",
+    "collocations": [
+      "progressive handover file",
+      "compile test certificates",
+      "mandatory for TOC"
+    ],
+    "example": "Build the Quality Dossier progressively each month rather than scrambling before Taking-Over.",
+    "collocationPersian": [
+      "پرونده تحویل تدریجی اسناد",
+      "گردآوری گواهی‌های آزمایش",
+      "الزامی برای صدور تحویل موقت"
+    ]
+  },
+  {
+    "id": "v218",
+    "month": 8,
+    "lesson": 32,
+    "session": 1,
+    "topic": "Laboratory & Material Compliance",
+    "term": "Representative Sampling",
+    "pronunciation": "rep-ri-ZEN-tuh-tiv SAM-pling",
+    "persian": "نمونه‌برداری معرف و استاندارد",
+    "collocations": [
+      "quartering aggregate sample",
+      "random sampling",
+      "chain of custody"
+    ],
+    "example": "Use proper quartering procedures when taking aggregate samples so test results remain representative.",
+    "collocationPersian": [
+      "تقسیم چهاربخشی نمونه سنگدانه",
+      "نمونه‌برداری تصادفی استاندارد",
+      "زنجیره نگهداری و تحویل نمونه"
+    ]
+  },
+  {
+    "id": "v219",
+    "month": 8,
+    "lesson": 32,
+    "session": 1,
+    "topic": "Laboratory & Material Compliance",
+    "term": "Chain of Custody",
+    "pronunciation": "chayn ov KUS-to-dee",
+    "persian": "زنجیره تحویل و نگهداری نمونه آزمایشگاهی",
+    "collocations": [
+      "sealed sample bag",
+      "signed lab handover",
+      "prevent sample tampering"
+    ],
+    "example": "Sign and seal concrete cube samples with our inspector to preserve an unbroken Chain of Custody.",
+    "collocationPersian": [
+      "کیسه نمونه پلمپ‌شده",
+      "تحویل با امضا به آزمایشگاه",
+      "جلوگیری از دستکاری نمونه"
+    ]
+  },
+  {
+    "id": "v220",
+    "month": 8,
+    "lesson": 32,
+    "session": 2,
+    "topic": "Laboratory & Material Compliance",
+    "term": "Specification Tolerance",
+    "pronunciation": "spes-i-fi-KAY-shun TOL-er-uns",
+    "persian": "رواداری و تلرانس مجاز مشخصات فنی",
+    "collocations": [
+      "within allowable tolerance",
+      "out-of-tolerance deviation",
+      "dimensional check"
+    ],
+    "example": "Column verticality is 18 mm out of plumb, exceeding the 10 mm specification tolerance.",
+    "collocationPersian": [
+      "در محدوده تلرانس مجاز",
+      "انحراف خارج از تلرانس",
+      "کنترل ابعادی اجرا"
+    ]
+  },
+  {
+    "id": "v221",
+    "month": 8,
+    "lesson": 32,
+    "session": 2,
+    "topic": "Laboratory & Material Compliance",
+    "term": "Workmanship Standard",
+    "pronunciation": "WERK-mun-ship STAN-derd",
+    "persian": "استاندارد کیفیت اجرا و مهارت کار",
+    "collocations": [
+      "good engineering practice",
+      "first-class workmanship",
+      "reject sloppy finish"
+    ],
+    "example": "Even without structural impact, poor alignment and uneven joints fail the required workmanship standard.",
+    "collocationPersian": [
+      "اصول مهندسی و اجرای صحیح",
+      "کیفیت اجرای درجه‌یک",
+      "رد کردن پرداخت و اجرای بی‌کیفیت"
+    ]
+  },
+  {
+    "id": "v222",
+    "month": 8,
+    "lesson": 32,
+    "session": 3,
+    "topic": "Laboratory & Material Compliance",
+    "term": "Shelf Life & Storage Conditions",
+    "pronunciation": "shelf layf / STOR-ij",
+    "persian": "تاریخ انقضا و شرایط انبارداری مصالح شیمیایی",
+    "collocations": [
+      "expired epoxy resin",
+      "climate-controlled store",
+      "FIFO stock rotation"
+    ],
+    "example": "Reject those adhesive buckets—their shelf life expired last month and they were stored in direct sun.",
+    "collocationPersian": [
+      "رزین اپوکسی تاریخ‌منقضی",
+      "انبار با دمای کنترل‌شده",
+      "گردش انبار اول‌وارده-اول‌صادره (FIFO)"
+    ]
+  },
+  {
+    "id": "v223",
+    "month": 8,
+    "lesson": 32,
+    "session": 3,
+    "topic": "Laboratory & Material Compliance",
+    "term": "Technical Data Sheet (TDS / MSDS)",
+    "pronunciation": "TEK-ni-kul DAY-tuh sheet",
+    "persian": "برگه مشخصات فنی و برگه ایمنی مواد (TDS/MSDS)",
+    "collocations": [
+      "mixing ratio & pot life",
+      "safety precautions",
+      "manufacturer instructions"
+    ],
+    "example": "Always check the manufacturer's TDS for pot life and curing temperatures before applying epoxy.",
+    "collocationPersian": [
+      "نسبت اختلاط و عمر مصرف (Pot Life)",
+      "نکات و احتیاط‌های ایمنی",
+      "دستورالعمل شرکت سازنده"
+    ]
+  },
+  {
+    "id": "v224",
+    "month": 8,
+    "lesson": 32,
+    "session": 3,
+    "topic": "Laboratory & Material Compliance",
+    "term": "Compliance Matrix",
+    "pronunciation": "kom-PLY-uns MAY-triks",
+    "persian": "جدول تطابق مشخصات پیشنهادی با پیمان",
+    "collocations": [
+      "clause-by-clause compliance",
+      "highlight deviations",
+      "technical evaluation"
+    ],
+    "example": "Require the Contractor to include a clause-by-clause Compliance Matrix in every material submittal.",
+    "collocationPersian": [
+      "انطباق بندبه‌بند با مشخصات",
+      "مشخص‌کردن انحرافات فنی",
+      "ارزیابی فنی پیشنهاد"
+    ]
+  },
+  {
+    "id": "v225",
+    "month": 9,
+    "lesson": 33,
+    "session": 1,
+    "topic": "HSE Systems, RAMS & Permits",
+    "term": "RAMS (Risk Assessment & Method Statement)",
+    "pronunciation": "ramz / risk uh-SES-ment",
+    "persian": "ارزیابی ریسک و دستورالعمل اجرایی ایمن (RAMS)",
+    "collocations": [
+      "hazard identification",
+      "mitigation controls",
+      "brief the crew"
+    ],
+    "example": "Ensure the RAMS addresses live overhead power lines before authorizing crane mobilization.",
+    "collocationPersian": [
+      "شناسایی خطرات کار",
+      "کنترل‌ها و اقدامات کاهنده ریسک",
+      "توجیه ایمنی گروه اجرایی"
+    ]
+  },
+  {
+    "id": "v226",
+    "month": 9,
+    "lesson": 33,
+    "session": 1,
+    "topic": "HSE Systems, RAMS & Permits",
+    "term": "Permit to Work (PTW)",
+    "pronunciation": "PER-mit too werk",
+    "persian": "مجوز انجام کار پرخطر (PTW)",
+    "collocations": [
+      "hot work permit",
+      "excavation permit",
+      "confined space permit"
+    ],
+    "example": "Verify a valid signed Hot Work Permit and fire watch are present before welding near formwork.",
+    "collocationPersian": [
+      "مجوز کار گرم (جوشکاری و برش)",
+      "مجوز گودبرداری",
+      "مجوز ورود به فضای بسته"
+    ]
+  },
+  {
+    "id": "v227",
+    "month": 9,
+    "lesson": 33,
+    "session": 2,
+    "topic": "HSE Systems, RAMS & Permits",
+    "term": "Stop-Work Authority (SWA)",
+    "pronunciation": "stop-werk aw-THOR-i-tee",
+    "persian": "اختیار توقف فوری کار در شرایط ناایمن",
+    "collocations": [
+      "exercise Stop-Work Authority",
+      "imminent danger",
+      "zero retaliation"
+    ],
+    "example": "Every engineer on site holds unconditional Stop-Work Authority when worker safety is threatened.",
+    "collocationPersian": [
+      "اعمال اختیار توقف فوری کار",
+      "خطر قریب‌الوقوع جانی",
+      "عدم برخورد تنبیهی با گزارش‌دهنده"
+    ]
+  },
+  {
+    "id": "v228",
+    "month": 9,
+    "lesson": 33,
+    "session": 2,
+    "topic": "HSE Systems, RAMS & Permits",
+    "term": "Toolbox Talk (TBT)",
+    "pronunciation": "TOOL-boks tawk",
+    "persian": "آموزش ایمنی کوتاه پیش از شروع شیفت",
+    "collocations": [
+      "daily pre-shift TBT",
+      "attendance sign-off",
+      "task-specific hazards"
+    ],
+    "example": "Hold a focused 10-minute Toolbox Talk on excavation edge hazards before resuming trench work.",
+    "collocationPersian": [
+      "جلسه ۵ دقیقه‌ای ایمنی ابتدای شیفت",
+      "امضای لیست حضور نفرات",
+      "خطرات اختصاصی همان فعالیت"
+    ]
+  },
+  {
+    "id": "v229",
+    "month": 9,
+    "lesson": 33,
+    "session": 3,
+    "topic": "HSE Systems, RAMS & Permits",
+    "term": "Personal Protective Equipment (PPE)",
+    "pronunciation": "pee-pee-ee",
+    "persian": "تجهیزات حفاظت فردی",
+    "collocations": [
+      "mandatory 5-point PPE",
+      "full-body safety harness",
+      "double lanyard"
+    ],
+    "example": "Enforce full PPE compliance strictly—hard hat, chin strap at height, safety boots, glasses, and vest.",
+    "collocationPersian": [
+      "۵ قلم تجهیزات ایمنی فردی الزامی",
+      "کمربند ایمنی تمام‌بدن (هارنس)",
+      "لنیارد دوتایی با شوک‌گیر"
+    ]
+  },
+  {
+    "id": "v230",
+    "month": 9,
+    "lesson": 33,
+    "session": 3,
+    "topic": "HSE Systems, RAMS & Permits",
+    "term": "Lockout / Tagout (LOTO)",
+    "pronunciation": "LOK-owt TAG-owt",
+    "persian": "قفل و برچسب‌گذاری ایمنی تجهیزات برقی (LOTO)",
+    "collocations": [
+      "isolate energy source",
+      "personal padlock",
+      "verify zero energy"
+    ],
+    "example": "No electrician may work inside the main switchgear panel without applying personal LOTO locks.",
+    "collocationPersian": [
+      "قطع و ایزوله منبع انرژی",
+      "قفل شخصی فرد روی کلید",
+      "تایید نبود انرژی و برق (تست صفر)"
+    ]
+  },
+  {
+    "id": "v231",
+    "month": 9,
+    "lesson": 33,
+    "session": 3,
+    "topic": "HSE Systems, RAMS & Permits",
+    "term": "Exclusion Zone & Banksman",
+    "pronunciation": "ik-SKLOO-zhun zohn / BANKS-mun",
+    "persian": "منطقه ممنوعه باربرداری و علامت‌دهنده (ریگر)",
+    "collocations": [
+      "barricade swing radius",
+      "certified banksman",
+      "never walk under suspended load"
+    ],
+    "example": "Keep a hard-barricaded exclusion zone around the crane swing radius with a trained banksman.",
+    "collocationPersian": [
+      "حصارکشی شعاع چرخش جرثقیل",
+      "ریگر و علامت‌دهنده دارای گواهینامه",
+      "هرگز زیر بار معلق راه نروید"
+    ]
+  },
+  {
+    "id": "v232",
+    "month": 9,
+    "lesson": 34,
+    "session": 1,
+    "topic": "Working at Height & Scaffolding",
+    "term": "Scaffolding Green Tag / Red Tag",
+    "pronunciation": "SKAF-ul-ding green tag",
+    "persian": "تگ سبز (ایمن) و تگ قرمز (ممنوع) داربست",
+    "collocations": [
+      "competent scaffold inspector",
+      "7-day re-inspection",
+      "do not use red-tagged scaffold"
+    ],
+    "example": "Only climb scaffolding displaying a valid, signed Green Tag inspected within the past seven days.",
+    "collocationPersian": [
+      "بازرس ذی‌صلاح داربست",
+      "بازرسی مجدد هر ۷ روز یک‌بار",
+      "ممنوعیت استفاده از داربست تگ قرمز"
+    ]
+  },
+  {
+    "id": "v233",
+    "month": 9,
+    "lesson": 34,
+    "session": 1,
+    "topic": "Working at Height & Scaffolding",
+    "term": "Guardrails, Mid-Rails & Toe-Boards",
+    "pronunciation": "GARD-raylz / TOH-bordz",
+    "persian": "نرده حفاظتی، میله میانی و پاخور داربست",
+    "collocations": [
+      "prevent falling objects",
+      "1.1m top guardrail",
+      "edge protection"
+    ],
+    "example": "Install rigid toe-boards on every working platform to stop hammers and bolts from falling below.",
+    "collocationPersian": [
+      "جلوگیری از سقوط ابزار و اشیا",
+      "نرده محافظ بالایی ۱.۱ متری",
+      "حفاظت لبه‌های پرتگاه"
+    ]
+  },
+  {
+    "id": "v234",
+    "month": 9,
+    "lesson": 34,
+    "session": 2,
+    "topic": "Working at Height & Scaffolding",
+    "term": "Fall Arrest & Lifeline",
+    "pronunciation": "fawl uh-REST / LAYF-layn",
+    "persian": "سیستم مهار سقوط و طناب نجات (لایف‌لاین)",
+    "collocations": [
+      "100% tie-off above 2m",
+      "rated anchor point",
+      "shock-absorbing lanyard"
+    ],
+    "example": "Enforce 100% tie-off to certified overhead lifelines whenever working above 2 meters.",
+    "collocationPersian": [
+      "اتصال ۱۰۰٪ هارنس در ارتفاع بالای ۲ متر",
+      "نقطه مهاری دارای ظرفیت مجاز",
+      "لنیارد جاذب شوک سقوط"
+    ]
+  },
+  {
+    "id": "v235",
+    "month": 9,
+    "lesson": 34,
+    "session": 2,
+    "topic": "Working at Height & Scaffolding",
+    "term": "Lifting Plan & Load Chart",
+    "pronunciation": "LIF-ting plan / lohd chart",
+    "persian": "طرح باربرداری و جدول ظرفیت جرثقیل",
+    "collocations": [
+      "third-party crane certificate",
+      "outrigger spreader pads",
+      "tagline control"
+    ],
+    "example": "Check crane outriggers are fully extended on timber mats and use taglines to guide the load.",
+    "collocationPersian": [
+      "گواهی سلامت شخص ثالث جرثقیل",
+      "صفحات توزیع بار زیر جک‌ها",
+      "کنترل بار با طناب راهنما (تگ‌لاین)"
+    ]
+  },
+  {
+    "id": "v236",
+    "month": 9,
+    "lesson": 34,
+    "session": 3,
+    "topic": "Working at Height & Scaffolding",
+    "term": "Confined Space Entry",
+    "pronunciation": "kon-FAYND spays EN-tree",
+    "persian": "ورود به فضای بسته (منهول، مخزن، تونل)",
+    "collocations": [
+      "gas detector reading",
+      "standby hole watcher",
+      "emergency rescue tripod"
+    ],
+    "example": "Test oxygen and H2S levels continuously and post a dedicated hole watcher during manhole entry.",
+    "collocationPersian": [
+      "قرائت دستگاه گازسنج محیط",
+      "نگهبان آماده بیرون دهانه فضای بسته",
+      "سه‌پایه امداد و نجات اضطراری"
+    ]
+  },
+  {
+    "id": "v237",
+    "month": 9,
+    "lesson": 34,
+    "session": 3,
+    "topic": "Working at Height & Scaffolding",
+    "term": "Rebar Impale Caps",
+    "pronunciation": "REE-bar im-PAYL kaps",
+    "persian": "کلاهک محافظ سر میلگردهای انتظار",
+    "collocations": [
+      "mushroom safety caps",
+      "prevent impalement injury",
+      "zero-tolerance violation"
+    ],
+    "example": "Cap every single protruding vertical starter bar immediately—uncapped rebar is an impalement hazard.",
+    "collocationPersian": [
+      "کلاهک قارچی محافظ سر میلگرد",
+      "جلوگیری از خطر فرورفتگی میلگرد",
+      "تخلف ایمنی با تحمل صفر"
+    ]
+  },
+  {
+    "id": "v238",
+    "month": 9,
+    "lesson": 34,
+    "session": 3,
+    "topic": "Working at Height & Scaffolding",
+    "term": "Housekeeping & Access Egress",
+    "pronunciation": "HOWS-kee-ping / EE-gres",
+    "persian": "نظم و نظافت کارگاه و مسیرهای تردد ایمن",
+    "collocations": [
+      "clear walkways",
+      "de-nail stripped timber",
+      "safe ladder access"
+    ],
+    "example": "Clear stripped shuttering nails and debris at the end of every shift to maintain unobstructed egress.",
+    "collocationPersian": [
+      "مسیرهای تردد باز و تمیز",
+      "میخ‌کشی از تخته‌های بازشده",
+      "دسترسی ایمن با نردبان استاندارد"
+    ]
+  },
+  {
+    "id": "v239",
+    "month": 9,
+    "lesson": 35,
+    "session": 1,
+    "topic": "HSE Incidents, Metrics & Environment",
+    "term": "Near-Miss Report",
+    "pronunciation": "neer-mis ri-PORT",
+    "persian": "گزارش شبه‌حادثه",
+    "collocations": [
+      "encourage near-miss reporting",
+      "prevent future LTI",
+      "lessons learned"
+    ],
+    "example": "Log every dropped-tool near-miss within 24 hours so we fix the hazard before someone gets hurt.",
+    "collocationPersian": [
+      "تشویق گزارش شبه‌حادثه",
+      "جلوگیری از حادثه ناتوان‌کننده آینده",
+      "درس‌آموخته‌های ایمنی"
+    ]
+  },
+  {
+    "id": "v240",
+    "month": 9,
+    "lesson": 35,
+    "session": 1,
+    "topic": "HSE Incidents, Metrics & Environment",
+    "term": "LTI (Lost Time Injury)",
+    "pronunciation": "el-tee-ay",
+    "persian": "حادثه منجر به ازکارافتادگی و غیبت (LTI)",
+    "collocations": [
+      "LTI-free man-hours",
+      "incident investigation",
+      "leading vs lagging KPIs"
+    ],
+    "example": "The project reached 500,000 LTI-free man-hours thanks to strict daily safety walkdowns.",
+    "collocationPersian": [
+      "نفر-ساعت کاری بدون حادثه",
+      "تحقیق و ریشه‌یابی حادثه",
+      "شاخص‌های پیشرو و پسرو ایمنی"
+    ]
+  },
+  {
+    "id": "v241",
+    "month": 9,
+    "lesson": 35,
+    "session": 2,
+    "topic": "HSE Incidents, Metrics & Environment",
+    "term": "Emergency Response Plan (ERP)",
+    "pronunciation": "i-MER-jun-see ri-SPONS plan",
+    "persian": "طرح واکنش در شرایط اضطراری",
+    "collocations": [
+      "assembly muster point",
+      "mock evacuation drill",
+      "first-aid station"
+    ],
+    "example": "Conduct quarterly emergency evacuation drills so every new worker knows the muster point.",
+    "collocationPersian": [
+      "نقطه تجمع اضطراری کارگاه",
+      "مانور آزمایشی تخلیه اضطراری",
+      "ایستگاه کمک‌های اولیه"
+    ]
+  },
+  {
+    "id": "v242",
+    "month": 9,
+    "lesson": 35,
+    "session": 2,
+    "topic": "HSE Incidents, Metrics & Environment",
+    "term": "Heat Stress & Hydration Plan",
+    "pronunciation": "heet stres",
+    "persian": "مدیریت گرمازدگی کارگران در تابستان",
+    "collocations": [
+      "midday work ban",
+      "shaded rest area",
+      "electrolyte stations"
+    ],
+    "example": "Enforce mandatory shaded rest breaks and cold water stations whenever the heat index peaks.",
+    "collocationPersian": [
+      "ممنوعیت کار در اوج گرمای ظهر",
+      "سایبان استراحت خنک کارگران",
+      "ایستگاه آب و نوشیدنی الکترولیت"
+    ]
+  },
+  {
+    "id": "v243",
+    "month": 9,
+    "lesson": 35,
+    "session": 3,
+    "topic": "HSE Incidents, Metrics & Environment",
+    "term": "Spill Kit & Drip Tray",
+    "pronunciation": "spil kit / drip tray",
+    "persian": "کیت جمع‌آوری نشت سوخت و سینی چکه",
+    "collocations": [
+      "secondary containment",
+      "diesel generator bund",
+      "environmental compliance"
+    ],
+    "example": "Place drip trays beneath all stationary generators and keep a stocked oil spill kit beside refueling areas.",
+    "collocationPersian": [
+      "حوضچه مهار نشت ثانویه",
+      "سکو و دیواره مهار نشت دیزل‌ژنراتور",
+      "الزامات زیست‌محیطی کارگاه"
+    ]
+  },
+  {
+    "id": "v244",
+    "month": 9,
+    "lesson": 35,
+    "session": 3,
+    "topic": "HSE Incidents, Metrics & Environment",
+    "term": "Noise & Dust Monitoring",
+    "pronunciation": "noyz and dust MON-i-ter-ing",
+    "persian": "پایش صدا و گردوغبار محیط‌زیستی کارگاه",
+    "collocations": [
+      "wheel-wash bay",
+      "water misting",
+      "environmental permit limits"
+    ],
+    "example": "Operate the wheel-wash bay at the site exit so haul trucks do not track mud onto public highways.",
+    "collocationPersian": [
+      "حوضچه شستشوی چرخ کامیون‌ها",
+      "مه‌پاشی آب برای مهار گردوغبار",
+      "حدود مجاز زیست‌محیطی"
+    ]
+  },
+  {
+    "id": "v245",
+    "month": 9,
+    "lesson": 35,
+    "session": 3,
+    "topic": "HSE Incidents, Metrics & Environment",
+    "term": "HSE Non-Compliance Notice",
+    "pronunciation": "aych-es-ee NOH-tis",
+    "persian": "اخطار رسمی عدم رعایت ایمنی",
+    "collocations": [
+      "contractual safety penalty",
+      "immediate suspension",
+      "close-out photo evidence"
+    ],
+    "example": "Repeated PPE and edge-protection violations will result in a formal HSE Non-Compliance Notice.",
+    "collocationPersian": [
+      "جریمه قراردادی تخلف ایمنی",
+      "تعلیق فوری فعالیت",
+      "مستندات عکسی رفع نقص"
+    ]
+  },
+  {
+    "id": "v246",
+    "month": 9,
+    "lesson": 36,
+    "session": 1,
+    "topic": "Site Walkdowns & Safety Leadership",
+    "term": "Joint HSE Walkdown",
+    "pronunciation": "joynt WAWK-down",
+    "persian": "بازدید ایمنی مشترک هفتگی",
+    "collocations": [
+      "senior management walk",
+      "action tracker",
+      "visible safety leadership"
+    ],
+    "example": "Lead a weekly Joint HSE Walkdown with the Contractor's Project Manager and close all open hazards.",
+    "collocationPersian": [
+      "بازدید ایمنی مدیران ارشد",
+      "جدول پیگیری اقدامات اصلاحی",
+      "رهبری مشهود ایمنی در کارگاه"
+    ]
+  },
+  {
+    "id": "v247",
+    "month": 9,
+    "lesson": 36,
+    "session": 1,
+    "topic": "Site Walkdowns & Safety Leadership",
+    "term": "Unsafe Act vs. Unsafe Condition",
+    "pronunciation": "un-SAYF akt / kon-DISH-un",
+    "persian": "عمل ناایمن (رفتار فرد) در برابر شرایط ناایمن (محیط)",
+    "collocations": [
+      "behavioral safety",
+      "correct immediately",
+      "root cause"
+    ],
+    "example": "Working without clipping a harness is an unsafe act; a missing guardrail is an unsafe condition.",
+    "collocationPersian": [
+      "ایمنی مبتنی بر رفتار",
+      "اصلاح فوری عمل ناایمن",
+      "ریشه‌یابی علت رفتار ناایمن"
+    ]
+  },
+  {
+    "id": "v248",
+    "month": 9,
+    "lesson": 36,
+    "session": 2,
+    "topic": "Site Walkdowns & Safety Leadership",
+    "term": "Site Induction",
+    "pronunciation": "sayt in-DUK-shun",
+    "persian": "آموزش بدو ورود کارگران به کارگاه",
+    "collocations": [
+      "mandatory safety induction",
+      "helmet sticker",
+      "site rules"
+    ],
+    "example": "Verify every new subcontractor worker completes Site Induction and receives a helmet sticker first.",
+    "collocationPersian": [
+      "دوره توجیهی ایمنی بدو ورود",
+      "برچسب تایید روی کلاه ایمنی",
+      "مقررات انضباطی کارگاه"
+    ]
+  },
+  {
+    "id": "v249",
+    "month": 9,
+    "lesson": 36,
+    "session": 2,
+    "topic": "Site Walkdowns & Safety Leadership",
+    "term": "Third-Party Operator Certification",
+    "pronunciation": "OP-er-ay-ter ser-ti-fi-KAY-shun",
+    "persian": "گواهینامه معتبر اپراتور جرثقیل و لیفتراک",
+    "collocations": [
+      "valid competency card",
+      "crane operator & rigger",
+      "audit registry"
+    ],
+    "example": "Remove that crane operator from the cab immediately—his third-party competency certificate is expired.",
+    "collocationPersian": [
+      "کارت صلاحیت معتبر اپراتور",
+      "اپراتور جرثقیل و ریگر مجاز",
+      "فهرست ممیزی مدارک اپراتورها"
+    ]
+  },
+  {
+    "id": "v250",
+    "month": 9,
+    "lesson": 36,
+    "session": 3,
+    "topic": "Site Walkdowns & Safety Leadership",
+    "term": "Fire Watch & Extinguisher",
+    "pronunciation": "fayr woch / ik-STING-gwish-er",
+    "persian": "مراقب حریق در کار گرم و کپسول آتش‌نشانی",
+    "collocations": [
+      "hot work 30-min watch",
+      "fire blanket",
+      "inspected pressure gauge"
+    ],
+    "example": "Keep a trained fire watch with a serviceable extinguisher for 30 minutes after grinding or welding ends.",
+    "collocationPersian": [
+      "نگهبانی ۳۰ دقیقه‌ای پس از کار گرم",
+      "پتوی نسوز ضدحریق",
+      "گیج فشار بازرسی‌شده سیلندر"
+    ]
+  },
+  {
+    "id": "v251",
+    "month": 9,
+    "lesson": 36,
+    "session": 3,
+    "topic": "Site Walkdowns & Safety Leadership",
+    "term": "Underground Permit to Dig",
+    "pronunciation": "PER-mit too dig",
+    "persian": "مجوز حفاری پس از اسکن تاسیسات زیرزمینی",
+    "collocations": [
+      "CAT & Genny scan",
+      "as-built utility map",
+      "hand-dig buffer zone"
+    ],
+    "example": "No mechanical excavator bucket may touch the ground until a signed Permit to Dig is issued.",
+    "collocationPersian": [
+      "اسکن کابل و لوله با CAT & Genny",
+      "نقشه ازبیلت تاسیسات موجود",
+      "حریم حفاری دستی ایمن"
+    ]
+  },
+  {
+    "id": "v252",
+    "month": 9,
+    "lesson": 36,
+    "session": 3,
+    "topic": "Site Walkdowns & Safety Leadership",
+    "term": "Zero-Tolerance Policy",
+    "pronunciation": "ZEE-roh TOL-er-uns",
+    "persian": "سیاست عدم تسامح در تخلفات بحرانی ایمنی",
+    "collocations": [
+      "immediate site removal",
+      "life-saving rules",
+      "safety culture"
+    ],
+    "example": "Bypassing machine guards or working unharnessed at height triggers our Zero-Tolerance Policy.",
+    "collocationPersian": [
+      "اخراج فوری از کارگاه",
+      "قوانین نجات‌بخش زندگی",
+      "فرهنگ ایمنی کارگاهی"
+    ]
+  }
+]
